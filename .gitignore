@@ -11,3 +11,4 @@ data/raw/ergani/reports/
 # Licensed or local-only data never goes in this repo
 data/external/
 outputs/
+_site/
