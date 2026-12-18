@@ -18,10 +18,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from nowcast_data import (ecb, elstat_vehicles, ergani, gtrends, ipto, mof_budget,  # noqa: E402
+from nowcast_data import (ecb, ecfin_bcs, elstat_vehicles, ergani, gtrends, ipto, mof_budget,  # noqa: E402
                           panel, paths, vintages)
 
-EXTRAS = ["ipto", "ecb", "elstat_vehicles", "mof_budget", "gtrends"]
+EXTRAS = ["ipto", "ecb", "elstat_vehicles", "mof_budget", "gtrends", "ecfin_bcs"]
 
 
 def fetch(eurostat: list[str] | None | bool = None, oecd: bool = True, ergani_check: bool = True,
@@ -66,6 +66,8 @@ def fetch_extras(names: list[str], log=print) -> list[str]:
                 n = elstat_vehicles.update(log=log)
             elif name == "mof_budget":
                 n = mof_budget.update(log=log)
+            elif name == "ecfin_bcs":
+                n = ecfin_bcs.fetch(log=log)
             elif name == "gtrends":
                 n = int(gtrends.fetch(vintages.new_vintage_id(), log=log) is not None)
             else:

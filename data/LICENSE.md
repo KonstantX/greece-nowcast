@@ -17,6 +17,8 @@ They are derived from public sources that keep their own terms, which also ask f
 - IPTO / ADMIE (Independent Power Transmission Operator): public market and operation data,
   reused with acknowledgement.
 - Google Trends: search-interest indices, "Source: Google Trends".
+- European Commission, DG ECFIN business and consumer surveys (conducted in Greece by IOBE):
+  reuse with acknowledgement ([Commission reuse policy](https://commission.europa.eu/legal-notice_en)).
 
 Licensed data (e.g. PMI) are never stored in this repository.
 

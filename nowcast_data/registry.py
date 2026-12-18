@@ -25,7 +25,7 @@ from __future__ import annotations
 
 import pandas as pd
 
-from . import catalog, ecb, gtrends, paths
+from . import catalog, ecb, ecfin_bcs, gtrends, paths
 
 COLS = ["id", "source", "block", "freq", "description", "available", "publishable", "lag_days",
         "release", "access", "notes"]
@@ -120,6 +120,20 @@ def other_rows() -> list[dict]:
             publishable="yes", lag_days=0, release="monthly run on the 2nd; current month partial",
             access="pytrends (unofficial API, rate limited)",
             notes="Sampled index: small differences between downloads; keep vintages")
+    # European Commission business and consumer surveys (run in Greece by IOBE)
+    for sid, (code, desc) in ecfin_bcs.PANEL.items():
+        add(id=sid, source="European Commission DG ECFIN business and consumer surveys (IOBE)",
+            block="surveys", freq="M", description=f"{desc}, balance, SA ({code})", available="yes",
+            publishable="yes", lag_days=ecfin_bcs.LAG,
+            release="DG ECFIN BCS release, second-to-last working day of the reference month",
+            access="ECFIN Excel archives", notes="Substitute for PMI; all ~600 Greek series in ecfin_bcs_monthly.csv")
+    add(id="iobe_bulletin", source="IOBE monthly business and consumer survey bulletin", block="surveys",
+        freq="M", description="Economic climate, consumer confidence, sector business expectation "
+                              "indices (2000-2010=100) and sub-sector commentary",
+        available="yes", publishable="yes", lag_days=5,
+        release="iobe.gr, early in the following month (e.g. November 2026 on 2 December)",
+        access="PDF bulletin", notes="Not fetched: the same survey results reach DG ECFIN and Eurostat "
+                                     "earlier (headline indices identical; sector indices rescaled balances)")
     # Manual / licensed / not available
     add(id="bog_travel_receipts", source="Bank of Greece, balance of payments", block="tourism",
         freq="M", description="Travel receipts (non-resident spending in Greece), EUR mn",
@@ -138,7 +152,8 @@ def other_rows() -> list[dict]:
         publishable="outputs only", lag_days=1,
         release="first working day of the next month, 10:00 Athens (S&P release calendar)",
         access="licensed: put data/external/pmi_manuf.csv on the machine that runs the model",
-        notes="No services or composite PMI is compiled for Greece")
+        notes="Optional. The Commission/IOBE surveys (esi, conf_*, bcs_*) are used in its place; "
+              "no services or composite PMI is compiled for Greece")
     add(id="news_sentiment", source="Greek news, scored by an LLM", block="sentiment", freq="D",
         description="Daily economic sentiment and topic intensity from Greek news headlines",
         available="planned", publishable="outputs only", lag_days=0,

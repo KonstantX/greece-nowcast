@@ -18,6 +18,8 @@ any website:
       elstat_vehicles  ELSTAT calendar ("Issuing of motor vehicle licences") until stored
       mof_budget       Ministry of Finance calendar (preliminary ~15th, final ~25th) until stored
       gtrends          once a month, from the 2nd, if this month's download is missing
+      ecfin_bcs        Commission survey detail: from the 20th to the 5th, until the previous
+                       or current month's release is stored (published ~2 days before month end)
 If nothing is due, the workflow stops there, in seconds.
 
 `run` then asks Eurostat's table of contents when each due dataset was last updated, downloads
@@ -140,6 +142,12 @@ def extras_due(today: dt.date, sweep: bool) -> list[str]:
     gt = ROOT / "data" / "raw" / "gtrends"
     if today.day >= 2 and not any(gt.glob(f"{today:%Y-%m}-*.csv")):
         out.add("gtrends")
+    if today.day >= 20 or today.day <= 5:
+        bcs = ROOT / "data" / "raw" / "ecfin_bcs"
+        prev = (today.replace(day=1) - dt.timedelta(days=1))
+        want = f"{today:%Y-%m}" if today.day >= 20 else f"{prev:%Y-%m}"
+        if not (bcs / f"{want}.csv.gz").exists():
+            out.add("ecfin_bcs")
     return sorted(out)
 
 

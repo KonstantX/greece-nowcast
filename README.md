@@ -18,6 +18,7 @@ and builds tidy panels for the model. The nowcast model will follow.
 | ELSTAT (direct) | First registrations of cars and motorcycles | ELSTAT calendar |
 | Ministry of Finance | State budget revenue: VAT, excise, income taxes, from the monthly bulletin | Ministry calendar (15th and 25th) |
 | Google Trends | Search interest for labour, consumption and tourism terms | Monthly |
+| European Commission (DG ECFIN) surveys, run by IOBE | Full business and consumer survey detail: every question, sub-sector and industrial grouping | End of each month |
 
 Every series carries two flags in `data/processed/series_registry.csv`: **available** (can we
 get it reliably) and **publishable** (may the raw data be in this public repository). Licensed

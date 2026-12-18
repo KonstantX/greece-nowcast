@@ -4,7 +4,7 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
-from . import (catalog, ecb, elstat_vehicles, ergani, gtrends, ipto, mof_budget, private, paths,
+from . import (catalog, ecb, ecfin_bcs, elstat_vehicles, ergani, gtrends, ipto, mof_budget, private, paths,
                registry, vintages)
 from .periods import period_to_timestamp
 
@@ -118,7 +118,7 @@ def other_sources_monthly(log=print) -> pd.DataFrame:
         w = w.drop(columns=half)
         w.to_csv(paths.PROCESSED / "ecb_monthly.csv")
         frames.append(w)
-    for mod in (ipto, elstat_vehicles, mof_budget, gtrends):
+    for mod in (ipto, elstat_vehicles, mof_budget, gtrends, ecfin_bcs):
         try:
             r = mod.processed(log)
         except Exception as e:                         # one broken source must not stop the rest
