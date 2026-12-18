@@ -1,0 +1,20 @@
+# Temporary: checks whether GitHub's runners can download the Bank of Greece file.
+name: test Bank of Greece access
+on:
+  push:
+    branches: [claude/project-thread-nq3427]
+    paths: [.github/workflows/test-bog-access.yml, scripts/fetch_bog.py]
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pandas openpyxl requests
+      - run: python scripts/fetch_bog.py
+      - name: curl with browser headers
+        if: always()
+        run: curl -sS -o /tmp/b.xlsx -w "%{http_code} %{size_download}\n" -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64)" "https://www.bankofgreece.gr/RelatedDocuments/BPM6_Basic_data_of_Balance_of_Payments-Monthly_data.xlsx"

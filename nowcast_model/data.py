@@ -51,6 +51,8 @@ def publishable_columns() -> list[str]:
             key = fam[0] if fam else None
         if key is not None and str(reg.loc[key, "publishable"]).strip() == "yes":
             out.append(c)
+    if config.DROP_NEW:
+        out = [c for c in out if c not in config.NEW_SERIES]
     return out
 
 
@@ -111,7 +113,11 @@ def monthly_vintage(as_of) -> pd.DataFrame:
     lag = lags().reindex(x.columns).fillna(30)
     ends = x.index.end_time.normalize()
     avail = np.add.outer(ends.values, pd.to_timedelta(lag.values, unit="D").values) <= as_of.to_datetime64()
-    return x.where(avail)
+    x = x.where(avail)
+    q = [c for c in config.QUARTERLY_IN_MONTHLY if c in x.columns]
+    if q:
+        x[q] = x[q].ffill(limit=2)
+    return x
 
 
 # ---------------------------------------------------------------------------- GDP

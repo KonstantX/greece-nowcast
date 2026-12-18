@@ -1,6 +1,8 @@
 """Model configuration: series transforms, samples and the COVID treatment."""
 from __future__ import annotations
 
+import os
+
 import pandas as pd
 
 # How each monthly indicator is made stationary before modelling.
@@ -23,13 +25,17 @@ for s in ["ppi", "hicp", "hicp_core", "hicp_energy", "nights", "nights_foreign",
           "veh_moto_total", "veh_pcars_new", "veh_pcars_total", "veh_pcars_used",
           "budget_net_revenue", "budget_taxes", "budget_vat", "budget_vat_fuel", "budget_vat_other",
           "budget_excise_energy", "budget_vehicle_tax", "budget_income_tax_pers",
-          "budget_income_tax_corp"]:
+          "budget_income_tax_corp",
+          # Greece-specific additions (December 2026)
+          "flights_gr", "flights_athens", "flights_islands", "deposits_hh_stock",
+          "deposits_nfc_stock", "house_prices", "house_prices_real", "budget_exp_pib",
+          "budget_exp_invest"]:
     TRANSFORMS[s] = "yoy"
 for s in ["ergani_balance", "bop_ca", "credit_nfc_flow", "credit_hh_flow", "gt_unemployment",
           "gt_unemp_benefit", "gt_jobs", "gt_cars", "gt_mortgage", "gt_loan", "gt_eshop",
           "gt_greece_hotels", "gt_flights_athens", "gt_greek_islands"]:
     TRANSFORMS[s] = "d12"
-for s in ["unemp", "unemp_youth", "bond_10y"]:
+for s in ["unemp", "unemp_youth", "bond_10y", "spread_10y_de"]:
     TRANSFORMS[s] = "diff"
 for s in ["esi", "conf_ind", "conf_serv", "conf_cons", "conf_retail", "conf_constr", "eei",
           "cons_major_purch", "credit_nfc_yoy", "credit_hh_yoy", "credit_hh_cons_yoy",
@@ -45,6 +51,22 @@ DFM_SERIES = [
     "nights", "arrivals", "elec_cons", "ergani_hires", "ergani_balance",
     "credit_nfc_yoy", "credit_hh_yoy", "veh_pcars_new", "hicp_core",
 ]
+
+# Quarterly series kept in the monthly panel at the last month of each quarter. In a vintage the
+# latest published quarter is carried forward (up to 2 months) so that monthly models can use it.
+QUARTERLY_IN_MONTHLY = ["house_prices", "house_prices_real"]
+
+# Greece-specific indicators added in December 2026 (flights, deposits, spread, house prices,
+# public investment spending). Listed so that the backtest can be run with and without them:
+#   NOWCAST_DROP_NEW=1     leave them out of every model (the baseline)
+#   NOWCAST_DFM_NEW=1      also add the long ones to the dynamic factor model
+NEW_SERIES = ["flights_gr", "flights_athens", "flights_islands", "deposits_hh_stock",
+              "deposits_nfc_stock", "spread_10y_de", "house_prices", "house_prices_real",
+              "budget_exp_pib", "budget_exp_invest"]
+DFM_NEW = ["flights_gr", "deposits_hh_stock", "spread_10y_de", "house_prices"]
+DROP_NEW = os.environ.get("NOWCAST_DROP_NEW") == "1"
+if os.environ.get("NOWCAST_DFM_NEW") == "1":
+    DFM_SERIES = DFM_SERIES + DFM_NEW
 
 # Indicators with history back to the early 2000s: used by elastic net and boosting, which need
 # a complete feature matrix over the training sample.

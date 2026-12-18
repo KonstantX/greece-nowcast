@@ -14,6 +14,11 @@ Two datasets:
     the half-year. Monthly card spending is not published by any official source for Greece.
   * MIR (MFI interest rate statistics): volumes of NEW loans in the month, by purpose. These
     react faster than stocks. Released about 35 days after month end.
+  * BSI also gives deposits of Greek households and firms with Greek banks (stocks). They rise
+    with the tourist season and with EU fund inflows to firms, and fell sharply in 2015.
+  * IRS (long-term interest rates for convergence purposes, monthly averages of the 10-year
+    benchmark yield): Greece and Germany, for the Greek-German spread. Released in the first
+    days of the following month.
 """
 from __future__ import annotations
 
@@ -42,10 +47,18 @@ SERIES = {
     "newloans_hh_cons": ("MIR", "M.GR.B.A2B.A.B.A.2250.EUR.N", "New consumer loans to households, EUR mn", "dlog_yoy"),
     "newloans_hh_house": ("MIR", "M.GR.B.A2C.A.B.A.2250.EUR.N", "New housing loans to households, EUR mn", "dlog_yoy"),
     "newloans_soleprop": ("MIR", "M.GR.B.A2D.A.B.A.2253.EUR.N", "New loans to sole proprietors, EUR mn", "dlog_yoy"),
+    # BSI: deposits held at Greek MFIs (excl. Bank of Greece), stocks, EUR mn
+    "deposits_hh_stock": ("BSI", "M.GR.N.A.L20.A.1.U2.2250.Z01.E", "Deposits of households, stock, EUR mn", "dlog_yoy"),
+    "deposits_nfc_stock": ("BSI", "M.GR.N.A.L20.A.1.U2.2240.Z01.E", "Deposits of non-financial corporations, stock, EUR mn", "dlog_yoy"),
+    # IRS: 10-year benchmark government bond yields, monthly average, %
+    "yield_10y_gr": ("IRS", "M.GR.L.L40.CI.0000.EUR.N.Z", "Greek 10-year government bond yield, monthly average, %", "level"),
+    "yield_10y_de": ("IRS", "M.DE.L.L40.CI.0000.EUR.N.Z", "German 10-year government bond yield, monthly average, %", "level"),
     # PCP (payment statistics): the only official card-spending figure, half-yearly
     "cards_value_h": ("PCP", "H.GR.W0.W0.CP0.1._T._T.PCS_ALL._Z._X._Z.N.EUR", "Value of card payments by Greek-issued cards, EUR mn, half-yearly", "dlog_yoy"),
 }
-LAG = {"BSI": 28, "MIR": 35, "PCP": 120}
+LAG = {"BSI": 28, "MIR": 35, "PCP": 120, "IRS": 5}
+# derived from the series above in processed()
+DERIVED = {"spread_10y_de": "Greek minus German 10-year government bond yield, percentage points"}
 
 
 def _keys_by_dataset() -> dict[str, list[str]]:
@@ -111,5 +124,7 @@ def processed(log=print) -> pd.DataFrame | None:
     df["value"] = pd.to_numeric(df["OBS_VALUE"])
     w = df.pivot_table(index="date", columns="series", values="value", aggfunc="last")
     w = w[[s for s in SERIES if s in w.columns]]
+    if {"yield_10y_gr", "yield_10y_de"} <= set(w.columns):
+        w["spread_10y_de"] = w["yield_10y_gr"] - w["yield_10y_de"]
     log(f"  ecb: {w.shape[1]} series, {w.index.min():%Y-%m} to {w.index.max():%Y-%m}")
     return w

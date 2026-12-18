@@ -25,7 +25,7 @@ from __future__ import annotations
 
 import pandas as pd
 
-from . import catalog, ecb, ecfin_bcs, gtrends, paths
+from . import bis, bog_bop, catalog, derived, ecb, ecfin_bcs, ember, eurocontrol, gtrends, paths
 
 COLS = ["id", "source", "block", "freq", "description", "available", "publishable", "lag_days",
         "release", "access", "notes"]
@@ -77,12 +77,50 @@ def other_rows() -> list[dict]:
         release="no fixed date; reports page checked Mondays and Thursdays", access="PDF/Word reports")
     # ECB (Bank of Greece data)
     for sid, (ds, key, desc, _) in ecb.SERIES.items():
-        add(id=sid, source=f"ECB Data Portal {ds} (Bank of Greece)", block="credit" if ds != "PCP" else "payments",
-            freq="H" if ds == "PCP" else "M", description=desc, available="yes", publishable="yes",
-            lag_days=ecb.LAG[ds], access="ECB data API",
+        block = ("payments" if ds == "PCP" else "financial" if ds == "IRS"
+                 else "deposits" if sid.startswith("deposits") else "credit")
+        add(id=sid, source=f"ECB Data Portal {ds} ({'national central banks' if ds == 'IRS' else 'Bank of Greece'})",
+            block=block, freq="H" if ds == "PCP" else "M", description=desc, available="yes",
+            publishable="yes", lag_days=ecb.LAG[ds], access="ECB data API",
             release={"BSI": "ECB monetary developments press release (about 28 days after the month)",
                      "MIR": "ECB MFI interest rate statistics (about 5 weeks after the month)",
-                     "PCP": "ECB payment statistics, half-yearly"}[ds])
+                     "PCP": "ECB payment statistics, half-yearly",
+                     "IRS": "ECB long-term interest rate statistics, first days of the next month"}[ds])
+    for sid, desc in ecb.DERIVED.items():
+        add(id=sid, source="ECB Data Portal IRS (derived)", block="financial", freq="M",
+            description=desc, available="yes", publishable="yes", lag_days=ecb.LAG["IRS"],
+            release="with the IRS yields", access="computed from yield_10y_gr and yield_10y_de")
+    # EUROCONTROL flights
+    for sid, desc in [("flights_gr", "IFR flights (arrivals + departures) at 13 Greek airports, monthly sum of daily counts"),
+                      ("flights_athens", "IFR flights at Athens airport (LGAV), monthly sum"),
+                      ("flights_islands", "IFR flights at 11 island and regional tourist airports, monthly sum")]:
+        add(id=sid, source="EUROCONTROL Aviation Intelligence Portal, airport traffic", block="tourism",
+            freq="D", description=desc, available="yes", publishable="yes", lag_days=eurocontrol.LAG,
+            release="yearly CSV refreshed early each month with the previous month's days",
+            access="CSV download (aiu-portal.netlify.app/csv)",
+            notes="Daily from 2016; panel holds complete months only")
+    add(id="elec_price", source="Ember European wholesale electricity prices (HEnEx day-ahead via ENTSO-E)",
+        block="energy", freq="D", description="Wholesale electricity price, day-ahead, EUR/MWh (monthly mean in the panel)",
+        available="yes", publishable="yes", lag_days=ember.LAG, release="daily CSV, updated daily",
+        access="Ember open CSV (CC-BY-4.0)", notes="Daily from 2015")
+    # Derived: short-stay platform nights and deflated series
+    for sid in ["shortstay_nights", "shortstay_nights_foreign"]:
+        add(id=sid, source="Eurostat tour_ce_omn12", block="tourism", freq="M",
+            description=derived.DESCRIPTIONS[sid], available="yes", publishable="yes", lag_days=150,
+            release="Eurostat experimental statistics, quarterly batches", access="Eurostat API",
+            notes="Airbnb, Booking, Expedia, Tripadvisor data shared with Eurostat; from 2018")
+    for sid, (nom, defl) in {**derived.REAL_M, **derived.REAL_Q}.items():
+        add(id=sid, source=f"derived: {nom} / {defl}", block="real (deflated)",
+            freq="Q" if sid in derived.REAL_Q else "M", description=derived.DESCRIPTIONS[sid],
+            available="yes", publishable="yes", lag_days="", release="with its nominal series",
+            access="computed in nowcast_data/derived.py", notes="Consumer or producer prices as proxy deflator")
+    # BIS house prices (Bank of Greece index)
+    for sid, (key, desc) in bis.SERIES.items():
+        add(id=sid, source="BIS selected residential property prices (Bank of Greece)", block="real estate",
+            freq="Q", description=desc, available="yes", publishable="yes", lag_days=bis.LAG,
+            release="Bank of Greece about 8 weeks after the quarter; BIS quarterly update",
+            access="BIS SDMX API (WS_SPP)",
+            notes="Only Greek house price index; not in Eurostat or ECB. Quarter dated at its last month")
     # IPTO
     for sid, desc in [("elec_load_net", "System load net of pumping, MWh (daily; monthly sums in the panel)"),
                       ("elec_load_hv150", "Load of consumers on the 150 kV grid (large industry), MWh")]:
@@ -106,12 +144,21 @@ def other_rows() -> list[dict]:
                     ("vat_fuel", "VAT on petroleum products"), ("excise_energy", "Excise duty on energy products"),
                     ("vehicle_tax", "Vehicle registration tax"),
                     ("income_tax_pers", "Income tax paid by individuals"),
-                    ("income_tax_corp", "Corporate income tax")]:
+                    ("income_tax_corp", "Corporate income tax"),
+                    ("exp_wages", "Compensation of employees (state wage bill)"),
+                    ("exp_transfers", "Transfers (social security funds, hospitals, local government)"),
+                    ("exp_purchases", "Purchases of goods and services"),
+                    ("exp_fixed_assets", "Acquisitions of fixed assets (mostly defence equipment)"),
+                    ("exp_pib", "Public Investment Budget (PDE) spending"),
+                    ("exp_rrf", "Recovery and Resilience Facility spending"),
+                    ("exp_invest", "Public investment spending: PDE plus RRF")]:
         add(id=f"budget_{v}", source="Ministry of Finance, state budget execution bulletin",
             block="fiscal", freq="M", description=f"{desc}, EUR mn, cash basis", available="yes",
             publishable="yes", lag_days=15,
             release="Ministry release calendar: preliminary about the 15th, final about the 25th",
-            access="Excel/PDF bulletin", notes="Monthly = difference of year-to-date figures; from 2020")
+            access="Excel/PDF bulletin",
+            notes="Monthly = difference of year-to-date figures; from 2019 (revenue detail from final "
+                  "bulletins, spending from Table 1 of every bulletin)")
     # Eurostat-sourced additions are in eurostat_rows (oil deliveries, BoP services)
     # Google Trends
     for sid, (term, geo, block) in gtrends.TERMS.items():
@@ -135,13 +182,14 @@ def other_rows() -> list[dict]:
         access="PDF bulletin", notes="Not fetched: the same survey results reach DG ECFIN and Eurostat "
                                      "earlier (headline indices identical; sector indices rescaled balances)")
     # Manual / licensed / not available
-    add(id="bog_travel_receipts", source="Bank of Greece, balance of payments", block="tourism",
-        freq="M", description="Travel receipts (non-resident spending in Greece), EUR mn",
-        available="manual", publishable="yes", lag_days=52,
-        release="BoG monthly balance of payments press release (about day 20 of month t+2)",
-        access="bankofgreece.gr Excel: blocks scripts and cloud machines (HTTP 403); "
-               "download by hand into data/manual/",
-        notes="Eurostat bop_c6_m has total services exports (bop_serv_exp) automatically, not travel alone")
+    for sid, desc in bog_bop.DESCRIPTIONS.items():
+        add(id=sid, source="Bank of Greece, balance of payments monthly data",
+            block="tourism" if "travel" in sid else "external", freq="M", description=desc,
+            available="manual", publishable="yes", lag_days=bog_bop.LAG,
+            release="BoG monthly balance of payments press release (about day 20 of month t+2)",
+            access="bankofgreece.gr Excel (refuses cloud machines): scripts/fetch_bog.py or "
+                   "scripts/fetch_bog.ps1 on a PC into data/manual/bog_bop_monthly.xlsx",
+            notes="From 2002. Eurostat's monthly BoP for Greece has only total services")
     add(id="bog_card_spending", source="Bank of Greece / DIAS", block="consumption", freq="M",
         description="Monthly card spending", available="no", publishable="no", lag_days="",
         release="", access="not published monthly",
@@ -163,7 +211,15 @@ def other_rows() -> list[dict]:
 
 
 def table() -> pd.DataFrame:
-    return pd.DataFrame(eurostat_rows() + other_rows(), columns=COLS)
+    t = pd.DataFrame(eurostat_rows() + other_rows(), columns=COLS)
+    # a deflated series arrives with the later of its nominal series and its deflator
+    lag = t.set_index("id")["lag_days"]
+    for sid, (nom, defl) in {**derived.REAL_M, **derived.REAL_Q}.items():
+        both = [lag.get(nom), lag.get(defl)]
+        both = [float(x) for x in both if x not in (None, "") and pd.notna(x)]
+        if both:
+            t.loc[t["id"] == sid, "lag_days"] = max(both)
+    return t
 
 
 def build(log=print) -> pd.DataFrame:
