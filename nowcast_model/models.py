@@ -287,16 +287,12 @@ def boosting(v: data.Vintage, targets: list[pd.Period], seed: int = 0) -> dict:
 # ---------------------------------------------------------------------------- dynamic factor model
 
 
-def dfm(v: data.Vintage, targets: list[pd.Period], series: list[str] | None = None,
-        factors: int = 1, factor_order: int = 2, maxiter: int = 200, return_results: bool = False):
-    """Mixed-frequency dynamic factor model (statsmodels DynamicFactorMQ, EM estimation).
-    Monthly indicators load on common factor(s); quarterly GDP growth is linked to the monthly
-    factor through the Mariano-Murasawa restriction. COVID months/quarters are set to missing."""
-    from statsmodels.tsa.statespace.dynamic_factor_mq import DynamicFactorMQ
-
+def dfm_inputs(v: data.Vintage, series: list[str] | None = None) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Monthly and quarterly data exactly as the dynamic factor model sees them: winsorised
+    indicators from EST_START, COVID months/quarters set to missing, series with fewer than 36
+    observations dropped, GDP cut at the end of the monthly sample."""
     series = [c for c in (series or config.DFM_SERIES) if c in v.x.columns]
     start = config.EST_START.asfreq("M", how="start")
-    end = max(t.asfreq("M", how="end") for t in targets)
     xm = winsorize(v.x[series]).loc[start:]
     xm = xm.reindex(pd.period_range(start, xm.index.max(), freq="M"))
     xm.loc[xm.index.isin(config.COVID_M)] = np.nan
@@ -306,9 +302,27 @@ def dfm(v: data.Vintage, targets: list[pd.Period], series: list[str] | None = No
     yq = yq.to_frame("gdp")
     # quarterly data must not extend past the monthly sample
     yq = yq[yq.index.asfreq("M", how="end") <= xm.index.max()]
+    return xm, yq
+
+
+def dfm(v: data.Vintage, targets: list[pd.Period], series: list[str] | None = None,
+        factors=1, factor_order=2, maxiter: int = 200, return_results: bool = False,
+        factor_multiplicities=None):
+    """Mixed-frequency dynamic factor model (statsmodels DynamicFactorMQ, EM estimation).
+    Monthly indicators load on common factor(s); quarterly GDP growth is linked to the monthly
+    factor through the Mariano-Murasawa restriction. COVID months/quarters are set to missing.
+    `factors` may be a number of global factors or a {series: [factor names]} block structure
+    (series without an entry are dropped from it by statsmodels, so list every input and gdp)."""
+    from statsmodels.tsa.statespace.dynamic_factor_mq import DynamicFactorMQ
+
+    xm, yq = dfm_inputs(v, series)
+    if isinstance(factors, dict):
+        factors = {k: f for k, f in factors.items() if k in xm.columns or k == "gdp"}
+    end = max(t.asfreq("M", how="end") for t in targets)
     with warnings.catch_warnings():
         warnings.simplefilter("ignore")
         mod = DynamicFactorMQ(xm, endog_quarterly=yq, factors=factors, factor_orders=factor_order,
+                              factor_multiplicities=factor_multiplicities,
                               idiosyncratic_ar1=True, standardize=True)
         res = mod.fit(disp=False, maxiter=maxiter, tolerance=1e-6)
         horizon = (end - xm.index.max()).n

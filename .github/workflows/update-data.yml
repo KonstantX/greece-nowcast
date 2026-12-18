@@ -68,3 +68,17 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Data update $(TZ=Europe/Athens date +%Y-%m-%d): ${{ steps.fetch.outputs.summary }}"
           git push
+
+      # Real-time record of the frozen DFM-14 nowcast: logged only when its inputs changed
+      # (results/live/dfm14: nowcast, data vintage, news decomposition since the last run)
+      - name: Live DFM-14 nowcast
+        if: steps.plan.outputs.run == 'true'
+        run: |
+          git pull --rebase --quiet || true
+          python scripts/live_dfm14.py
+          git add results/live
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "DFM-14 live nowcast $(TZ=Europe/Athens date +%Y-%m-%d)"
+          git push
