@@ -33,11 +33,12 @@ BIAS_FROM = pd.Period("2022Q1", "Q")
 
 
 def predict(v: data.Vintage, targets: dict[pd.Period, int], series=SERIES, factors=FACTORS,
-            factor_order=FACTOR_ORDER, factor_multiplicities=None):
+            factor_order=FACTOR_ORDER, factor_multiplicities=None, est_start=None):
     """Forecasts {target: q/q %} for {target: horizon}, plus the fitted results."""
     pred, res = models.dfm(v, list(targets), series=series, factors=factors,
                            factor_order=factor_order, return_results=True,
-                           factor_multiplicities=factor_multiplicities)
+                           factor_multiplicities=factor_multiplicities,
+                           est_start=est_start)
     if any(h >= 3 for h in targets.values()):
         smoothed = res.predict(information_set="smoothed")["gdp"]
         pred = {q: float(smoothed.get(q.asfreq("M", how="end"), pred[q])) if h >= 3 else pred[q]

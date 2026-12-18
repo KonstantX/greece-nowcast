@@ -197,15 +197,17 @@ def bridge_single(v: data.Vintage, col: str, target: pd.Period, xw: pd.DataFrame
     return _ols_predict(beta, np.array([xT, yl]))
 
 
-def bridge_pool(v: data.Vintage, targets: list[pd.Period], cols: list[str] | None = None) -> dict:
+def bridge_pool(v: data.Vintage, targets: list[pd.Period], cols: list[str] | None = None,
+                return_parts: bool = False) -> dict:
     xw = winsorize(v.x)
     cols = cols or list(xw.columns)
-    out = {}
+    out, parts = {}, {}
     for t in targets:
-        f = [bridge_single(v, c, t, xw) for c in cols]
-        f = [val for val in f if val is not None and np.isfinite(val)]
-        out[t] = float(np.mean(f)) if f else np.nan
-    return out
+        f = {c: bridge_single(v, c, t, xw) for c in cols}
+        f = {c: val for c, val in f.items() if val is not None and np.isfinite(val)}
+        parts[t] = f
+        out[t] = float(np.mean(list(f.values()))) if f else np.nan
+    return (out, parts) if return_parts else out
 
 
 # ---------------------------------------------------------------------------- machine learning
@@ -287,17 +289,19 @@ def boosting(v: data.Vintage, targets: list[pd.Period], seed: int = 0) -> dict:
 # ---------------------------------------------------------------------------- dynamic factor model
 
 
-def dfm_inputs(v: data.Vintage, series: list[str] | None = None) -> tuple[pd.DataFrame, pd.DataFrame]:
+def dfm_inputs(v: data.Vintage, series: list[str] | None = None,
+               est_start: pd.Period | None = None) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Monthly and quarterly data exactly as the dynamic factor model sees them: winsorised
     indicators from EST_START, COVID months/quarters set to missing, series with fewer than 36
     observations dropped, GDP cut at the end of the monthly sample."""
     series = [c for c in (series or config.DFM_SERIES) if c in v.x.columns]
-    start = config.EST_START.asfreq("M", how="start")
+    est_start = est_start or config.EST_START
+    start = est_start.asfreq("M", how="start")
     xm = winsorize(v.x[series]).loc[start:]
     xm = xm.reindex(pd.period_range(start, xm.index.max(), freq="M"))
     xm.loc[xm.index.isin(config.COVID_M)] = np.nan
     xm = xm.loc[:, xm.notna().sum() >= 36]
-    yq = v.y.loc[config.EST_START:].copy()
+    yq = v.y.loc[est_start:].copy()
     yq[yq.index.isin(config.COVID_Q)] = np.nan
     yq = yq.to_frame("gdp")
     # quarterly data must not extend past the monthly sample
@@ -307,7 +311,7 @@ def dfm_inputs(v: data.Vintage, series: list[str] | None = None) -> tuple[pd.Dat
 
 def dfm(v: data.Vintage, targets: list[pd.Period], series: list[str] | None = None,
         factors=1, factor_order=2, maxiter: int = 200, return_results: bool = False,
-        factor_multiplicities=None):
+        factor_multiplicities=None, est_start: pd.Period | None = None):
     """Mixed-frequency dynamic factor model (statsmodels DynamicFactorMQ, EM estimation).
     Monthly indicators load on common factor(s); quarterly GDP growth is linked to the monthly
     factor through the Mariano-Murasawa restriction. COVID months/quarters are set to missing.
@@ -315,7 +319,7 @@ def dfm(v: data.Vintage, targets: list[pd.Period], series: list[str] | None = No
     (series without an entry are dropped from it by statsmodels, so list every input and gdp)."""
     from statsmodels.tsa.statespace.dynamic_factor_mq import DynamicFactorMQ
 
-    xm, yq = dfm_inputs(v, series)
+    xm, yq = dfm_inputs(v, series, est_start)
     if isinstance(factors, dict):
         factors = {k: f for k, f in factors.items() if k in xm.columns or k == "gdp"}
     end = max(t.asfreq("M", how="end") for t in targets)

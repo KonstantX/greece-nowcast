@@ -1,0 +1,23 @@
+model,2026Q4,2027Q1
+AR(1),0.3012,0.1818
+"AR(1), bias-corrected",0.6646,0.5453
+Bridge pool,0.3654,0.4071
+U-MIDAS pool,0.3984,0.3717
+DFM-14,0.7361,0.6156
+"DFM-14, bias-corrected",0.5224,0.4019
+DFM-14 from 2008,0.5940,0.4513
+"DFM-14 from 2008, bias-corrected",0.4080,0.2652
+DFM-14 rolling 10y,0.6665,0.6386
+"DFM-14 rolling 10y, bias-corrected",0.4240,0.3961
+DFM-14 + flights from 2008,0.5095,0.3303
+DFM-14 + tourism factor,0.7941,0.6531
+Sector-block DFM,1.1976,1.1967
+Top 1 indicators,0.0878,0.5851
+Top 3 indicators,0.1626,0.5031
+Top 5 indicators,0.2426,0.4877
+Top 10 indicators,0.2585,0.4383
+"Top 5 indicators, bias-corrected",0.3789,0.6239
+DFM-14 + top 3 indicators,0.4493,0.5594
+DFM-14 + top 5 indicators,0.4893,0.5516
+"DFM-14 + top 5 indicators, bias-corrected",0.4506,0.5129
+"DFM-14 + top 5, each bias-corrected",0.4506,0.5129
