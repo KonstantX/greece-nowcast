@@ -1,0 +1,21 @@
+model,variant,2026Q4,2027Q1
+AR(1),"decay 4q, half the bias",0.4999,0.3806
+AR(1),"decay, half-life 4q",0.6987,0.5793
+AR(1),none,0.3012,0.1818
+AR(1),window 8,0.6743,0.5550
+AR(1),"window 8, from 2022 (live rule)",0.6743,0.5550
+Bridge pool,"decay 4q, half the bias",0.4643,0.5061
+Bridge pool,"decay, half-life 4q",0.5633,0.6050
+Bridge pool,none,0.3654,0.4071
+Bridge pool,window 8,0.5332,0.5749
+Bridge pool,"window 8, from 2022 (live rule)",0.5332,0.5749
+DFM-14,"decay 4q, half the bias",0.6427,0.5223
+DFM-14,"decay, half-life 4q",0.5493,0.4289
+DFM-14,none,0.7361,0.6156
+DFM-14,window 8,0.5321,0.4117
+DFM-14,"window 8, from 2022 (live rule)",0.5321,0.4117
+DFM-14 + top 5 indicators,"decay 4q, half the bias",0.4799,0.5423
+DFM-14 + top 5 indicators,"decay, half-life 4q",0.4705,0.5329
+DFM-14 + top 5 indicators,none,0.4893,0.5516
+DFM-14 + top 5 indicators,window 8,0.4603,0.5227
+DFM-14 + top 5 indicators,"window 8, from 2022 (live rule)",0.4603,0.5227
