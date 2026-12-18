@@ -22,6 +22,7 @@ any website:
                        days are stored (the yearly file is refreshed early each month)
       bis              house prices (quarterly): with the Monday sweep
       ember            daily wholesale electricity price: Mondays and Thursdays
+      golden_visa      Ministry of Migration monthly annex: with the Monday sweep
       ecfin_bcs        Commission survey detail: from the 20th to the 5th, until the previous
                        or current month's release is stored (published ~2 days before month end)
 If nothing is due, the workflow stops there, in seconds.
@@ -160,6 +161,7 @@ def extras_due(today: dt.date, sweep: bool) -> list[str]:
             out.add("eurocontrol")
     if sweep:
         out.add("bis")
+        out.add("golden_visa")
     if sweep or today.weekday() in ERGANI_WEEKDAYS:
         out.add("ember")
     gt = ROOT / "data" / "raw" / "gtrends"

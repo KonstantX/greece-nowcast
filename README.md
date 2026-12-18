@@ -29,7 +29,7 @@ series such as the PMI are used only on a machine that has them (`data/external/
 committed); this repository and the public site then show only model outputs.
 
 Full list with codes, coverage and caveats: [docs/data_sources.md](docs/data_sources.md),
-[docs/ergani.md](docs/ergani.md) and, for the planned news index, [docs/news_sentiment.md](docs/news_sentiment.md). Current series list: `data/processed/series_catalog.csv`.
+[docs/ergani.md](docs/ergani.md), [docs/greek_indicators.md](docs/greek_indicators.md) (Greece-specific additions and how they test) and, for the planned news index, [docs/news_sentiment.md](docs/news_sentiment.md). Current series list: `data/processed/series_catalog.csv`.
 
 ## How updates are scheduled
 

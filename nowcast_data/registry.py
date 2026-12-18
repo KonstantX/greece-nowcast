@@ -25,7 +25,7 @@ from __future__ import annotations
 
 import pandas as pd
 
-from . import bis, bog_bop, catalog, derived, ecb, ecfin_bcs, ember, eurocontrol, gtrends, paths
+from . import bis, bog_bop, catalog, derived, ecb, ecfin_bcs, ember, eurocontrol, golden_visa, gtrends, paths
 
 COLS = ["id", "source", "block", "freq", "description", "available", "publishable", "lag_days",
         "release", "access", "notes"]
@@ -114,6 +114,12 @@ def other_rows() -> list[dict]:
             freq="Q" if sid in derived.REAL_Q else "M", description=derived.DESCRIPTIONS[sid],
             available="yes", publishable="yes", lag_days="", release="with its nominal series",
             access="computed in nowcast_data/derived.py", notes="Consumer or producer prices as proxy deflator")
+    for sid, desc in [("gv_applications", "Golden visa: initial investor residence permit applications filed in the month"),
+                      ("gv_issued", "Golden visa: initial investor residence permits issued in the month")]:
+        add(id=sid, source="Ministry of Migration, monthly legal migration fact sheet (annex B)",
+            block="real estate", freq="M", description=desc, available="yes", publishable="yes",
+            lag_days=golden_visa.LAG, release="monthly annex, no fixed date (about 4-6 weeks after the month)",
+            access="PDF annex, tables 13b and 15", notes="From 2021-03; breaks at the 2023-2024 threshold rises")
     # BIS house prices (Bank of Greece index)
     for sid, (key, desc) in bis.SERIES.items():
         add(id=sid, source="BIS selected residential property prices (Bank of Greece)", block="real estate",
