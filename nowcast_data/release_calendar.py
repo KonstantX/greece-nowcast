@@ -54,6 +54,8 @@ ELSTAT_MAP: list[tuple[str, list[str]]] = [
     (r"harmoni[sz]ed index of consumer prices", ["prc_hicp_minr"]),
     (r"commercial transactions of greece", ["ei_eteu27_2020_m"]),
     (r"arrivals and nights spent", ["tour_occ_nim", "tour_occ_arm"]),
+    (r"index of wages cost", ["lc_lci_r2_q"]),
+    (r"job vacancies", ["jvs_q_r21"]),
 ]
 ECFIN_SURVEYS = ["ei_bssi_m_r2", "ei_bsee_m_r2", "ei_bsco_m"]
 WINDOW_DAYS = 10            # keep looking for a release on Eurostat for this many days

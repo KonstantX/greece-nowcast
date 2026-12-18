@@ -10,7 +10,7 @@ and builds tidy panels for the model. The nowcast model will follow.
 
 | Source | What | How often |
 |---|---|---|
-| Eurostat API | 53 series for Greece: quarterly national accounts, industry, retail, services, construction, labour, prices, trade, tourism, energy, EC business and consumer surveys, bond yields | On ELSTAT / EC release days |
+| Eurostat API | 55 series for Greece: quarterly national accounts, industry, retail, services, construction, labour, prices, trade, tourism, energy, EC business and consumer surveys, bond yields | On ELSTAT / EC release days |
 | OECD revisions database | Monthly vintages of Greek GDP, its components, IP, retail, CPI, unemployment, employment back to 1999-2004 | Monthly edition |
 | Ministry of Labour (ERGANI) | Private-sector hires, exits and net balance, parsed from the public monthly reports, 2001 to date | When a new report appears |
 
