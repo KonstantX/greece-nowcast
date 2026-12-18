@@ -146,9 +146,20 @@ def blocked_series() -> set[str]:
         return set()
     cat = pd.read_csv(path, dtype=str)
     if "publishable" not in cat.columns:
-        return set()
+        return blocked_by_registry()
     flag = cat["publishable"].fillna("true").str.strip().str.lower()
-    return set(cat.loc[flag.isin(["false", "0", "no", "n"]), "series"])
+    return set(cat.loc[flag.isin(["false", "0", "no", "n"]), "series"]) | blocked_by_registry()
+
+
+def blocked_by_registry() -> set[str]:
+    """Series whose raw data may not be published per data/processed/series_registry.csv
+    (publishable other than 'yes', e.g. 'outputs only' for licensed PMI)."""
+    path = PROCESSED / "series_registry.csv"
+    if not path.exists():
+        return set()
+    reg = pd.read_csv(path, dtype=str)
+    flag = reg["publishable"].fillna("yes").str.strip().str.lower()
+    return set(reg.loc[flag != "yes", "id"])
 
 
 def load_series() -> dict[str, pd.Series]:

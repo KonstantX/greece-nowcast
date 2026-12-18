@@ -7,6 +7,12 @@ Sources
     the second-to-last working day of the month in almost all months, so a rule is used.
   * ERGANI and the OECD revisions database have no fixed dates; they are checked on a weekly
     sweep (see scripts/scheduled_update.py).
+  * Ministry of Finance budget bulletins: the ministry's release calendar page (preliminary about
+    the 15th, final about the 25th). Dataset `mof_budget`.
+  * ELSTAT vehicle licences (`elstat_vehicles`) come from ELSTAT's own calendar, like the rest.
+  * Rule-based sources with no published calendar are scheduled in scripts/scheduled_update.py:
+    IPTO daily load (Mondays and Thursdays), ECB credit (weekdays from the 25th to the 5th),
+    Google Trends (once a month).
 
 Our data come from the Eurostat API, which picks up ELSTAT's figures on the release day or a few
 days later. A release date therefore says when to START looking; the scheduler keeps checking
@@ -56,6 +62,8 @@ ELSTAT_MAP: list[tuple[str, list[str]]] = [
     (r"arrivals and nights spent", ["tour_occ_nim", "tour_occ_arm"]),
     (r"index of wages cost", ["lc_lci_r2_q"]),
     (r"job vacancies", ["jvs_q_r21"]),
+    # not on Eurostat: fetched from ELSTAT directly (nowcast_data/elstat_vehicles.py)
+    (r"issuing of motor vehicle licen[cs]es", ["elstat_vehicles"]),
 ]
 ECFIN_SURVEYS = ["ei_bssi_m_r2", "ei_bsee_m_r2", "ei_bsco_m"]
 WINDOW_DAYS = 10            # keep looking for a release on Eurostat for this many days
@@ -188,7 +196,15 @@ def build(years: list[int] | None = None, log=print) -> pd.DataFrame:
     years already in the file are kept."""
     today = dt.date.today()
     years = years or [today.year, today.year + 1]
-    new = pd.concat([elstat(years, log), ecfin_surveys(years)], ignore_index=True)
+    parts = [elstat(years, log), ecfin_surveys(years)]
+    try:                                    # Ministry of Finance budget bulletins
+        from . import mof_budget
+        mof = mof_budget.calendar_rows(years)
+        log(f"  Ministry of Finance: {len(mof)} bulletin dates")
+        parts.append(mof)
+    except Exception as e:
+        log(f"  Ministry of Finance calendar unavailable ({e})")
+    new = pd.concat(parts, ignore_index=True)
     new["date"] = pd.to_datetime(new["date"]).dt.strftime("%Y-%m-%d")
     if CALENDAR_FILE.exists():
         old = pd.read_csv(CALENDAR_FILE, dtype=str, keep_default_na=False)

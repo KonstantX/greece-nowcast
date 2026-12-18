@@ -1,0 +1,82 @@
+{
+ "series": {
+  "credit_nfc_stock": [
+   "BSI",
+   "M.GR.N.A.A20.A.1.U2.2240.Z01.E",
+   "Loans to non-financial corporations, stock, EUR mn",
+   "level"
+  ],
+  "credit_nfc_flow": [
+   "BSI",
+   "M.GR.N.A.A20.A.4.U2.2240.Z01.E",
+   "Loans to non-financial corporations, monthly transactions, EUR mn",
+   "level"
+  ],
+  "credit_nfc_yoy": [
+   "BSI",
+   "M.GR.N.A.A20.A.I.U2.2240.Z01.A",
+   "Loans to non-financial corporations, annual growth rate, %",
+   "level"
+  ],
+  "credit_hh_stock": [
+   "BSI",
+   "M.GR.N.A.A20.A.1.U2.2250.Z01.E",
+   "Loans to households, stock, EUR mn",
+   "level"
+  ],
+  "credit_hh_flow": [
+   "BSI",
+   "M.GR.N.A.A20.A.4.U2.2250.Z01.E",
+   "Loans to households, monthly transactions, EUR mn",
+   "level"
+  ],
+  "credit_hh_yoy": [
+   "BSI",
+   "M.GR.N.A.A20.A.I.U2.2250.Z01.A",
+   "Loans to households, annual growth rate, %",
+   "level"
+  ],
+  "credit_hh_cons_yoy": [
+   "BSI",
+   "M.GR.N.A.A21.A.I.U2.2250.Z01.A",
+   "Consumer credit to households, annual growth rate, %",
+   "level"
+  ],
+  "credit_hh_house_yoy": [
+   "BSI",
+   "M.GR.N.A.A22.A.I.U2.2250.Z01.A",
+   "Housing loans to households, annual growth rate, %",
+   "level"
+  ],
+  "newloans_nfc_small": [
+   "MIR",
+   "M.GR.B.A2A.A.B.0.2240.EUR.N",
+   "New loans to corporations up to EUR 1mn, EUR mn",
+   "dlog_yoy"
+  ],
+  "newloans_hh_cons": [
+   "MIR",
+   "M.GR.B.A2B.A.B.A.2250.EUR.N",
+   "New consumer loans to households, EUR mn",
+   "dlog_yoy"
+  ],
+  "newloans_hh_house": [
+   "MIR",
+   "M.GR.B.A2C.A.B.A.2250.EUR.N",
+   "New housing loans to households, EUR mn",
+   "dlog_yoy"
+  ],
+  "newloans_soleprop": [
+   "MIR",
+   "M.GR.B.A2D.A.B.A.2253.EUR.N",
+   "New loans to sole proprietors, EUR mn",
+   "dlog_yoy"
+  ],
+  "cards_value_h": [
+   "PCP",
+   "H.GR.W0.W0.CP0.1._T._T.PCS_ALL._Z._X._Z.N.EUR",
+   "Value of card payments by Greek-issued cards, EUR mn, half-yearly",
+   "dlog_yoy"
+  ]
+ }
+}

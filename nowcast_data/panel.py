@@ -4,7 +4,8 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
-from . import catalog, ergani, paths, vintages
+from . import (catalog, ecb, ecfin_bcs, elstat_vehicles, ergani, gtrends, ipto, mof_budget, private, paths,
+               registry, vintages)
 from .periods import period_to_timestamp
 
 
@@ -106,6 +107,50 @@ def oecd_first_release(long: pd.DataFrame, series: str = "gdp") -> pd.DataFrame:
 ERGANI_PANEL_COLS = ["hires", "exits", "exits_dismissal_fixed_term", "exits_voluntary", "balance",
                      "hires_full_time", "hires_part_time", "hires_rotating"]
 
+def other_sources_monthly(log=print) -> pd.DataFrame:
+    """Monthly columns from the non-Eurostat sources that may be published (each optional:
+    a source with no stored data yet is skipped)."""
+    frames = []
+    w = ecb.processed(log)
+    if w is not None:
+        half = [c for c in w.columns if c.endswith("_h")]
+        w[half].dropna(how="all").to_csv(paths.PROCESSED / "ecb_halfyearly.csv")
+        w = w.drop(columns=half)
+        w.to_csv(paths.PROCESSED / "ecb_monthly.csv")
+        frames.append(w)
+    for mod in (ipto, elstat_vehicles, mof_budget, gtrends, ecfin_bcs):
+        try:
+            r = mod.processed(log)
+        except Exception as e:                         # one broken source must not stop the rest
+            log(f"  {mod.__name__}: processing failed ({e})")
+            continue
+        if isinstance(r, dict):
+            r = r.get("monthly")
+        if r is not None:
+            frames.append(r)
+    man = private.load(public_only=True, log=log)        # data/manual (public, hand-downloaded)
+    if man is not None:
+        frames.append(man)
+    if not frames:
+        return pd.DataFrame()
+    out = pd.concat(frames, axis=1).sort_index()
+    out.index = pd.to_datetime(out.index)
+    return out
+
+
+def model_panel(log=print) -> pd.DataFrame:
+    """panel_monthly plus licensed series from data/external, for estimation on a machine that
+    has them. Written to outputs/ (git-ignored), never to data/processed."""
+    m = pd.read_csv(paths.PROCESSED / "panel_monthly.csv", index_col="date", parse_dates=True)
+    ext = private.load(public_only=False, log=log)
+    if ext is not None:
+        m = m.join(ext[[c for c in ext.columns if c not in m.columns]], how="outer")
+    out = paths.ROOT / "outputs"
+    out.mkdir(exist_ok=True)
+    m.to_csv(out / "panel_monthly_model.csv")
+    return m
+
+
 def build_all(log=print) -> dict:
     paths.PROCESSED.mkdir(parents=True, exist_ok=True)
     long = series_long()
@@ -116,6 +161,7 @@ def build_all(log=print) -> dict:
         e = er["monthly"][ERGANI_PANEL_COLS].add_prefix("ergani_")
         e.index = pd.to_datetime(e.index + "-01")
         monthly = monthly.join(e, how="outer")
+    monthly = monthly.join(other_sources_monthly(log), how="outer")
     monthly.index.name = "date"
     monthly.to_csv(paths.PROCESSED / "panel_monthly.csv")
     to_wide(long, "Q").to_csv(paths.PROCESSED / "panel_quarterly.csv")
@@ -125,6 +171,7 @@ def build_all(log=print) -> dict:
     cov.drop(columns=["days_since_last_period_end"]).to_csv(
         paths.PROCESSED / "series_catalog.csv", index=False)
     log(f"  processed: {long['series'].nunique()} series, {len(long)} obs")
+    registry.build(log)
     res = {"long": long, "coverage": cov, "ergani": er}
     ol = oecd_long()
     if not ol.empty:

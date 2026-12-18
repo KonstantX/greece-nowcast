@@ -66,12 +66,47 @@ as `ergani_*`.
 
 Never revised so far; break on 16 Feb 2026 (ERGANI II forms). NSA.
 
-## Not on Eurostat / still missing
+## Other sources (added 2026-12-18)
 
-- Card spending and payments (Bank of Greece / DIAS), bank credit and deposits (BoG, ECB).
-- PMI (S&P Global; licensed, cannot be published here).
-- ELSTAT-only releases: building activity counts, monthly turnover by sector in detail,
-  tax revenue (Ministry of Finance), VAT receipts.
-- Services turnover in volume (Greece reports value only).
-- High-frequency: electricity load from ADMIE/IPTO (daily), Google Trends, road tolls.
-- Eurostat does not keep its own vintages; our own archive starts 2026-12-18.
+Every series, old and new, is listed with its `available` / `publishable` flags, assumed lag
+and release rule in `data/processed/series_registry.csv` (built by `nowcast_data/registry.py`).
+
+| Source (module) | Series | Freq | From | Lag (days) | Release rule |
+|---|---|---|---|---|---|
+| ECB Data Portal, Bank of Greece data (`ecb.py`) | Loans to NFCs and households: stock, transactions, annual growth; consumer and housing credit growth; new loans to firms, consumer, housing, sole proprietors | M | 2003 (new loans 2010) | 28 / 35 | ECB monetary developments (~28 days), MIR (~35 days) |
+| ECB payment statistics (`ecb.py`) | Value of card payments (`cards_value_h`) | H | 2022 | ~120 | Half-yearly |
+| IPTO/ADMIE daily files (`ipto.py`) | Net system load, 150 kV (large industry) load, Attica load; daily, monthly sums in the panel | D | 2011-01-01 | 1 | Next morning ~06:05 |
+| ELSTAT SME24 press release (`elstat_vehicles.py`) | First registrations: passenger cars (total/new/used), road motor cars, motorcycles | M | 2012 | ~13 | ELSTAT calendar |
+| Ministry of Finance bulletin (`mof_budget.py`) | Net revenue, taxes, VAT (total, fuel, other goods and services), energy excise, vehicle registration tax, personal and corporate income tax | M | 2020 (2019 via restatements) | 15 / 25 | Ministry calendar: preliminary ~15th, final ~25th |
+| Eurostat `nrg_cb_oilm` | Oil products, gasoline, diesel deliveries | M | 2013 | ~70 | Monday sweep |
+| Eurostat `bop_c6_m` (Bank of Greece BoP) | Services exports, goods exports, current account | M | 2002 | ~50 | Monday sweep |
+| Google Trends (`gtrends.py`) | 10 search terms: labour, consumption, tourism demand | M | 2004 | 0 | Monthly |
+| European Commission business and consumer surveys, run in Greece by IOBE (`ecfin_bcs.py`) | All ~575 Greek series: every question by sector, industry by main industrial grouping and NACE division, services, retail and construction sub-sectors, consumer questions. 27 go into the panel as `bcs_*` | M | 1985 (sub-sectors later) | -2 | DG ECFIN release, second-to-last working day of the month |
+
+Caveats:
+- IPTO load is measured on the transmission system, so it falls as rooftop solar grows: use
+  year-on-year changes and weather adjustment. Files are provisional SCADA data.
+- Budget revenue is cash-based: deadlines and instalment schedules move receipts between
+  months. Preliminary bulletins carry only net revenue and total taxes.
+- Vehicle licences in December releases come from the text (the tables are merged in that
+  layout), so passenger-car detail is missing for some Decembers.
+- The survey results appear first in the Commission's files (end of the reference month), then
+  on Eurostat (headline confidence indicators, already in the catalog), then in IOBE's bulletin
+  early the next month. IOBE's economic climate index and consumer confidence are the
+  Commission's figures; its sector "business expectations" indices (2000-2010=100) are
+  rescaled Commission confidence balances. So the bulletin is not fetched. Seasonal adjustment
+  revises past values, so each release is kept (`data/raw/ecfin_bcs/<YYYY-MM>.csv.gz`).
+- Google Trends indices are sampled by Google and shift slightly between downloads; each
+  monthly download is kept.
+
+## Not automated
+
+| Series | Why | What we do |
+|---|---|---|
+| Bank of Greece travel receipts (monthly BoP detail) | bankofgreece.gr refuses scripts and cloud machines (HTTP 403) | Download the Excel by hand into `data/manual/bog_travel_receipts.csv`; meanwhile total services exports come automatically from Eurostat |
+| Monthly card spending | No official monthly series for Greece (only half-yearly ECB payment statistics) | Would need an agreement with banks, DIAS or AADE (e-receipts) |
+| PMI (HCOB/S&P Global Greece Manufacturing) | Licensed | Put it in `data/external/pmi_manuf.csv` on the machine that runs the model; never committed; the site shows only outputs. No services PMI exists for Greece. Optional: the Commission/IOBE surveys cover the same ground |
+| Greek news sentiment | To be built | Scoped in [news_sentiment.md](news_sentiment.md) |
+| Services turnover in volume | Greece reports value only | Deflate with HICP services if needed |
+
+Eurostat does not keep its own vintages; our own archive starts 2026-12-18.
