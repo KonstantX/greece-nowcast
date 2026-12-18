@@ -115,7 +115,7 @@ Caveats:
 
 | Series | Why | What we do |
 |---|---|---|
-| Bank of Greece monthly balance of payments (travel, transport, other services, EU transfers, FDI) | bankofgreece.gr refuses cloud machines (HTTP 403) | `scripts/fetch_bog.py` / `scripts/fetch_bog.ps1` on a PC saves the Excel to `data/manual/bog_bop_monthly.xlsx`; `bog_bop.py` reads 11 series from 2002 |
+| Bank of Greece monthly balance of payments (travel, transport, other services, EU transfers, FDI) | bankofgreece.gr refuses cloud machines (HTTP 403) | `scripts/update_bog.cmd` (double-click on a PC) saves the Excel to `data/manual/bog_bop_monthly.xlsx`; `bog_bop.py` reads 11 series from 2002 |
 | Monthly card spending | No official monthly series for Greece (only half-yearly ECB payment statistics) | Would need an agreement with banks, DIAS or AADE (e-receipts) |
 | PMI (HCOB/S&P Global Greece Manufacturing) | Licensed | Put it in `data/external/pmi_manuf.csv` on the machine that runs the model; never committed; the site shows only outputs. No services PMI exists for Greece. Optional: the Commission/IOBE surveys cover the same ground |
 | Greek news sentiment | To be built | Scoped in [news_sentiment.md](news_sentiment.md) |

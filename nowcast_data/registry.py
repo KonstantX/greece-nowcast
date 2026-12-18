@@ -187,8 +187,8 @@ def other_rows() -> list[dict]:
             block="tourism" if "travel" in sid else "external", freq="M", description=desc,
             available="manual", publishable="yes", lag_days=bog_bop.LAG,
             release="BoG monthly balance of payments press release (about day 20 of month t+2)",
-            access="bankofgreece.gr Excel (refuses cloud machines): scripts/fetch_bog.py or "
-                   "scripts/fetch_bog.ps1 on a PC into data/manual/bog_bop_monthly.xlsx",
+            access="bankofgreece.gr Excel (refuses cloud machines): scripts/update_bog.cmd (double-click) or "
+                   "scripts/fetch_bog.py on a PC, into data/manual/bog_bop_monthly.xlsx",
             notes="From 2002. Eurostat's monthly BoP for Greece has only total services")
     add(id="bog_card_spending", source="Bank of Greece / DIAS", block="consumption", freq="M",
         description="Monthly card spending", available="no", publishable="no", lag_days="",

@@ -8,7 +8,7 @@ payments for Greece has only total services, so this file is the only monthly so
 travel / transport split, EU fund flows and direct investment.
 
 The Bank of Greece website refuses scripts on cloud machines (HTTP 403), so the file is
-downloaded on a PC with scripts/fetch_bog.ps1 into data/manual/bog_bop_monthly.xlsx and
+downloaded on a PC with scripts/update_bog.cmd (double-click) into data/manual/bog_bop_monthly.xlsx and
 committed. This module reads it by row labels within each numbered section:
 
     bop_travel_rec        I.B.1 Travel receipts (non-resident spending in Greece)
