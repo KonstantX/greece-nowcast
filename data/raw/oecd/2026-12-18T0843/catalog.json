@@ -1,0 +1,16 @@
+{
+ "flow": "OECD.SDD.STES,DSD_STES_REVISIONS@DF_STES_REVISIONS,",
+ "keys": {
+  "gdp": "GRC.Q.B1GQ_Q...",
+  "gdp_nom": "GRC.Q.B1GQ_V...",
+  "cons_hh": "GRC.Q.P3_S1M_Q...",
+  "cons_gov": "GRC.Q.P3_S13_Q...",
+  "exports": "GRC.Q.P6_Q...",
+  "imports": "GRC.Q.P7_Q...",
+  "emp": "GRC.Q.EMP...",
+  "ip": "GRC.M.PRVM...",
+  "retail": "GRC.M.TOVM...",
+  "unemp": "GRC.M.UNEMP...",
+  "cpi": "GRC.M.CP..."
+ }
+}

@@ -1,0 +1,950 @@
+{
+ "geo": "EL",
+ "datasets": {
+  "namq_10_gdp": {
+   "unit": [
+    "CLV20_MEUR",
+    "CP_MEUR"
+   ],
+   "s_adj": [
+    "SCA",
+    "NSA"
+   ]
+  },
+  "namq_10_a10": {
+   "unit": [
+    "CLV20_MEUR"
+   ],
+   "s_adj": [
+    "SCA"
+   ],
+   "na_item": [
+    "B1G"
+   ]
+  },
+  "namq_10_a10_e": {
+   "unit": [
+    "THS_HW"
+   ],
+   "s_adj": [
+    "SCA"
+   ],
+   "nace_r2": [
+    "TOTAL"
+   ]
+  },
+  "namq_10_fcs": {
+   "unit": [
+    "CLV20_MEUR"
+   ],
+   "s_adj": [
+    "SCA"
+   ]
+  },
+  "lfsi_emp_q": {
+   "s_adj": [
+    "SA"
+   ],
+   "sex": [
+    "T"
+   ],
+   "age": [
+    "Y15-64",
+    "Y15-74",
+    "Y20-64"
+   ]
+  },
+  "gov_10q_ggnfa": {
+   "unit": [
+    "MIO_EUR"
+   ],
+   "s_adj": [
+    "NSA"
+   ],
+   "sector": [
+    "S13"
+   ],
+   "na_item": [
+    "TE",
+    "TR",
+    "B9"
+   ]
+  },
+  "sts_inpr_m": {
+   "unit": [
+    "I21"
+   ],
+   "nace_r2": [
+    "B-D",
+    "B",
+    "C",
+    "D",
+    "MIG_ING",
+    "MIG_CAG",
+    "MIG_DCOG",
+    "MIG_NDCOG"
+   ]
+  },
+  "sts_intv_m": {
+   "unit": [
+    "I21"
+   ],
+   "nace_r2": [
+    "C"
+   ]
+  },
+  "sts_inppd_m": {
+   "unit": [
+    "I21"
+   ],
+   "nace_r2": [
+    "B-D",
+    "C",
+    "MIG_NRG"
+   ]
+  },
+  "sts_trtu_m": {
+   "unit": [
+    "I21"
+   ],
+   "indic_bt": [
+    "VOL_SLS"
+   ],
+   "nace_r2": [
+    "G47",
+    "G47_X_G473",
+    "G47_FOOD",
+    "G47_NFOOD_X_G473",
+    "G473",
+    "G45"
+   ]
+  },
+  "sts_setu_q": {
+   "unit": [
+    "I21"
+   ],
+   "indic_bt": [
+    "NETTUR"
+   ],
+   "nace_r2": [
+    "H",
+    "I",
+    "I55",
+    "J",
+    "M_STS"
+   ]
+  },
+  "sts_copr_q": {
+   "unit": [
+    "I21"
+   ]
+  },
+  "sts_cobp_m": {
+   "unit": [
+    "I21"
+   ],
+   "cpa2_1": [
+    "CPA_F41001_41002",
+    "CPA_F41001",
+    "CPA_F41002"
+   ]
+  },
+  "une_rt_m": {
+   "unit": [
+    "PC_ACT",
+    "THS_PER"
+   ],
+   "sex": [
+    "T"
+   ],
+   "age": [
+    "TOTAL",
+    "Y_LT25"
+   ]
+  },
+  "prc_hicp_minr": {
+   "unit": [
+    "I25",
+    "RCH_A"
+   ],
+   "coicop18": [
+    "TOTAL",
+    "CP01",
+    "CP04",
+    "CP045",
+    "CP07",
+    "TOT_X_NRG_FOOD",
+    "NRG"
+   ]
+  },
+  "ei_bssi_m_r2": {
+   "s_adj": [
+    "SA"
+   ]
+  },
+  "ei_bsee_m_r2": {},
+  "ei_bsco_m": {
+   "s_adj": [
+    "SA"
+   ]
+  },
+  "ei_eteu27_2020_m": {
+   "partner": [
+    "WORLD",
+    "EXT_EU27_2020",
+    "EU27_2020"
+   ],
+   "unit": [
+    "MIO-EUR-SA",
+    "MIO-EUR-NSA",
+    "IVOL-SA"
+   ]
+  },
+  "tour_occ_nim": {
+   "unit": [
+    "NR"
+   ],
+   "nace_r2": [
+    "I551-I553",
+    "I551"
+   ]
+  },
+  "tour_occ_arm": {
+   "unit": [
+    "NR"
+   ],
+   "nace_r2": [
+    "I551-I553"
+   ]
+  },
+  "avia_paoc": {
+   "freq": [
+    "M"
+   ],
+   "unit": [
+    "PAS"
+   ],
+   "tra_meas": [
+    "PAS_CRD"
+   ],
+   "tra_cov": [
+    "TOTAL",
+    "INTL"
+   ],
+   "schedule": [
+    "TOTAL"
+   ]
+  },
+  "ei_isen_m": {},
+  "nrg_cb_em": {},
+  "irt_lt_mcby_m": {},
+  "ei_mfir_m": {}
+ },
+ "series": [
+  {
+   "id": "gdp",
+   "ds": "namq_10_gdp",
+   "sel": {
+    "unit": "CLV20_MEUR",
+    "s_adj": "SCA",
+    "na_item": "B1GQ"
+   },
+   "freq": "Q",
+   "lag": 65,
+   "tf": "dlog",
+   "desc": "Real GDP, chain-linked 2020, SCA"
+  },
+  {
+   "id": "gdp_nsa",
+   "ds": "namq_10_gdp",
+   "sel": {
+    "unit": "CLV20_MEUR",
+    "s_adj": "NSA",
+    "na_item": "B1GQ"
+   },
+   "freq": "Q",
+   "lag": 65,
+   "tf": "dlog",
+   "desc": "Real GDP, NSA"
+  },
+  {
+   "id": "gdp_nom",
+   "ds": "namq_10_gdp",
+   "sel": {
+    "unit": "CP_MEUR",
+    "s_adj": "SCA",
+    "na_item": "B1GQ"
+   },
+   "freq": "Q",
+   "lag": 65,
+   "tf": "dlog",
+   "desc": "Nominal GDP, SCA"
+  },
+  {
+   "id": "cons_hh",
+   "ds": "namq_10_gdp",
+   "sel": {
+    "unit": "CLV20_MEUR",
+    "s_adj": "SCA",
+    "na_item": "P31_S14_S15"
+   },
+   "freq": "Q",
+   "lag": 65,
+   "tf": "dlog",
+   "desc": "Household + NPISH consumption, real"
+  },
+  {
+   "id": "cons_gov",
+   "ds": "namq_10_gdp",
+   "sel": {
+    "unit": "CLV20_MEUR",
+    "s_adj": "SCA",
+    "na_item": "P3_S13"
+   },
+   "freq": "Q",
+   "lag": 65,
+   "tf": "dlog",
+   "desc": "Government consumption, real"
+  },
+  {
+   "id": "gfcf",
+   "ds": "namq_10_gdp",
+   "sel": {
+    "unit": "CLV20_MEUR",
+    "s_adj": "SCA",
+    "na_item": "P51G"
+   },
+   "freq": "Q",
+   "lag": 65,
+   "tf": "dlog",
+   "desc": "Gross fixed capital formation, real"
+  },
+  {
+   "id": "exports",
+   "ds": "namq_10_gdp",
+   "sel": {
+    "unit": "CLV20_MEUR",
+    "s_adj": "SCA",
+    "na_item": "P6"
+   },
+   "freq": "Q",
+   "lag": 65,
+   "tf": "dlog",
+   "desc": "Exports of goods and services, real"
+  },
+  {
+   "id": "imports",
+   "ds": "namq_10_gdp",
+   "sel": {
+    "unit": "CLV20_MEUR",
+    "s_adj": "SCA",
+    "na_item": "P7"
+   },
+   "freq": "Q",
+   "lag": 65,
+   "tf": "dlog",
+   "desc": "Imports of goods and services, real"
+  },
+  {
+   "id": "gva",
+   "ds": "namq_10_a10",
+   "sel": {
+    "unit": "CLV20_MEUR",
+    "s_adj": "SCA",
+    "na_item": "B1G",
+    "nace_r2": "TOTAL"
+   },
+   "freq": "Q",
+   "lag": 65,
+   "tf": "dlog",
+   "desc": "Gross value added, real"
+  },
+  {
+   "id": "gva_ind",
+   "ds": "namq_10_a10",
+   "sel": {
+    "unit": "CLV20_MEUR",
+    "s_adj": "SCA",
+    "na_item": "B1G",
+    "nace_r2": "B-E"
+   },
+   "freq": "Q",
+   "lag": 65,
+   "tf": "dlog",
+   "desc": "GVA industry B-E, real"
+  },
+  {
+   "id": "gva_constr",
+   "ds": "namq_10_a10",
+   "sel": {
+    "unit": "CLV20_MEUR",
+    "s_adj": "SCA",
+    "na_item": "B1G",
+    "nace_r2": "F"
+   },
+   "freq": "Q",
+   "lag": 65,
+   "tf": "dlog",
+   "desc": "GVA construction, real"
+  },
+  {
+   "id": "gva_trade",
+   "ds": "namq_10_a10",
+   "sel": {
+    "unit": "CLV20_MEUR",
+    "s_adj": "SCA",
+    "na_item": "B1G",
+    "nace_r2": "G-I"
+   },
+   "freq": "Q",
+   "lag": 65,
+   "tf": "dlog",
+   "desc": "GVA trade, transport, accommodation, real"
+  },
+  {
+   "id": "hours_na",
+   "ds": "namq_10_a10_e",
+   "sel": {
+    "unit": "THS_HW",
+    "s_adj": "SCA",
+    "na_item": "EMP_DC",
+    "nace_r2": "TOTAL"
+   },
+   "freq": "Q",
+   "lag": 65,
+   "tf": "dlog",
+   "desc": "Hours worked, national accounts (EL reports hours, not persons, here)"
+  },
+  {
+   "id": "emp_lfs",
+   "ds": "lfsi_emp_q",
+   "sel": {
+    "s_adj": "SA",
+    "sex": "T",
+    "age": "Y15-74",
+    "indic_em": "EMP_LFS",
+    "unit": "THS_PER"
+   },
+   "freq": "Q",
+   "lag": 75,
+   "tf": "dlog",
+   "desc": "LFS employment 15-74"
+  },
+  {
+   "id": "gov_exp",
+   "ds": "gov_10q_ggnfa",
+   "sel": {
+    "unit": "MIO_EUR",
+    "s_adj": "NSA",
+    "sector": "S13",
+    "na_item": "TE"
+   },
+   "freq": "Q",
+   "lag": 110,
+   "tf": "dlog",
+   "desc": "General government total expenditure, NSA"
+  },
+  {
+   "id": "turn_transport",
+   "ds": "sts_setu_q",
+   "sel": {
+    "unit": "I21",
+    "s_adj": "SCA",
+    "indic_bt": "NETTUR",
+    "nace_r2": "H"
+   },
+   "freq": "Q",
+   "lag": 75,
+   "tf": "dlog",
+   "desc": "Turnover, transport and storage (value)"
+  },
+  {
+   "id": "turn_accom_food",
+   "ds": "sts_setu_q",
+   "sel": {
+    "unit": "I21",
+    "s_adj": "SCA",
+    "indic_bt": "NETTUR",
+    "nace_r2": "I"
+   },
+   "freq": "Q",
+   "lag": 75,
+   "tf": "dlog",
+   "desc": "Turnover, accommodation and food (value)"
+  },
+  {
+   "id": "turn_ict",
+   "ds": "sts_setu_q",
+   "sel": {
+    "unit": "I21",
+    "s_adj": "SCA",
+    "indic_bt": "NETTUR",
+    "nace_r2": "J"
+   },
+   "freq": "Q",
+   "lag": 75,
+   "tf": "dlog",
+   "desc": "Turnover, information and communication (value)"
+  },
+  {
+   "id": "constr_q",
+   "ds": "sts_copr_q",
+   "sel": {
+    "unit": "I21",
+    "s_adj": "SCA",
+    "indic_bt": "PRD",
+    "nace_r2": "F"
+   },
+   "freq": "Q",
+   "lag": 75,
+   "tf": "dlog",
+   "desc": "Construction production, quarterly"
+  },
+  {
+   "id": "ip",
+   "ds": "sts_inpr_m",
+   "sel": {
+    "unit": "I21",
+    "s_adj": "SCA",
+    "indic_bt": "PRD",
+    "nace_r2": "B-D"
+   },
+   "freq": "M",
+   "lag": 40,
+   "tf": "dlog",
+   "desc": "Industrial production, total B-D"
+  },
+  {
+   "id": "ip_manuf",
+   "ds": "sts_inpr_m",
+   "sel": {
+    "unit": "I21",
+    "s_adj": "SCA",
+    "indic_bt": "PRD",
+    "nace_r2": "C"
+   },
+   "freq": "M",
+   "lag": 40,
+   "tf": "dlog",
+   "desc": "Industrial production, manufacturing"
+  },
+  {
+   "id": "ip_energy",
+   "ds": "sts_inpr_m",
+   "sel": {
+    "unit": "I21",
+    "s_adj": "SCA",
+    "indic_bt": "PRD",
+    "nace_r2": "D"
+   },
+   "freq": "M",
+   "lag": 40,
+   "tf": "dlog",
+   "desc": "Industrial production, electricity and gas"
+  },
+  {
+   "id": "ip_capital",
+   "ds": "sts_inpr_m",
+   "sel": {
+    "unit": "I21",
+    "s_adj": "SCA",
+    "indic_bt": "PRD",
+    "nace_r2": "MIG_CAG"
+   },
+   "freq": "M",
+   "lag": 40,
+   "tf": "dlog",
+   "desc": "Industrial production, capital goods"
+  },
+  {
+   "id": "manuf_turn",
+   "ds": "sts_intv_m",
+   "sel": {
+    "unit": "I21",
+    "s_adj": "SCA",
+    "indic_bt": "NETTUR",
+    "nace_r2": "C"
+   },
+   "freq": "M",
+   "lag": 60,
+   "tf": "dlog",
+   "desc": "Manufacturing turnover (nominal)"
+  },
+  {
+   "id": "ppi",
+   "ds": "sts_inppd_m",
+   "sel": {
+    "unit": "I21",
+    "s_adj": "NSA",
+    "indic_bt": "PRC_PRR_DOM",
+    "nace_r2": "B-D"
+   },
+   "freq": "M",
+   "lag": 30,
+   "tf": "dlog",
+   "desc": "Producer prices, domestic market"
+  },
+  {
+   "id": "retail",
+   "ds": "sts_trtu_m",
+   "sel": {
+    "unit": "I21",
+    "s_adj": "SCA",
+    "indic_bt": "VOL_SLS",
+    "nace_r2": "G47_X_G473"
+   },
+   "freq": "M",
+   "lag": 58,
+   "tf": "dlog",
+   "desc": "Retail trade volume ex fuel"
+  },
+  {
+   "id": "retail_food",
+   "ds": "sts_trtu_m",
+   "sel": {
+    "unit": "I21",
+    "s_adj": "SCA",
+    "indic_bt": "VOL_SLS",
+    "nace_r2": "G47_FOOD"
+   },
+   "freq": "M",
+   "lag": 58,
+   "tf": "dlog",
+   "desc": "Retail trade volume, food"
+  },
+  {
+   "id": "motor_trade",
+   "ds": "sts_trtu_m",
+   "sel": {
+    "unit": "I21",
+    "s_adj": "SCA",
+    "indic_bt": "VOL_SLS",
+    "nace_r2": "G45"
+   },
+   "freq": "M",
+   "lag": 58,
+   "tf": "dlog",
+   "desc": "Motor vehicle trade volume"
+  },
+  {
+   "id": "permits_dw",
+   "ds": "sts_cobp_m",
+   "sel": {
+    "unit": "I21",
+    "s_adj": "SCA",
+    "indic_bt": "BPRM_SQM",
+    "cpa2_1": "CPA_F41001"
+   },
+   "freq": "M",
+   "lag": 100,
+   "tf": "dlog",
+   "desc": "Building permits, residential, m2 of floor area"
+  },
+  {
+   "id": "unemp",
+   "ds": "une_rt_m",
+   "sel": {
+    "unit": "PC_ACT",
+    "s_adj": "SA",
+    "sex": "T",
+    "age": "TOTAL"
+   },
+   "freq": "M",
+   "lag": 35,
+   "tf": "diff",
+   "desc": "Unemployment rate, SA"
+  },
+  {
+   "id": "unemp_youth",
+   "ds": "une_rt_m",
+   "sel": {
+    "unit": "PC_ACT",
+    "s_adj": "SA",
+    "sex": "T",
+    "age": "Y_LT25"
+   },
+   "freq": "M",
+   "lag": 35,
+   "tf": "diff",
+   "desc": "Youth unemployment rate, SA"
+  },
+  {
+   "id": "hicp",
+   "ds": "prc_hicp_minr",
+   "sel": {
+    "unit": "I25",
+    "coicop18": "TOTAL"
+   },
+   "freq": "M",
+   "lag": 17,
+   "tf": "dlog",
+   "desc": "HICP all items (2025=100)"
+  },
+  {
+   "id": "hicp_core",
+   "ds": "prc_hicp_minr",
+   "sel": {
+    "unit": "I25",
+    "coicop18": "TOT_X_NRG_FOOD"
+   },
+   "freq": "M",
+   "lag": 17,
+   "tf": "dlog",
+   "desc": "HICP ex energy and food"
+  },
+  {
+   "id": "hicp_energy",
+   "ds": "prc_hicp_minr",
+   "sel": {
+    "unit": "I25",
+    "coicop18": "NRG"
+   },
+   "freq": "M",
+   "lag": 17,
+   "tf": "dlog",
+   "desc": "HICP energy"
+  },
+  {
+   "id": "exp_goods",
+   "ds": "ei_eteu27_2020_m",
+   "sel": {
+    "partner": "WORLD",
+    "unit": "MIO-EUR-SA",
+    "stk_flow": "EXP",
+    "indic": "ET-T"
+   },
+   "freq": "M",
+   "lag": 45,
+   "tf": "dlog",
+   "desc": "Goods exports, EUR, SA"
+  },
+  {
+   "id": "imp_goods",
+   "ds": "ei_eteu27_2020_m",
+   "sel": {
+    "partner": "WORLD",
+    "unit": "MIO-EUR-SA",
+    "stk_flow": "IMP",
+    "indic": "ET-T"
+   },
+   "freq": "M",
+   "lag": 45,
+   "tf": "dlog",
+   "desc": "Goods imports, EUR, SA"
+  },
+  {
+   "id": "exp_vol",
+   "ds": "ei_eteu27_2020_m",
+   "sel": {
+    "partner": "WORLD",
+    "unit": "IVOL-SA",
+    "stk_flow": "EXP",
+    "indic": "ET-T"
+   },
+   "freq": "M",
+   "lag": 45,
+   "tf": "dlog",
+   "desc": "Goods export volume index, SA"
+  },
+  {
+   "id": "imp_vol_cap",
+   "ds": "ei_eteu27_2020_m",
+   "sel": {
+    "partner": "WORLD",
+    "unit": "IVOL-SA",
+    "stk_flow": "IMP",
+    "indic": "ET-CAP"
+   },
+   "freq": "M",
+   "lag": 45,
+   "tf": "dlog",
+   "desc": "Capital goods import volume, SA"
+  },
+  {
+   "id": "nights",
+   "ds": "tour_occ_nim",
+   "sel": {
+    "unit": "NR",
+    "c_resid": "TOTAL",
+    "nace_r2": "I551-I553"
+   },
+   "freq": "M",
+   "lag": 60,
+   "tf": "dlog_yoy",
+   "desc": "Nights spent in tourist accommodation, NSA"
+  },
+  {
+   "id": "nights_foreign",
+   "ds": "tour_occ_nim",
+   "sel": {
+    "unit": "NR",
+    "c_resid": "FOR",
+    "nace_r2": "I551-I553"
+   },
+   "freq": "M",
+   "lag": 60,
+   "tf": "dlog_yoy",
+   "desc": "Nights spent by non-residents, NSA"
+  },
+  {
+   "id": "arrivals",
+   "ds": "tour_occ_arm",
+   "sel": {
+    "unit": "NR",
+    "c_resid": "TOTAL",
+    "nace_r2": "I551-I553"
+   },
+   "freq": "M",
+   "lag": 60,
+   "tf": "dlog_yoy",
+   "desc": "Arrivals at tourist accommodation, NSA"
+  },
+  {
+   "id": "air_pass",
+   "ds": "avia_paoc",
+   "sel": {
+    "unit": "PAS",
+    "tra_meas": "PAS_CRD",
+    "tra_cov": "TOTAL",
+    "schedule": "TOTAL"
+   },
+   "freq": "M",
+   "lag": 90,
+   "tf": "dlog_yoy",
+   "desc": "Air passengers carried, NSA"
+  },
+  {
+   "id": "elec_cons",
+   "ds": "ei_isen_m",
+   "sel": {
+    "s_adj": "NSA",
+    "indic": "IS-CEL-GWH"
+   },
+   "freq": "M",
+   "lag": 45,
+   "tf": "dlog_yoy",
+   "desc": "Electricity consumption, GWh, NSA"
+  },
+  {
+   "id": "gas_cons",
+   "ds": "ei_isen_m",
+   "sel": {
+    "s_adj": "NSA",
+    "indic": "IS-CNG-TJ"
+   },
+   "freq": "M",
+   "lag": 45,
+   "tf": "dlog_yoy",
+   "desc": "Natural gas consumption, TJ, NSA"
+  },
+  {
+   "id": "esi",
+   "ds": "ei_bssi_m_r2",
+   "sel": {
+    "s_adj": "SA",
+    "indic": "BS-ESI-I"
+   },
+   "freq": "M",
+   "lag": -2,
+   "tf": "level",
+   "desc": "Economic sentiment indicator"
+  },
+  {
+   "id": "conf_ind",
+   "ds": "ei_bssi_m_r2",
+   "sel": {
+    "s_adj": "SA",
+    "indic": "BS-ICI-BAL"
+   },
+   "freq": "M",
+   "lag": -2,
+   "tf": "level",
+   "desc": "Industrial confidence"
+  },
+  {
+   "id": "conf_serv",
+   "ds": "ei_bssi_m_r2",
+   "sel": {
+    "s_adj": "SA",
+    "indic": "BS-SCI-BAL"
+   },
+   "freq": "M",
+   "lag": -2,
+   "tf": "level",
+   "desc": "Services confidence"
+  },
+  {
+   "id": "conf_cons",
+   "ds": "ei_bssi_m_r2",
+   "sel": {
+    "s_adj": "SA",
+    "indic": "BS-CSMCI-BAL"
+   },
+   "freq": "M",
+   "lag": -2,
+   "tf": "level",
+   "desc": "Consumer confidence"
+  },
+  {
+   "id": "conf_retail",
+   "ds": "ei_bssi_m_r2",
+   "sel": {
+    "s_adj": "SA",
+    "indic": "BS-RCI-BAL"
+   },
+   "freq": "M",
+   "lag": -2,
+   "tf": "level",
+   "desc": "Retail confidence"
+  },
+  {
+   "id": "conf_constr",
+   "ds": "ei_bssi_m_r2",
+   "sel": {
+    "s_adj": "SA",
+    "indic": "BS-CCI-BAL"
+   },
+   "freq": "M",
+   "lag": -2,
+   "tf": "level",
+   "desc": "Construction confidence"
+  },
+  {
+   "id": "eei",
+   "ds": "ei_bsee_m_r2",
+   "sel": {
+    "s_adj": "SA",
+    "indic": "BS-EEI-I",
+    "unit": "INX"
+   },
+   "freq": "M",
+   "lag": -2,
+   "tf": "level",
+   "desc": "Employment expectations indicator"
+  },
+  {
+   "id": "cons_major_purch",
+   "ds": "ei_bsco_m",
+   "sel": {
+    "s_adj": "SA",
+    "indic": "BS-MP-NY",
+    "unit": "BAL"
+   },
+   "freq": "M",
+   "lag": -2,
+   "tf": "level",
+   "desc": "Consumers: major purchases next 12m"
+  },
+  {
+   "id": "bond_10y",
+   "ds": "irt_lt_mcby_m",
+   "sel": {
+    "int_rt": "MCBY"
+   },
+   "freq": "M",
+   "lag": 5,
+   "tf": "diff",
+   "desc": "10y government bond yield (Maastricht)"
+  }
+ ]
+}

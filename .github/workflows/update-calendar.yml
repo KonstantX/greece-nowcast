@@ -1,0 +1,32 @@
+name: Update release calendar
+
+# ELSTAT fixes its dates a year ahead but sometimes moves them, and publishes next year's
+# calendar in the autumn. Rebuild calendar/releases.csv on the 1st of every month.
+on:
+  schedule:
+    - cron: "0 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  calendar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get install -y --no-install-recommends poppler-utils > /dev/null
+          pip install -r requirements.txt
+      - run: python scripts/build_calendar.py
+      - run: |
+          git add calendar
+          if git diff --cached --quiet; then echo "Calendar unchanged."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Release calendar update $(date +%Y-%m-%d)"
+          git push

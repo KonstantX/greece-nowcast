@@ -1,0 +1,70 @@
+name: Update data
+
+# Wakes up on weekdays shortly after ELSTAT's 12:00 releases. The "plan" step reads
+# calendar/releases.csv and stops the job within seconds when no release is due, so sources are
+# only contacted on release days (plus a Monday sweep for unscheduled updates and ERGANI checks
+# on Mondays and Thursdays). GitHub's cron runs in UTC: 11:30 UTC is 13:30 Athens in winter and
+# 14:30 in summer.
+on:
+  schedule:
+    - cron: "30 11 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      sweep:
+        description: "Check every source now, whatever the calendar says"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Plan (is anything due today?)
+        id: plan
+        run: python scripts/scheduled_update.py plan ${{ inputs.sweep && '--sweep' || '' }}
+
+      - name: Install dependencies
+        if: steps.plan.outputs.run == 'true'
+        run: |
+          sudo apt-get install -y --no-install-recommends poppler-utils > /dev/null
+          pip install -r requirements.txt
+
+      - name: Fetch due data
+        id: fetch
+        if: steps.plan.outputs.run == 'true'
+        run: python scripts/scheduled_update.py run ${{ inputs.sweep && '--sweep' || '' }}
+
+      # New ERGANI reports are Word .doc files: only then install LibreOffice to read them
+      - name: Read new ERGANI reports
+        if: steps.fetch.outputs.need_soffice == 'true'
+        run: |
+          sudo apt-get update > /dev/null
+          sudo apt-get install -y --no-install-recommends libreoffice-writer > /dev/null
+          python scripts/update_data.py --process-only
+
+      - name: Commit new data
+        if: steps.plan.outputs.run == 'true'
+        run: |
+          git add -A data calendar
+          if git diff --cached --quiet; then
+            echo "Nothing new to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Data update $(TZ=Europe/Athens date +%Y-%m-%d): ${{ steps.fetch.outputs.summary }}"
+          git push

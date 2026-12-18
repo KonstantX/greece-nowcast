@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+
+# ERGANI reports as published (PDF/Word, ~380 MB): downloaded on demand, never committed.
+# Their URLs and sha256 are in data/raw/ergani/reports.csv; extracted text is committed.
+data/raw/ergani/reports/
+
+# Licensed or local-only data never goes in this repo
+data/external/
+outputs/
