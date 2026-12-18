@@ -64,6 +64,7 @@ ELSTAT_MAP: list[tuple[str, list[str]]] = [
     (r"job vacancies", ["jvs_q_r21"]),
     # not on Eurostat: fetched from ELSTAT directly (nowcast_data/elstat_vehicles.py)
     (r"issuing of motor vehicle licen[cs]es", ["elstat_vehicles"]),
+    (r"evolution of turnover of enterprises$", ["elstat_turnover"]),   # nowcast_data/elstat_turnover.py
 ]
 ECFIN_SURVEYS = ["ei_bssi_m_r2", "ei_bsee_m_r2", "ei_bsco_m"]
 WINDOW_DAYS = 10            # keep looking for a release on Eurostat for this many days

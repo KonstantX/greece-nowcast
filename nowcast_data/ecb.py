@@ -12,6 +12,10 @@ Two datasets:
     Bank of Greece publishes the same figures the same day or a day later.
   * PCP (payment statistics): value of card payments, half-yearly only, about four months after
     the half-year. Monthly card spending is not published by any official source for Greece.
+  * PAY and PMC (payment statistics, quarterly from 2022Q1, about 75 days after the quarter):
+    card payments by Greek-issued cards, in total and at domestic shops by merchant category
+    (groceries, restaurants, fuel, hotels...), plus spending abroad and online. Only cards issued
+    in Greece ("sent"); spending by foreign cards in Greece is not published.
   * MIR (MFI interest rate statistics): volumes of NEW loans in the month, by purpose. These
     react faster than stocks. Released about 35 days after month end.
   * BSI also gives deposits of Greek households and firms with Greek banks (stocks). They rise
@@ -55,8 +59,19 @@ SERIES = {
     "yield_10y_de": ("IRS", "M.DE.L.L40.CI.0000.EUR.N.Z", "German 10-year government bond yield, monthly average, %", "level"),
     # PCP (payment statistics): the only official card-spending figure, half-yearly
     "cards_value_h": ("PCP", "H.GR.W0.W0.CP0.1._T._T.PCS_ALL._Z._X._Z.N.EUR", "Value of card payments by Greek-issued cards, EUR mn, half-yearly", "dlog_yoy"),
+    # PAY / PMC (payment statistics, quarterly from 2022Q1): cards issued in Greece, EUR mn
+    "cards_value_q": ("PAY", "Q.GR.W0.CP0.1._Z.N.EUR", "Card payments by Greek-issued cards, value, EUR mn, quarterly", "dlog_yoy"),
+    "cards_number_q": ("PAY", "Q.GR.W0.CP0.1._Z.N.PN", "Card payments by Greek-issued cards, number, quarterly", "dlog_yoy"),
+    "cards_dom_shops_q": ("PMC", "Q.GR._Z.W2.NR.G000.N.EUR", "Card payments at domestic shops (in person), value, EUR mn, quarterly", "dlog_yoy"),
+    "cards_dom_online_q": ("PMC", "Q.GR._Z.W2.R.G000.N.EUR", "Card payments to domestic merchants online, value, EUR mn, quarterly", "dlog_yoy"),
+    "cards_abroad_q": ("PMC", "Q.GR._Z.W1.NR.G000.N.EUR", "Card payments by Greek cards at shops abroad, value, EUR mn, quarterly", "dlog_yoy"),
+    "cards_grocery_q": ("PMC", "Q.GR._Z.W2.NR.5411.N.EUR", "Card payments at domestic groceries and supermarkets, EUR mn, quarterly", "dlog_yoy"),
+    "cards_restaurants_q": ("PMC", "Q.GR._Z.W2.NR.5812.N.EUR", "Card payments at domestic restaurants, EUR mn, quarterly", "dlog_yoy"),
+    "cards_fuel_q": ("PMC", "Q.GR._Z.W2.NR.5541.N.EUR", "Card payments at domestic service stations, EUR mn, quarterly", "dlog_yoy"),
+    "cards_hotels_q": ("PMC", "Q.GR._Z.W2.NR.GHOT.N.EUR", "Card payments at domestic hotels, EUR mn, quarterly", "dlog_yoy"),
+    "cards_clothing_q": ("PMC", "Q.GR._Z.W2.NR.5651.N.EUR", "Card payments at domestic family clothing shops, EUR mn, quarterly", "dlog_yoy"),
 }
-LAG = {"BSI": 28, "MIR": 35, "PCP": 120, "IRS": 5}
+LAG = {"BSI": 28, "MIR": 35, "PCP": 120, "IRS": 5, "PAY": 75, "PMC": 75}
 # derived from the series above in processed()
 DERIVED = {"spread_10y_de": "Greek minus German 10-year government bond yield, percentage points"}
 
@@ -119,7 +134,10 @@ def processed(log=print) -> pd.DataFrame | None:
     df["series"] = df["KEY"].map(inv)
     df = df.dropna(subset=["series"])
     # half-years (2025-S1/S2) are dated at the first month of the half
+    # quarters (2026-Q3) at the last month of the quarter, like the other quarterly series
     per = df["TIME_PERIOD"].str.replace("-S1", "-01").str.replace("-S2", "-07")
+    for q, mth in (("-Q1", "-03"), ("-Q2", "-06"), ("-Q3", "-09"), ("-Q4", "-12")):
+        per = per.str.replace(q, mth)
     df["date"] = pd.to_datetime(per + "-01")
     df["value"] = pd.to_numeric(df["OBS_VALUE"])
     w = df.pivot_table(index="date", columns="series", values="value", aggfunc="last")

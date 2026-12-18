@@ -25,7 +25,8 @@ from __future__ import annotations
 
 import pandas as pd
 
-from . import bis, bog_bop, catalog, derived, ecb, ecfin_bcs, ember, eurocontrol, golden_visa, gtrends, paths
+from . import (bis, bog_bop, catalog, derived, ecb, ecfin_bcs, elstat_turnover, ember, eurocontrol,
+               golden_visa, gtrends, paths)
 
 COLS = ["id", "source", "block", "freq", "description", "available", "publishable", "lag_days",
         "release", "access", "notes"]
@@ -77,14 +78,16 @@ def other_rows() -> list[dict]:
         release="no fixed date; reports page checked Mondays and Thursdays", access="PDF/Word reports")
     # ECB (Bank of Greece data)
     for sid, (ds, key, desc, _) in ecb.SERIES.items():
-        block = ("payments" if ds == "PCP" else "financial" if ds == "IRS"
+        block = ("payments" if ds in ("PCP", "PAY", "PMC") else "financial" if ds == "IRS"
                  else "deposits" if sid.startswith("deposits") else "credit")
         add(id=sid, source=f"ECB Data Portal {ds} ({'national central banks' if ds == 'IRS' else 'Bank of Greece'})",
-            block=block, freq="H" if ds == "PCP" else "M", description=desc, available="yes",
+            block=block, freq={"PCP": "H", "PAY": "Q", "PMC": "Q"}.get(ds, "M"), description=desc, available="yes",
             publishable="yes", lag_days=ecb.LAG[ds], access="ECB data API",
             release={"BSI": "ECB monetary developments press release (about 28 days after the month)",
                      "MIR": "ECB MFI interest rate statistics (about 5 weeks after the month)",
                      "PCP": "ECB payment statistics, half-yearly",
+                     "PAY": "ECB payment statistics, quarterly (about 75 days after the quarter)",
+                     "PMC": "ECB payment statistics by merchant category, quarterly (about 75 days after the quarter)",
                      "IRS": "ECB long-term interest rate statistics, first days of the next month"}[ds])
     for sid, desc in ecb.DERIVED.items():
         add(id=sid, source="ECB Data Portal IRS (derived)", block="financial", freq="M",
@@ -144,6 +147,37 @@ def other_rows() -> list[dict]:
             description=desc, available="yes", publishable="yes", lag_days=13,
             release="ELSTAT calendar: Issuing of motor vehicle licences", access="ELSTAT PDF",
             notes="Not on Eurostat; history from 2012 via the releases")
+    # ELSTAT turnover from tax records (VAT returns / myDATA e-books)
+    for sid, desc in elstat_turnover.DESCRIPTIONS.items():
+        add(id=sid, source="ELSTAT SBR07 Evolution of turnover of enterprises (tax records)",
+            block="turnover", freq="M", description=desc + ", thousand EUR, NSA, nominal",
+            available="yes", publishable="yes", lag_days=elstat_turnover.LAG,
+            release="ELSTAT calendar: Evolution of turnover of enterprises",
+            access="ELSTAT Excel tables",
+            notes="From 2019-01; firms with double-entry books; every release restates history "
+                  "(big revisions each January)")
+    # Looked for, not usable (December 2026)
+    add(id="aade_mydata", source="AADE myDATA statistics page", block="turnover", freq="",
+        description="E-invoicing / e-books volumes and values", available="no", publishable="",
+        notes="Only live counters on aade.gr/statistika-mydata; no time series. ELSTAT SBR07 is "
+              "the published aggregate of the same records")
+    add(id="aade_revenue_reports", source="AADE monthly revenue reports (ektheseis esodon)",
+        block="fiscal", freq="M", description="Tax revenue by tax, incl. VAT, vs targets",
+        available="manual", publishable="yes", lag_days=90,
+        notes="aade.gr blocks scripts and cloud machines (HTTP 403); PDFs 2-3 months late; "
+              "the Ministry of Finance bulletin (mof_budget) has VAT about 3 weeks after the month")
+    add(id="aade_kpis", source="AADE open data: Monitoring of tax and customs administration",
+        block="fiscal", freq="M", description="Monthly KPI workbook (revenue collection, arrears, audits)",
+        available="manual", publishable="yes", lag_days=60,
+        notes="aade.gr blocks scripts (HTTP 403); latest file March 2026 as of December 2026")
+    add(id="dias_iris", source="DIAS interbank system / IRIS instant payments", block="payments",
+        freq="A", description="Volume and value of interbank and IRIS payments", available="no",
+        publishable="", notes="Annual press releases only")
+    add(id="cards_monthly", source="Banks, card acquirers (Cardlink, Nexi, Viva), Bank of Greece",
+        block="payments", freq="M", description="Monthly card spending", available="licence",
+        publishable="outputs only",
+        notes="No public monthly series; would need a data agreement. ECB PAY/PMC quarterly is the "
+              "nearest public substitute (cards_*_q)")
     # Ministry of Finance
     for v, desc in [("net_revenue", "Net state budget revenue"), ("taxes", "Tax revenue"),
                     ("vat", "VAT revenue"), ("vat_other", "VAT on goods and services other than fuel and tobacco"),

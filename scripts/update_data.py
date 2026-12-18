@@ -18,10 +18,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from nowcast_data import (bis, ecb, ecfin_bcs, elstat_vehicles, ember, ergani, eurocontrol, golden_visa, gtrends, ipto,  # noqa: E402
+from nowcast_data import (bis, ecb, ecfin_bcs, elstat_turnover, elstat_vehicles, ember, ergani, eurocontrol, golden_visa, gtrends, ipto,  # noqa: E402
                           mof_budget, panel, paths, vintages)
 
-EXTRAS = ["ipto", "ecb", "elstat_vehicles", "mof_budget", "gtrends", "ecfin_bcs", "eurocontrol", "bis", "ember", "golden_visa"]
+EXTRAS = ["ipto", "ecb", "elstat_vehicles", "elstat_turnover", "mof_budget", "gtrends", "ecfin_bcs", "eurocontrol", "bis", "ember", "golden_visa"]
 
 
 def fetch(eurostat: list[str] | None | bool = None, oecd: bool = True, ergani_check: bool = True,
@@ -64,6 +64,8 @@ def fetch_extras(names: list[str], log=print) -> list[str]:
                 n = sum(bool(r.get("stored")) for r in ecb.fetch(vintages.new_vintage_id(), log=log))
             elif name == "elstat_vehicles":
                 n = elstat_vehicles.update(log=log)
+            elif name == "elstat_turnover":
+                n = elstat_turnover.update(log=log)
             elif name == "mof_budget":
                 n = mof_budget.update(log=log)
             elif name == "ecfin_bcs":

@@ -29,7 +29,11 @@ for s in ["ppi", "hicp", "hicp_core", "hicp_energy", "nights", "nights_foreign",
           # Greece-specific additions (December 2026)
           "flights_gr", "flights_athens", "flights_islands", "deposits_hh_stock",
           "deposits_nfc_stock", "house_prices", "house_prices_real", "budget_exp_pib",
-          "budget_exp_invest"]:
+          "budget_exp_invest",
+          # ELSTAT turnover from tax records (December 2026), NSA nominal, from 2019
+          "turn_total", "turn_c_manuf", "turn_f_constr", "turn_g_trade", "turn_h_transport",
+          "turn_i_accom_food", "turn_j_ict", "turn_m_prof", "turn_n_admin", "turn_r_arts",
+          "turn_45_motor", "turn_46_wholesale", "turn_47_retail", "turn_55_accom", "turn_56_food"]:
     TRANSFORMS[s] = "yoy"
 for s in ["ergani_balance", "bop_ca", "credit_nfc_flow", "credit_hh_flow", "gt_unemployment",
           "gt_unemp_benefit", "gt_jobs", "gt_cars", "gt_mortgage", "gt_loan", "gt_eshop",

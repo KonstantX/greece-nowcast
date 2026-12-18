@@ -16,6 +16,7 @@ any website:
       ipto             Mondays and Thursdays: all new days of IPTO's daily load files
       ecb              weekdays from the 25th to the 5th (BSI ~day 28, MIR ~day 35), and the sweep
       elstat_vehicles  ELSTAT calendar ("Issuing of motor vehicle licences") until stored
+      elstat_turnover  ELSTAT calendar ("Evolution of turnover of enterprises") until stored
       mof_budget       Ministry of Finance calendar (preliminary ~15th, final ~25th) until stored
       gtrends          once a month, from the 2nd, if this month's download is missing
       eurocontrol      daily flights at Greek airports: Mondays and Thursdays until last month's
@@ -52,7 +53,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 CALENDAR = ROOT / "calendar" / "releases.csv"
 MANIFEST = ROOT / "data" / "raw" / "manifest.csv"
 EVENTS = ROOT / "data" / "raw" / "release_events.csv"
-EXTRA_DATASETS = {"elstat_vehicles", "mof_budget"}     # calendar datasets not on Eurostat
+EXTRA_DATASETS = {"elstat_vehicles", "elstat_turnover", "mof_budget"}     # calendar datasets not on Eurostat
 ATHENS = ZoneInfo("Europe/Athens")
 WINDOW_DAYS = 10
 SWEEP_WEEKDAYS = {0}          # Monday
@@ -115,7 +116,7 @@ _MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", 
 
 def _ref_month(ref: str) -> str | None:
     """'July 2026' -> '2026-07'."""
-    parts = ref.strip().lower().split()
+    parts = ref.strip().lower().split()[:2]      # 'September 2027 and 3rd quarter 2027' too
     if len(parts) == 2 and parts[0] in _MONTHS and parts[1].isdigit():
         return f"{parts[1]}-{_MONTHS[parts[0]]:02d}"
     return None
@@ -126,6 +127,8 @@ def extra_stored(ds: str, r: dict) -> bool:
     ref = _ref_month(r["reference_period"])
     if ds == "elstat_vehicles":
         return ref in {x["release"] for x in _read_csv(ROOT / "data/raw/elstat_vehicles/releases_long.csv")}
+    if ds == "elstat_turnover":
+        return ref in {x["release"] for x in _read_csv(ROOT / "data/raw/elstat_turnover/releases_long.csv")}
     if ds == "mof_budget":
         kind = "prosorino" if "prelim" in r["release"].lower() else "oristiko"
         return (ref, kind) in {(x["period"], x["kind"]) for x in _read_csv(ROOT / "data/raw/mof_budget/bulletins.csv")}
