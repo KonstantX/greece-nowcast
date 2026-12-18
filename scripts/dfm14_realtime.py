@@ -147,7 +147,8 @@ def known_errors(fc: pd.DataFrame, as_of: pd.Timestamp) -> pd.DataFrame:
     y = data.gdp_vintage(as_of)
     past = fc[(pd.to_datetime(fc["as_of"]) < as_of)].copy()
     past["tq"] = past["target"].map(lambda s: pd.Period(s, "Q"))
-    past = past[past["tq"].map(lambda q: data.gdp_released(q, as_of) and q not in config.COVID_EVAL)]
+    keep = [data.gdp_released(q, as_of) and q not in config.COVID_EVAL for q in past["tq"]]
+    past = past[np.array(keep, dtype=bool)]
     past["error"] = past["forecast"] - past["tq"].map(y)
     return past.dropna(subset=["error"])
 
