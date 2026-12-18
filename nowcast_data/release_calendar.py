@@ -60,6 +60,8 @@ ELSTAT_MAP: list[tuple[str, list[str]]] = [
     (r"harmoni[sz]ed index of consumer prices", ["prc_hicp_minr"]),
     (r"commercial transactions of greece", ["ei_eteu27_2020_m"]),
     (r"arrivals and nights spent", ["tour_occ_nim", "tour_occ_arm"]),
+    (r"index of wages cost", ["lc_lci_r2_q"]),
+    (r"job vacancies", ["jvs_q_r21"]),
     # not on Eurostat: fetched from ELSTAT directly (nowcast_data/elstat_vehicles.py)
     (r"issuing of motor vehicle licen[cs]es", ["elstat_vehicles"]),
 ]

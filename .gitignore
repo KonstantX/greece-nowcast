@@ -17,3 +17,4 @@ data/raw/mof_budget/files/
 # data/manual/ (public data downloaded by hand) IS committed.
 data/external/
 outputs/
+_site/

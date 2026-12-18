@@ -1,0 +1,59 @@
+name: Publish site
+
+# Builds the static site (site/ + data files from scripts/build_site.py) and deploys it to
+# GitHub Pages. Runs after every data or calendar update, on pushes that touch the site or the
+# data, and once a day so "last/next release" dates stay current.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - "scripts/build_site.py"
+      - "data/processed/**"
+      - "data/raw/ergani/reports.csv"
+      - "calendar/**"
+      - ".github/workflows/site.yml"
+  workflow_run:
+    workflows: ["Update data", "Update release calendar"]
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: "15 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "pandas>=2.1" "numpy>=1.26"
+      - run: python scripts/build_site.py --out _site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

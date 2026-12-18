@@ -2,13 +2,15 @@
 
 An open, real-time nowcast of Greek GDP growth. This repository holds the data layer: it
 collects monthly and quarterly indicators for Greece as they are released, keeps every vintage,
-and builds tidy panels for the model. The nowcast model and a public website will follow.
+and builds tidy panels for the model. The nowcast model will follow.
+
+**Website: https://konstantx.github.io/greece-nowcast/** (headline indicators and release calendar).
 
 ## What is collected
 
 | Source | What | How often |
 |---|---|---|
-| Eurostat API | 53 series for Greece: quarterly national accounts, industry, retail, services, construction, labour, prices, trade, tourism, energy, EC business and consumer surveys, bond yields | On ELSTAT / EC release days |
+| Eurostat API | 55 series for Greece: quarterly national accounts, industry, retail, services, construction, labour, prices, trade, tourism, energy, EC business and consumer surveys, bond yields | On ELSTAT / EC release days |
 | OECD revisions database | Monthly vintages of Greek GDP, its components, IP, retail, CPI, unemployment, employment back to 1999-2004 | Monthly edition |
 | Ministry of Labour (ERGANI) | Private-sector hires, exits and net balance, parsed from the public monthly reports, 2001 to date | When a new report appears |
 | ECB Data Portal (Bank of Greece data) | Bank credit to firms and households (stocks, flows, growth), new loans by purpose, half-yearly card payments | Weekdays from the 25th to the 5th |
@@ -80,3 +82,18 @@ Python 3.10+. Reading new ERGANI Word reports needs LibreOffice; PDFs need `pdft
 
 Code: MIT ([LICENSE](LICENSE)). Data produced here: CC BY 4.0, with credit to the original
 sources ([data/LICENSE.md](data/LICENSE.md)).
+
+## Website
+
+`site/` holds a static page (plain HTML/CSS/JS, charts with [Apache ECharts](https://echarts.apache.org/)).
+`scripts/build_site.py` copies it to `_site/` and writes the data it shows
+(`data/indicators.json`, `data/calendar.json`, `data/meta.json`). `.github/workflows/site.yml`
+rebuilds and deploys it to GitHub Pages after every data or calendar update, on pushes that touch
+the site or the data, and once a day.
+
+- Headline indicators are listed in `INDICATORS` at the top of `scripts/build_site.py`: add an
+  entry there to show another series. Release dates come from `calendar/releases.csv` by dataset
+  (and, where several releases feed one dataset, by release name).
+- A series marked `publishable = false` in `data/processed/series_catalog.csv` is never written
+  to the site.
+- Preview locally: `python scripts/build_site.py && python -m http.server -d _site`.

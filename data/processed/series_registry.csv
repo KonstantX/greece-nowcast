@@ -13,6 +13,8 @@ gva_constr,Eurostat namq_10_a10,national accounts,Q,"GVA construction, real",yes
 gva_trade,Eurostat namq_10_a10,national accounts,Q,"GVA trade, transport, accommodation, real",yes,yes,65,"ELSTAT release calendar (12:00 Athens), then Eurostat within days",Eurostat API,
 hours_na,Eurostat namq_10_a10_e,national accounts,Q,"Hours worked, national accounts (EL reports hours, not persons, here)",yes,yes,65,"ELSTAT release calendar (12:00 Athens), then Eurostat within days",Eurostat API,
 emp_lfs,Eurostat lfsi_emp_q,labour,Q,LFS employment 15-74,yes,yes,75,"ELSTAT release calendar (12:00 Athens), then Eurostat within days",Eurostat API,
+wages_lci,Eurostat lc_lci_r2_q,labour,Q,"Labour cost index, wages and salaries per hour, B-S, NSA (2020=100)",yes,yes,75,"ELSTAT release calendar (12:00 Athens), then Eurostat within days",Eurostat API,
+vacancy_rate,Eurostat jvs_q_r21,labour,Q,"Job vacancy rate, B-T, SA (%)",yes,yes,75,"ELSTAT release calendar (12:00 Athens), then Eurostat within days",Eurostat API,
 gov_exp,Eurostat gov_10q_ggnfa,fiscal,Q,"General government total expenditure, NSA",yes,yes,110,"ELSTAT release calendar (12:00 Athens), then Eurostat within days",Eurostat API,
 turn_transport,Eurostat sts_setu_q,services,Q,"Turnover, transport and storage (value)",yes,yes,75,"ELSTAT release calendar (12:00 Athens), then Eurostat within days",Eurostat API,
 turn_accom_food,Eurostat sts_setu_q,services,Q,"Turnover, accommodation and food (value)",yes,yes,75,"ELSTAT release calendar (12:00 Athens), then Eurostat within days",Eurostat API,

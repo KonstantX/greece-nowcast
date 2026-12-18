@@ -36,6 +36,7 @@ _BLOCK = {
     "sts_tr": "retail", "sts_se": "services", "sts_co": "construction", "une_": "labour",
     "prc_": "prices", "ei_bs": "surveys", "ei_et": "trade", "tour": "tourism", "avia": "tourism",
     "ei_is": "energy", "nrg_": "energy", "irt_": "financial", "ei_mf": "financial", "bop_": "external",
+    "lc_": "labour", "jvs": "labour",
 }
 _RELEASE = {
     "ei_bs": "EC business and consumer surveys: second-to-last working day of the month",
