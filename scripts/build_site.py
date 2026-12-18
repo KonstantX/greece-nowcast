@@ -42,53 +42,92 @@ HISTORY_START = "2010"   # first year kept for charts
 #   dataset  Eurostat dataset matched against calendar/releases.csv for release dates
 #   match    optional text the release name must contain (when several releases feed a dataset)
 INDICATORS = [
-    dict(id="gdp", group="Activity", title="Real GDP", wide=True, series=["gdp"], show="yoy",
-         unit="% y/y", change="pp", chart="bar", extra="qoq", dataset="namq_10_gdp", match="quarterly national accounts",
+    # ---- Greek economy / Headline ----
+    dict(id="gdp", pages=["headline"], group="Activity", title="Real GDP", wide=True, series=["gdp"], show="yoy",
+         unit="% y/y", change="pp", chart="bar", extra="qoq", dataset="namq_10_gdp",
+         match="quarterly national accounts",
          note="Chain-linked volumes, seasonally and calendar adjusted.",
          source="ELSTAT via Eurostat (namq_10_gdp)"),
-    dict(id="ip", group="Activity", title="Industrial production", series=["ip"], show="yoy",
+    dict(id="ip", pages=["headline"], group="Activity", title="Industrial production", series=["ip"], show="yoy",
          unit="% y/y", change="pp", chart="line", dataset="sts_inpr_m", smooth=3,
          note="Total industry (B-D), seasonally and calendar adjusted. Line: 3-month average.",
          source="ELSTAT via Eurostat (sts_inpr_m)"),
-    dict(id="retail", group="Activity", title="Retail sales volume", series=["retail"], show="yoy",
-         unit="% y/y", change="pp", chart="line", dataset="sts_trtu_m", match="retail trade", smooth=3,
+    dict(id="retail", pages=["headline"], group="Activity", title="Retail sales volume", series=["retail"],
+         show="yoy", unit="% y/y", change="pp", chart="line", dataset="sts_trtu_m", match="retail trade", smooth=3,
          note="Retail trade excluding motor fuel, seasonally and calendar adjusted. Line: 3-month average.",
          source="ELSTAT via Eurostat (sts_trtu_m)"),
-    dict(id="tourism", group="Activity", title="Tourist nights, non-residents", series=["nights_foreign"],
-         show="yoy", unit="% y/y", change="pp", chart="line", dataset="tour_occ_nim", match="nights spent", smooth=3,
-         axis=[-40, 60],
-         note="Nights spent by non-residents in tourist accommodation. Line: 3-month average. The chart "
-              "axis is capped at -40% and +60%, so the 2020-22 pandemic swings run off the scale.",
+    dict(id="tourism", pages=["headline"], group="Activity", title="Tourist nights, non-residents",
+         series=["nights_foreign"], show="yoy", unit="% y/y", change="pp", chart="line", dataset="tour_occ_nim",
+         match="nights spent", smooth=3, axis=[-40, 60],
+         note="Nights spent by non-residents in tourist accommodation. Line: 3-month average. Axis capped "
+              "at -40% and +60%.",
          source="ELSTAT via Eurostat (tour_occ_nim)"),
-    dict(id="exports", group="Activity", title="Goods exports, volume", series=["exp_vol"], show="yoy",
-         unit="% y/y", change="pp", chart="line", dataset="ei_eteu27_2020_m", smooth=3, axis=[-40, 60],
+    dict(id="exports", pages=["headline"], group="Activity", title="Goods exports, volume", series=["exp_vol"],
+         show="yoy", unit="% y/y", change="pp", chart="line", dataset="ei_eteu27_2020_m", smooth=3,
+         axis=[-40, 60],
          note="Volume of goods exports to all destinations, seasonally adjusted. Line: 3-month average. "
-              "The chart axis is capped at -40% and +60%.",
+              "Axis capped at -40% and +60%.",
          source="ELSTAT via Eurostat (ei_eteu27_2020_m)"),
-    dict(id="unemp", group="Labour market", title="Unemployment rate", series=["unemp"], show="level",
-         unit="%", change="pp", chart="line", dataset="une_rt_m", polarity=-1,
-         note="Monthly estimate, ages 15-74, seasonally adjusted.",
-         source="ELSTAT via Eurostat (une_rt_m)"),
-    dict(id="ergani", group="Labour market", wide=True, title="Private-sector hires and exits (ERGANI)",
-         series=["ergani:hires", "ergani:exits"], labels=["Hires", "Exits"], show="level",
-         unit="jobs", change="yoy_level", chart="line", headline="ergani:balance",
-         note="Monthly flows of private-sector employees. Net balance = hires minus exits; strongly "
-              "seasonal, so compare with the same month a year earlier.",
-         source="Ministry of Labour, ERGANI monthly report"),
-    dict(id="hicp", group="Prices and sentiment", title="Inflation (HICP)", series=["hicp", "hicp_core"],
-         labels=["Headline", "Core"], show="yoy", unit="% y/y", change="pp", chart="line",
-         dataset="prc_hicp_minr", match="harmonised", polarity=0,
+    dict(id="hicp", pages=["headline"], group="Prices and sentiment", title="Inflation (HICP)",
+         series=["hicp", "hicp_core"], labels=["Headline", "Core"], show="yoy", unit="% y/y", change="pp",
+         chart="line", dataset="prc_hicp_minr", match="harmonised", polarity=0,
+         extras=[dict(series="hicp_core", label="Core", unit="%")],
          note="Harmonised index of consumer prices. Core excludes energy and food.",
          source="ELSTAT via Eurostat (prc_hicp_minr)"),
-    dict(id="esi", group="Prices and sentiment", title="Economic sentiment", series=["esi"], show="level",
-         unit="index", change="pts", chart="line", dataset="ei_bssi_m_r2", ref_line=100,
+    dict(id="esi", pages=["headline"], group="Prices and sentiment", title="Economic sentiment", series=["esi"],
+         show="level", unit="index", change="pts", chart="line", dataset="ei_bssi_m_r2", ref_line=100,
          note="Economic sentiment indicator; long-term average = 100.",
          source="European Commission (DG ECFIN) business and consumer surveys"),
-    dict(id="bond", group="Prices and sentiment", title="10-year government bond yield", series=["bond_10y"],
-         show="level", unit="%", change="pp", chart="line", dataset="irt_lt_mcby_m", polarity=0,
+    dict(id="bond", pages=["headline"], group="Prices and sentiment", title="10-year government bond yield",
+         series=["bond_10y"], show="level", unit="%", change="pp", chart="line", dataset="irt_lt_mcby_m",
+         polarity=0,
          note="Monthly average of the 10-year benchmark (Maastricht criterion yield).",
          source="Bank of Greece via Eurostat (irt_lt_mcby_m)"),
+
+    # ---- Greek economy / Labour market ----
+    dict(id="unemp", pages=["labour"], group="Employment", title="Unemployment rate",
+         series=["unemp", "unemp_youth"], labels=["Total", "Under 25"], tf=["level", "level"], show="level",
+         unit="%", change="pp", chart="line", dataset="une_rt_m", polarity=-1,
+         extras=[dict(series="unemp_youth", label="Under 25", unit="%")],
+         note="Monthly estimates, seasonally adjusted. Total: ages 15-74.",
+         source="ELSTAT via Eurostat (une_rt_m)"),
+    dict(id="ergani", pages=["labour"], group="Employment", title="Private-sector hires and exits (ERGANI)",
+         wide=True, series=["ergani:hires", "ergani:exits"], labels=["Hires", "Exits"], show="level",
+         unit="jobs", change="yoy_level", chart="line", headline="ergani:balance", headline_label="Net balance",
+         release_from="ergani",
+         note="Monthly flows of private-sector employees. Net balance = hires minus exits; compare with the "
+              "same month a year earlier.",
+         source="Ministry of Labour, ERGANI monthly report"),
+    dict(id="ergani12", pages=["labour"], group="Employment", title="ERGANI net balance, 12m sum",
+         series=["ergani:balance"], tf=["sum12"], show="level", unit="jobs", change="diff", chart="line",
+         release_from="ergani", ref_line=0,
+         note="Sum of monthly net balances over the last 12 months. Removes seasonality.",
+         source="Ministry of Labour, ERGANI monthly report"),
+    dict(id="emp", pages=["labour"], group="Employment", title="Employment (LFS)", series=["emp_lfs"],
+         show="yoy", unit="% y/y", change="pp", chart="bar", dataset="lfsi_emp_q", match="labour force survey",
+         note="Employed persons aged 15-74, Labour Force Survey, seasonally adjusted.",
+         source="ELSTAT via Eurostat (lfsi_emp_q)"),
+    dict(id="eei", pages=["labour"], group="Employment", title="Employment expectations",
+         series=["eei"], show="level", unit="index", change="pts", chart="line", dataset="ei_bsee_m_r2",
+         ref_line=100,
+         note="Employment expectations indicator from business surveys; long-term average = 100.",
+         source="European Commission (DG ECFIN) business and consumer surveys"),
+    dict(id="wages", pages=["labour"], group="Wages and labour demand", title="Wage growth vs inflation", wide=True,
+         series=["wages_lci", "hicp"], labels=["Wages", "HICP inflation"], tf=["yoy", "q_yoy"], show="yoy",
+         derived="real_wage", unit="% y/y", change="pp", chart="line", dataset="lc_lci_r2_q",
+         match="index of wages cost",
+         extras=[dict(series="hicp", label="HICP", unit="%"), dict(series="real_wage", label="Real wages", unit="%")],
+         note="Wages: labour cost index, wages and salaries per hour worked, business economy (B-S), "
+              "y/y on unadjusted data. HICP: quarterly average, y/y. Real wages: wages deflated by HICP.",
+         source="ELSTAT via Eurostat (lc_lci_r2_q, prc_hicp_minr)"),
+    dict(id="vacancy", pages=["labour"], group="Wages and labour demand", title="Job vacancy rate",
+         series=["vacancy_rate"], show="level", unit="%", change="pp", chart="line", dataset="jvs_q_r21",
+         match="job vacancies", polarity=0,
+         note="Vacancies as % of occupied plus vacant posts, NACE Rev. 2.1 B-T, seasonally adjusted.",
+         source="ELSTAT via Eurostat (jvs_q_r21)"),
 ]
+
+PAGES = [dict(id="headline", title="Headline"), dict(id="labour", title="Labour market")]
 
 def _num(x):
     if x is None:
@@ -135,6 +174,18 @@ def yoy(s: pd.Series) -> pd.Series:
     lag = 4 if s.index.freqstr.startswith("Q") else 12
     full = s.reindex(pd.period_range(s.index.min(), s.index.max(), freq=s.index.freq))
     return (full / full.shift(lag) - 1) * 100
+
+
+def transform(s: pd.Series, tf: str) -> pd.Series:
+    if tf == "yoy":
+        return yoy(s)
+    if tf == "sum12":
+        full = s.reindex(pd.period_range(s.index.min(), s.index.max(), freq=s.index.freq))
+        return full.rolling(12).sum()
+    if tf == "q_yoy":                                   # monthly -> complete-quarter average -> y/y
+        q = s.groupby(s.index.asfreq("Q")).agg(["mean", "count"])
+        return yoy(q.loc[q["count"] == 3, "mean"])
+    return s
 
 
 def period_label(p: pd.Period) -> str:
@@ -229,10 +280,15 @@ def build_indicator(cfg: dict, data: dict[str, pd.Series], cal: list[dict], toda
         print(f"skip {cfg['id']}: " + (f"missing {missing}" if missing else "not publishable"))
         return None
 
-    shown = {}
-    for sid in cfg["series"]:
-        s = data[sid]
-        shown[sid] = (yoy(s) if cfg["show"] == "yoy" else s).dropna()
+    tfs = cfg.get("tf") or [cfg["show"]] * len(cfg["series"])
+    shown = {sid: transform(data[sid], tf).dropna() for sid, tf in zip(cfg["series"], tfs)}
+    labels = list(cfg.get("labels") or [cfg["title"]])
+    order = list(cfg["series"])
+    if cfg.get("derived") == "real_wage":
+        w, p = shown[cfg["series"][0]], shown[cfg["series"][1]]
+        shown["real_wage"] = (((1 + w / 100) / (1 + p.reindex(w.index) / 100) - 1) * 100).dropna()
+        order.append("real_wage")
+        labels.append("Real wages")
 
     main_id = cfg.get("headline") or cfg["series"][0]
     main = shown.get(main_id)
@@ -256,12 +312,12 @@ def build_indicator(cfg: dict, data: dict[str, pd.Series], cal: list[dict], toda
 
     start = pd.Period(HISTORY_START + ("Q1" if last_p.freqstr.startswith("Q") else "-01"), last_p.freq)
     series_out = []
-    for k, sid in enumerate(cfg["series"]):
+    for k, sid in enumerate(order):
         s = shown[sid]
         s = s[s.index >= start]
         sm = cfg.get("smooth")
         series_out.append(dict(
-            id=sid, label=(cfg.get("labels") or [cfg["title"]])[k],
+            id=sid, label=labels[k], kind="bar" if sid == "real_wage" else None,
             points=[[period_key(p), _num(v)] for p, v in s.items()],
             smooth=[[period_key(p), _num(v)] for p, v in s.rolling(sm).mean().dropna().items()] if sm else None,
         ))
@@ -271,23 +327,22 @@ def build_indicator(cfg: dict, data: dict[str, pd.Series], cal: list[dict], toda
         lvl = data[cfg["series"][0]]
         q = (lvl / lvl.shift(1) - 1) * 100
         extras.append(dict(label="q/q", value=_num(q.loc[last_p]), unit="%"))
+    for e in cfg.get("extras", []):
+        s = shown[e["series"]]
+        if last_p in s.index:
+            extras.append(dict(label=e["label"], value=_num(s.loc[last_p]), unit=e["unit"]))
     if cfg["id"] == "ergani":
         for col, lab in (("ergani:hires", "Hires"), ("ergani:exits", "Exits")):
             s = data[col]
             if last_p in s.index:
                 g = (s.loc[last_p] / s.loc[last_p - 12] - 1) * 100 if (last_p - 12) in s.index else None
                 extras.append(dict(label=lab, value=_num(s.loc[last_p]), unit="jobs", yoy=_num(g)))
-    if len(cfg["series"]) > 1 and cfg["id"] == "hicp":
-        core = shown["hicp_core"]
-        if last_p in core.index:
-            extras.append(dict(label="Core", value=_num(core.loc[last_p]), unit="% y/y"))
-
-    rel = ergani_release() if cfg["id"] == "ergani" else release_dates(cal, cfg, period_key(last_p), today)
+    rel = ergani_release() if cfg.get("release_from") == "ergani" else release_dates(cal, cfg, period_key(last_p), today)
 
     return dict(
-        id=cfg["id"], group=cfg["group"], title=cfg["title"], unit=cfg["unit"], show=cfg["show"],
+        id=cfg["id"], pages=cfg["pages"], group=cfg["group"], title=cfg["title"], unit=cfg["unit"], show=cfg["show"],
         change_kind=cfg["change"], chart=cfg["chart"], note=cfg["note"], source=cfg["source"],
-        headline_label="Net balance" if cfg.get("headline") else None,
+        headline_label=cfg.get("headline_label"),
         period=period_key(last_p), period_label=period_label(last_p), freq=last_p.freqstr[0],
         value=_num(value), change=_num(change), compare=compare, extras=extras,
         polarity=cfg.get("polarity", 1), ref_line=cfg.get("ref_line"),
@@ -300,7 +355,7 @@ def build_calendar(cal: list[dict], indicators: list[dict]) -> dict:
     tracked = {d for r in cal for d in r["datasets"]}
     rows = []
     for r in cal:
-        heads = [c["title"] for c in INDICATORS if feeds(r, c)]
+        heads = list(dict.fromkeys(c["title"] for c in INDICATORS if feeds(r, c)))
         rows.append(dict(date=r["date"], time=r.get("time_athens") or "", source=r["source"],
                          release=r["release"], ref=r["reference_period"], datasets=r["datasets"],
                          tracked=bool(r["datasets"]), headline=heads))
@@ -337,7 +392,7 @@ def main():
         (out / "data" / name).write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")),
                                           encoding="utf-8")
 
-    dump("indicators.json", dict(indicators=inds))
+    dump("indicators.json", dict(pages=PAGES, indicators=inds))
     dump("calendar.json", build_calendar(cal, inds))
     dump("meta.json", dict(built=datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
                            today=today.isoformat(), vintage=vintage))

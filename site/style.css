@@ -12,6 +12,7 @@
   --brand-soft: #e6effa;
   --series-1: #257de0;
   --series-2: #f47230;
+  --series-3: #00b894;
   --ref: #9aa1ab;
   --up: #006c10;
   --down: #c62828;
@@ -32,6 +33,7 @@
     --brand-soft: #1b2a3d;
     --series-1: #338ced;
     --series-2: #e76624;
+    --series-3: #00a888;
     --ref: #6b7079;
     --up: #3ccf5a;
     --down: #f07171;
@@ -52,6 +54,7 @@
   --brand-soft: #1b2a3d;
   --series-1: #338ced;
   --series-2: #e76624;
+  --series-3: #00a888;
   --ref: #6b7079;
   --up: #3ccf5a;
   --down: #f07171;
@@ -96,6 +99,15 @@ a { color: var(--brand); }
   width: 36px; height: 36px; border-radius: 8px; cursor: pointer; display: grid; place-items: center;
 }
 .theme svg { width: 18px; height: 18px; fill: currentColor; }
+
+/* Sub-navigation */
+.subbar { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin: 24px 0 20px; flex-wrap: wrap; border-bottom: 1px solid var(--border); }
+.subtabs { display: flex; gap: 20px; }
+.subtabs a { text-decoration: none; color: var(--text-secondary); font-weight: 600; font-size: 14px; padding: 10px 0; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.subtabs a:hover { color: var(--text-primary); }
+.subtabs a[aria-selected="true"] { color: var(--text-primary); border-bottom-color: var(--brand); }
+.subbar .range { margin-bottom: 8px; }
+.page-title { font-size: 18px; margin: 0 0 10px; }
 
 /* Intro */
 .intro { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin: 32px 0 20px; flex-wrap: wrap; }

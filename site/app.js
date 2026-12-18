@@ -2,7 +2,7 @@
 (function () {
   "use strict";
 
-  const state = { range: 5, when: "upcoming", filter: "tracked", q: "", data: null, cal: null, meta: null, charts: [] };
+  const state = { page: null, range: 5, when: "upcoming", filter: "tracked", q: "", data: null, cal: null, meta: null, charts: [] };
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
   const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
@@ -63,12 +63,22 @@
   }
 
   // ---------- tabs ----------
+  function route() {
+    const [tab, sub] = (location.hash || "#economy/headline").slice(1).split("/");
+    if (tab === "calendar") return { tab: "calendar" };
+    const pages = state.data ? state.data.pages.map((p) => p.id) : ["headline"];
+    return { tab: "economy", page: pages.includes(sub) ? sub : pages[0] };
+  }
+
   function showTab() {
-    const tab = (location.hash || "#indicators").slice(1);
-    const name = ["indicators", "calendar"].includes(tab) ? tab : "indicators";
-    $$(".tab").forEach((s) => (s.hidden = s.id !== `tab-${name}`));
-    $$(".tabs a").forEach((a) => a.setAttribute("aria-selected", String(a.dataset.tab === name)));
-    if (name === "indicators") state.charts.forEach((c) => c.resize());
+    const r = route();
+    $$(".tab").forEach((s) => (s.hidden = s.id !== `tab-${r.tab}`));
+    $$(".tabs a").forEach((a) => a.setAttribute("aria-selected", String(a.dataset.tab === r.tab)));
+    if (r.tab === "economy" && state.data) {
+      $$("#subtabs a").forEach((a) => a.setAttribute("aria-selected", String(a.dataset.page === r.page)));
+      if (state.page !== r.page) { state.page = r.page; renderIndicators(); }
+      else state.charts.forEach((c) => c.resize());
+    }
   }
 
   // ---------- indicators ----------
@@ -87,7 +97,7 @@
   function extrasHtml(ind) {
     if (!ind.extras.length) return "";
     return `<div class="extras">` + ind.extras.map((e) => {
-      let s = `<span class="extra">${esc(e.label)} <b>${fmt(e.value, e.unit)}${e.unit === "jobs" ? "" : e.unit === "%" ? "%" : "%"}</b>`;
+      let s = `<span class="extra">${esc(e.label)} <b>${fmt(e.value, e.unit)}${e.unit === "jobs" ? "" : "%"}</b>`;
       if (e.yoy != null) s += ` (${signed(e.yoy)}% y/y)`;
       return s + "</span>";
     }).join("") + `</div>`;
@@ -109,7 +119,7 @@
     let html = `<div><span class="k">${lastKey}</span><span class="v">${last}</span></div>` +
       `<div><span class="k">Next release</span><span class="v">${next}</span></div>`;
     if (r.pending) {
-      html += `<div class="pending">${esc(r.pending.ref)} figures were released on ${fmtDate(r.pending.date)} and will appear here once Eurostat publishes them.</div>`;
+      html += `<div class="pending">${esc(r.pending.ref)} released ${fmtDate(r.pending.date)}; pending in Eurostat</div>`;
     }
     return html;
   }
@@ -147,8 +157,9 @@
 
   function chartOption(ind) {
     const text2 = css("--text-secondary"), text3 = css("--text-tertiary"), grid = css("--grid"), surface = css("--surface-1");
-    const colors = [css("--series-1"), css("--series-2")];
+    const colors = [css("--series-1"), css("--series-2"), css("--series-3")];
     const isBar = ind.chart === "bar";
+    const anyBar = isBar || ind.series.some((s) => s.kind === "bar");
     const unit = ind.unit;
     const keys = cutoff(ind.series[0].points).map((p) => p[0]);
     const startKey = keys[0];
@@ -161,9 +172,10 @@
         const sm = new Map(s.smooth.map((p) => [p[0], p[1]]));
         series.push({ name: "3-month average", type: "line", data: keys.map((k) => sm.get(k) ?? null), showSymbol: false,
           symbol: "circle", symbolSize: 8, lineStyle: { width: 2, color: colors[i] }, itemStyle: { color: colors[i], borderColor: surface, borderWidth: 2 }, z: 2 });
-      } else if (isBar) {
-        series.push({ name: s.label, type: "bar", data: pts.map((p) => p[1]), barMaxWidth: 14, barCategoryGap: "25%",
-          itemStyle: { color: colors[i], borderRadius: [4, 4, 4, 4] } });
+      } else if (isBar || s.kind === "bar") {
+        const m = new Map(pts.map((p) => [p[0], p[1]]));
+        series.push({ name: s.label, type: "bar", data: keys.map((k) => m.get(k) ?? null), barMaxWidth: 14, barCategoryGap: "25%",
+          itemStyle: { color: colors[i], borderRadius: [4, 4, 4, 4] }, z: 0 });
       } else {
         const m = new Map(pts.map((p) => [p[0], p[1]]));
         series.push({ name: s.label, type: "line", data: keys.map((k) => m.get(k) ?? null), showSymbol: false,
@@ -182,7 +194,7 @@
       tooltip: {
         trigger: "axis", confine: true, backgroundColor: css("--surface-1"), borderColor: css("--border"),
         textStyle: { color: css("--text-primary"), fontSize: 12 },
-        axisPointer: { type: isBar ? "shadow" : "line", lineStyle: { color: text3 }, shadowStyle: { color: grid, opacity: 0.6 } },
+        axisPointer: { type: anyBar ? "shadow" : "line", lineStyle: { color: text3 }, shadowStyle: { color: grid, opacity: 0.6 } },
         formatter: (ps) => {
           const head = `<div style="color:${text2};margin-bottom:2px">${periodLabel(keys[ps[0].dataIndex])}</div>`;
           return head + ps.filter((p) => p.value != null).map((p) =>
@@ -190,9 +202,9 @@
         },
       },
       xAxis: {
-        type: "category", data: keys, boundaryGap: isBar,
+        type: "category", data: keys, boundaryGap: anyBar,
         axisLine: { lineStyle: { color: grid } }, axisTick: { show: false },
-        axisLabel: { color: text3, fontSize: 11, hideOverlap: true, interval: (i, v) => v.endsWith(isBar ? "Q1" : "-01") && (state.range !== 0 || Number(v.slice(0, 4)) % 2 === 0),
+        axisLabel: { color: text3, fontSize: 11, hideOverlap: true, interval: (i, v) => v.endsWith(v.includes("Q") ? "Q1" : "-01") && (state.range !== 0 || Number(v.slice(0, 4)) % 2 === 0),
           formatter: (v) => v.slice(0, 4) },
       },
       yAxis: {
@@ -235,7 +247,7 @@
     if (!state.data) return;
     state.charts.forEach((c) => c.dispose());
     state.charts = [];
-    const inds = state.data.indicators;
+    const inds = state.data.indicators.filter((i) => i.pages.includes(state.page));
     const groups = [];
     inds.forEach((i) => { let g = groups.find((x) => x.name === i.group); if (!g) groups.push((g = { name: i.group, items: [] })); g.items.push(i); });
     $("#indicators").innerHTML = groups.map((g) =>
@@ -323,11 +335,12 @@
     }
     const built = state.meta.built.replace("T", " ").replace("Z", " UTC");
     $("#meta").textContent = `Updated ${built}. Data vintage ${state.meta.vintage || "–"}.`;
-    renderIndicators();
+    $("#subtabs").innerHTML = state.data.pages.map((p) =>
+      `<a href="#economy/${esc(p.id)}" data-page="${esc(p.id)}">${esc(p.title)}</a>`).join("");
     renderCalendar();
     showTab();
   }
 
   window.addEventListener("hashchange", showTab);
-  document.addEventListener("DOMContentLoaded", () => { initTheme(); initControls(); showTab(); load(); });
+  document.addEventListener("DOMContentLoaded", () => { initTheme(); initControls(); load(); });
 })();

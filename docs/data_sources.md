@@ -3,7 +3,7 @@
 First vintage: 2026-12-18. Code: `nowcast_data/` (see the README). Series list with codes and
 coverage: `data/processed/series_catalog.csv`.
 
-## Eurostat series (53, all with data)
+## Eurostat series (55, all with data)
 
 Lag = assumed days from end of reference period to first availability for Greece. To be
 replaced by measured lags from `data/raw/release_log.csv` after a few months of runs.
@@ -15,6 +15,8 @@ replaced by measured lags from `data/raw/release_log.csv` after a few months of 
 | Output | GVA total, industry, construction, trade-transport-accommodation | Q | 1995Q1-2026Q3 | 65 |
 | Labour (NA) | Hours worked (`hours_na`; Eurostat has hours, not persons, for EL recent quarters) | Q | 1995Q1-2026Q3 | 65 |
 | Labour (LFS) | Employment 15-74 | Q | 2009Q1-2026Q3 | 75 |
+| Labour costs | Labour cost index, wages and salaries per hour, B-S, NSA (`wages_lci`, lc_lci_r2_q) | Q | 2000Q1-2026Q3 | 75 |
+| Labour demand | Job vacancy rate, NACE Rev. 2.1 B-T, SA (`vacancy_rate`, jvs_q_r21; jvs_q_nace2 ended 2025Q4) | Q | 2014Q1-2026Q3 | 75 |
 | Fiscal | General government total expenditure | Q | 1999Q1-2026Q2 | 110 |
 | Services | Turnover in value: transport, accommodation and food, ICT | Q | 2000Q1-2026Q3 | 75 |
 | Construction | Construction production | Q | 2000Q1-2026Q2 | 75 |
