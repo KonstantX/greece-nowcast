@@ -43,6 +43,7 @@ DATASETS = {
     "jvs_q_r21": {"indic_em": ["JVR"], "sizeclas": ["TOTAL"], "s_adj": ["SA", "NSA"], "nace_r2_1": ["B-T"]},
     # --- Prices -----------------------------------------------------------------------
     "prc_hicp_minr": {"unit": ["I25", "RCH_A"], "coicop18": ["TOTAL", "CP01", "CP04", "CP045", "CP07",
+                                                              "SERV", "SERV_TRA", "CP11", "CP111", "CP112", "CP0733",
                                                               "TOT_X_NRG_FOOD", "NRG"]},
     # --- Surveys ----------------------------------------------------------------------
     "ei_bssi_m_r2": {"s_adj": ["SA"]},
@@ -54,6 +55,10 @@ DATASETS = {
     # --- Tourism and transport --------------------------------------------------------
     "tour_occ_nim": {"unit": ["NR"], "nace_r2": ["I551-I553", "I551"]},
     "tour_occ_arm": {"unit": ["NR"], "nace_r2": ["I551-I553"]},
+    # Short-stay accommodation booked via online platforms (Airbnb, Booking, Expedia, Tripadvisor):
+    # annual dataset with a month dimension, released in batches; turned into a monthly series in
+    # nowcast_data/derived.py
+    "tour_ce_omn12": {"unit": ["NR"], "c_resid": ["TOTAL", "FOR"], "indic_to": ["NGT_SP"]},
     "avia_paoc": {"freq": ["M"], "unit": ["PAS"], "tra_meas": ["PAS_CRD"],
                   "tra_cov": ["TOTAL", "INTL"], "schedule": ["TOTAL"]},
     # --- Energy -----------------------------------------------------------------------
@@ -105,11 +110,19 @@ SERIES = [
     dict(id="retail", ds="sts_trtu_m", sel=dict(unit="I21", s_adj="SCA", indic_bt="VOL_SLS", nace_r2="G47_X_G473"), freq="M", lag=58, tf="dlog", desc="Retail trade volume ex fuel"),
     dict(id="retail_food", ds="sts_trtu_m", sel=dict(unit="I21", s_adj="SCA", indic_bt="VOL_SLS", nace_r2="G47_FOOD"), freq="M", lag=58, tf="dlog", desc="Retail trade volume, food"),
     dict(id="motor_trade", ds="sts_trtu_m", sel=dict(unit="I21", s_adj="SCA", indic_bt="VOL_SLS", nace_r2="G45"), freq="M", lag=58, tf="dlog", desc="Motor vehicle trade volume"),
+    dict(id="permits_nonres", ds="sts_cobp_m", sel=dict(unit="I21", s_adj="SCA", indic_bt="BPRM_SQM", cpa2_1="CPA_F41002"), freq="M", lag=100, tf="dlog", desc="Building permits, non-residential, m2 of floor area"),
+    dict(id="permits_total", ds="sts_cobp_m", sel=dict(unit="I21", s_adj="SCA", indic_bt="BPRM_SQM", cpa2_1="CPA_F41001_41002"), freq="M", lag=100, tf="dlog", desc="Building permits, all buildings, m2 of floor area"),
     dict(id="permits_dw", ds="sts_cobp_m", sel=dict(unit="I21", s_adj="SCA", indic_bt="BPRM_SQM", cpa2_1="CPA_F41001"), freq="M", lag=100, tf="dlog", desc="Building permits, residential, m2 of floor area"),
     dict(id="unemp", ds="une_rt_m", sel=dict(unit="PC_ACT", s_adj="SA", sex="T", age="TOTAL"), freq="M", lag=35, tf="diff", desc="Unemployment rate, SA"),
     dict(id="unemp_youth", ds="une_rt_m", sel=dict(unit="PC_ACT", s_adj="SA", sex="T", age="Y_LT25"), freq="M", lag=35, tf="diff", desc="Youth unemployment rate, SA"),
     dict(id="hicp", ds="prc_hicp_minr", sel=dict(unit="I25", coicop18="TOTAL"), freq="M", lag=17, tf="dlog", desc="HICP all items (2025=100)"),
     dict(id="hicp_core", ds="prc_hicp_minr", sel=dict(unit="I25", coicop18="TOT_X_NRG_FOOD"), freq="M", lag=17, tf="dlog", desc="HICP ex energy and food"),
+    dict(id="hicp_serv", ds="prc_hicp_minr", sel=dict(unit="I25", coicop18="SERV"), freq="M", lag=17, tf="dlog", desc="HICP services"),
+    dict(id="hicp_serv_transport", ds="prc_hicp_minr", sel=dict(unit="I25", coicop18="SERV_TRA"), freq="M", lag=17, tf="dlog", desc="HICP services related to transport"),
+    dict(id="hicp_rest_accom", ds="prc_hicp_minr", sel=dict(unit="I25", coicop18="CP11"), freq="M", lag=17, tf="dlog", desc="HICP restaurants and accommodation services"),
+    dict(id="hicp_restaurants", ds="prc_hicp_minr", sel=dict(unit="I25", coicop18="CP111"), freq="M", lag=17, tf="dlog", desc="HICP food and beverage serving services"),
+    dict(id="hicp_accom", ds="prc_hicp_minr", sel=dict(unit="I25", coicop18="CP112"), freq="M", lag=17, tf="dlog", desc="HICP accommodation services"),
+    dict(id="hicp_air", ds="prc_hicp_minr", sel=dict(unit="I25", coicop18="CP0733"), freq="M", lag=17, tf="dlog", desc="HICP passenger transport by air"),
     dict(id="hicp_energy", ds="prc_hicp_minr", sel=dict(unit="I25", coicop18="NRG"), freq="M", lag=17, tf="dlog", desc="HICP energy"),
     dict(id="exp_goods", ds="ei_eteu27_2020_m", sel=dict(partner="WORLD", unit="MIO-EUR-SA", stk_flow="EXP", indic="ET-T"), freq="M", lag=45, tf="dlog", desc="Goods exports, EUR, SA"),
     dict(id="imp_goods", ds="ei_eteu27_2020_m", sel=dict(partner="WORLD", unit="MIO-EUR-SA", stk_flow="IMP", indic="ET-T"), freq="M", lag=45, tf="dlog", desc="Goods imports, EUR, SA"),

@@ -18,6 +18,11 @@ any website:
       elstat_vehicles  ELSTAT calendar ("Issuing of motor vehicle licences") until stored
       mof_budget       Ministry of Finance calendar (preliminary ~15th, final ~25th) until stored
       gtrends          once a month, from the 2nd, if this month's download is missing
+      eurocontrol      daily flights at Greek airports: Mondays and Thursdays until last month's
+                       days are stored (the yearly file is refreshed early each month)
+      bis              house prices (quarterly): with the Monday sweep
+      ember            daily wholesale electricity price: Mondays and Thursdays
+      golden_visa      Ministry of Migration monthly annex: with the Monday sweep
       ecfin_bcs        Commission survey detail: from the 20th to the 5th, until the previous
                        or current month's release is stored (published ~2 days before month end)
 If nothing is due, the workflow stops there, in seconds.
@@ -34,6 +39,7 @@ from __future__ import annotations
 import argparse
 import csv
 import datetime as dt
+import io
 import json
 import os
 import sys
@@ -126,6 +132,16 @@ def extra_stored(ds: str, r: dict) -> bool:
     return True
 
 
+def eurocontrol_last_day() -> dt.date:
+    """Last day in the stored EUROCONTROL airport files (standard library only)."""
+    import gzip
+    files = sorted((ROOT / "data" / "raw" / "eurocontrol").glob("airport_traffic_*.csv.gz"))
+    if not files:
+        return dt.date(2000, 1, 1)
+    rows = list(csv.DictReader(io.StringIO(gzip.decompress(files[-1].read_bytes()).decode())))
+    return max((_date(r["FLT_DATE"][:10]) for r in rows), default=dt.date(2000, 1, 1))
+
+
 def extras_due(today: dt.date, sweep: bool) -> list[str]:
     out = set()
     for r in _read_csv(CALENDAR):
@@ -139,6 +155,15 @@ def extras_due(today: dt.date, sweep: bool) -> list[str]:
         out.add("ipto")
     if sweep or (today.weekday() < 5 and (today.day >= 25 or today.day <= 5)):
         out.add("ecb")
+    if sweep or today.weekday() in ERGANI_WEEKDAYS:
+        last_month = today.replace(day=1) - dt.timedelta(days=1)
+        if eurocontrol_last_day() < last_month:
+            out.add("eurocontrol")
+    if sweep:
+        out.add("bis")
+        out.add("golden_visa")
+    if sweep or today.weekday() in ERGANI_WEEKDAYS:
+        out.add("ember")
     gt = ROOT / "data" / "raw" / "gtrends"
     if today.day >= 2 and not any(gt.glob(f"{today:%Y-%m}-*.csv")):
         out.add("gtrends")

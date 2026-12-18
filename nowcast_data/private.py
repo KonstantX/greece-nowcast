@@ -29,7 +29,6 @@ MANUAL = paths.ROOT / "data" / "manual"
 # Series expected in these folders (see nowcast_data/registry.py for the full description)
 EXPECTED = {
     "pmi_manuf": EXTERNAL,        # HCOB/S&P Global Greece Manufacturing PMI (licensed)
-    "bog_travel_receipts": MANUAL,  # Bank of Greece, BoP travel receipts (monthly)
     "bog_tourist_arrivals": MANUAL,  # Bank of Greece / border survey, non-resident arrivals
 }
 

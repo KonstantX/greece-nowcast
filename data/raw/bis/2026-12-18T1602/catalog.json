@@ -1,0 +1,12 @@
+{
+ "series": {
+  "house_prices": [
+   "Q.GR.N.628",
+   "Residential property prices (flats), nominal, 2010=100"
+  ],
+  "house_prices_real": [
+   "Q.GR.R.628",
+   "Residential property prices (flats), real, 2010=100"
+  ]
+ }
+}

@@ -74,10 +74,19 @@ and release rule in `data/processed/series_registry.csv` (built by `nowcast_data
 | Source (module) | Series | Freq | From | Lag (days) | Release rule |
 |---|---|---|---|---|---|
 | ECB Data Portal, Bank of Greece data (`ecb.py`) | Loans to NFCs and households: stock, transactions, annual growth; consumer and housing credit growth; new loans to firms, consumer, housing, sole proprietors | M | 2003 (new loans 2010) | 28 / 35 | ECB monetary developments (~28 days), MIR (~35 days) |
+| ECB Data Portal, Bank of Greece data (`ecb.py`) | Deposits of households and of non-financial corporations, stocks | M | 2003 | 28 | ECB monetary developments |
+| ECB long-term interest rates (`ecb.py`) | Greek and German 10-year benchmark yields, monthly averages; `spread_10y_de` = Greek minus German | M | 1992 (Greece) | 5 | First days of the next month |
 | ECB payment statistics (`ecb.py`) | Value of card payments (`cards_value_h`) | H | 2022 | ~120 | Half-yearly |
 | IPTO/ADMIE daily files (`ipto.py`) | Net system load, 150 kV (large industry) load, Attica load; daily, monthly sums in the panel | D | 2011-01-01 | 1 | Next morning ~06:05 |
 | ELSTAT SME24 press release (`elstat_vehicles.py`) | First registrations: passenger cars (total/new/used), road motor cars, motorcycles | M | 2012 | ~13 | ELSTAT calendar |
-| Ministry of Finance bulletin (`mof_budget.py`) | Net revenue, taxes, VAT (total, fuel, other goods and services), energy excise, vehicle registration tax, personal and corporate income tax | M | 2020 (2019 via restatements) | 15 / 25 | Ministry calendar: preliminary ~15th, final ~25th |
+| Ministry of Finance bulletin (`mof_budget.py`) | Net revenue, taxes, VAT (total, fuel, other goods and services), energy excise, vehicle registration tax, personal and corporate income tax; spending of the Public Investment Budget (`budget_exp_pib`, Table 1 item XI), of the Recovery and Resilience Facility (`budget_exp_rrf`, item XII) and their sum (`budget_exp_invest`) | M | 2020 (2019 via restatements) | 15 / 25 | Ministry calendar: preliminary ~15th, final ~25th |
+| EUROCONTROL airport traffic (`eurocontrol.py`) | Daily IFR arrivals plus departures at 13 Greek airports; monthly sums for all (`flights_gr`), Athens (`flights_athens`) and the 11 island and regional airports (`flights_islands`) | D | 2016 | ~15 | Yearly CSV refreshed early each month |
+| Ministry of Migration legal migration annex (`golden_visa.py`) | Golden visa: initial applications by month of filing (`gv_applications`), initial permits issued by month of decision (`gv_issued`) | M | 2021-03 | ~35 | Monthly PDF annex, no fixed date |
+| Ember wholesale electricity prices (`ember.py`) | Day-ahead price for Greece (HEnEx via ENTSO-E), EUR/MWh; monthly mean `elec_price` | D | 2015 | 1 | Daily CSV |
+| Bank of Greece monthly BoP (`bog_bop.py`) | Travel, transport, other services receipts and payments; goods excl. oil and ships; EU transfers to government (current and capital); FDI liabilities | M | 2002 | ~52 | Manual: `scripts/update_bog.cmd` |
+| Eurostat `tour_ce_omn12` (`derived.py`) | Nights at short-stay accommodation booked via platforms, all and foreign guests | M | 2018 | ~150 | Eurostat batches |
+| Derived real series (`derived.py`) | Deflated services exports, VAT, taxes, public investment, manufacturing turnover, goods exports; quarterly accommodation/food and transport turnover | M/Q | as inputs | as inputs | With inputs |
+| BIS selected property prices, Bank of Greece index (`bis.py`) | Residential property prices (flats), nominal and real, 2010=100 (`house_prices`, `house_prices_real`) | Q | 1997 | ~90 (BoG ~55) | BIS quarterly update; Monday sweep |
 | Eurostat `nrg_cb_oilm` | Oil products, gasoline, diesel deliveries | M | 2013 | ~70 | Monday sweep |
 | Eurostat `bop_c6_m` (Bank of Greece BoP) | Services exports, goods exports, current account | M | 2002 | ~50 | Monday sweep |
 | Google Trends (`gtrends.py`) | 10 search terms: labour, consumption, tourism demand | M | 2004 | 0 | Monthly |
@@ -96,6 +105,14 @@ Caveats:
   Commission's figures; its sector "business expectations" indices (2000-2010=100) are
   rescaled Commission confidence balances. So the bulletin is not fetched. Seasonal adjustment
   revises past values, so each release is kept (`data/raw/ecfin_bcs/<YYYY-MM>.csv.gz`).
+- Public investment spending is cash-based and lumpy (December peaks, Recovery Fund payment
+  waves); the bulletins we can find start in 2019, so this series is too short to be scored in the
+  backtest yet. Bulletins from 2014-2016 exist but 2017-2019 are missing from the ministry's site.
+- Greece is not in Eurostat's house price index or the ECB's property price tables; the BIS
+  copy of the Bank of Greece index is the only open machine-readable source. Quarters sit in
+  the last month of the quarter in the monthly panel; the model carries them forward.
+- EUROCONTROL counts flights, not passengers; it moves with seat capacity, so a load-factor
+  change in a season is missed. Only complete months enter the panel.
 - Google Trends indices are sampled by Google and shift slightly between downloads; each
   monthly download is kept.
 
@@ -103,7 +120,7 @@ Caveats:
 
 | Series | Why | What we do |
 |---|---|---|
-| Bank of Greece travel receipts (monthly BoP detail) | bankofgreece.gr refuses scripts and cloud machines (HTTP 403) | Download the Excel by hand into `data/manual/bog_travel_receipts.csv`; meanwhile total services exports come automatically from Eurostat |
+| Bank of Greece monthly balance of payments (travel, transport, other services, EU transfers, FDI) | bankofgreece.gr refuses cloud machines (HTTP 403) | `scripts/update_bog.cmd` (double-click on a PC) saves the Excel to `data/manual/bog_bop_monthly.xlsx`; `bog_bop.py` reads 11 series from 2002 |
 | Monthly card spending | No official monthly series for Greece (only half-yearly ECB payment statistics) | Would need an agreement with banks, DIAS or AADE (e-receipts) |
 | PMI (HCOB/S&P Global Greece Manufacturing) | Licensed | Put it in `data/external/pmi_manuf.csv` on the machine that runs the model; never committed; the site shows only outputs. No services PMI exists for Greece. Optional: the Commission/IOBE surveys cover the same ground |
 | Greek news sentiment | To be built | Scoped in [news_sentiment.md](news_sentiment.md) |

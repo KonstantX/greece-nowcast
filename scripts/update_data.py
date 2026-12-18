@@ -18,10 +18,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from nowcast_data import (ecb, ecfin_bcs, elstat_vehicles, ergani, gtrends, ipto, mof_budget,  # noqa: E402
-                          panel, paths, vintages)
+from nowcast_data import (bis, ecb, ecfin_bcs, elstat_vehicles, ember, ergani, eurocontrol, golden_visa, gtrends, ipto,  # noqa: E402
+                          mof_budget, panel, paths, vintages)
 
-EXTRAS = ["ipto", "ecb", "elstat_vehicles", "mof_budget", "gtrends", "ecfin_bcs"]
+EXTRAS = ["ipto", "ecb", "elstat_vehicles", "mof_budget", "gtrends", "ecfin_bcs", "eurocontrol", "bis", "ember", "golden_visa"]
 
 
 def fetch(eurostat: list[str] | None | bool = None, oecd: bool = True, ergani_check: bool = True,
@@ -68,6 +68,14 @@ def fetch_extras(names: list[str], log=print) -> list[str]:
                 n = mof_budget.update(log=log)
             elif name == "ecfin_bcs":
                 n = ecfin_bcs.fetch(log=log)
+            elif name == "eurocontrol":
+                n = eurocontrol.update(log=log)
+            elif name == "golden_visa":
+                n = golden_visa.update(log=log)
+            elif name == "ember":
+                n = ember.update(log=log)
+            elif name == "bis":
+                n = sum(bool(r.get("stored")) for r in bis.fetch(vintages.new_vintage_id(), log=log))
             elif name == "gtrends":
                 n = int(gtrends.fetch(vintages.new_vintage_id(), log=log) is not None)
             else:

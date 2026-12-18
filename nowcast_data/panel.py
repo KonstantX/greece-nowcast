@@ -4,8 +4,8 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
-from . import (catalog, ecb, ecfin_bcs, elstat_vehicles, ergani, gtrends, ipto, mof_budget, private, paths,
-               registry, vintages)
+from . import (bis, bog_bop, catalog, derived, ecb, ecfin_bcs, elstat_vehicles, ember, ergani, eurocontrol, golden_visa, gtrends, ipto, mof_budget,
+               private, paths, registry, vintages)
 from .periods import period_to_timestamp
 
 
@@ -118,7 +118,7 @@ def other_sources_monthly(log=print) -> pd.DataFrame:
         w = w.drop(columns=half)
         w.to_csv(paths.PROCESSED / "ecb_monthly.csv")
         frames.append(w)
-    for mod in (ipto, elstat_vehicles, mof_budget, gtrends, ecfin_bcs):
+    for mod in (ipto, elstat_vehicles, mof_budget, gtrends, ecfin_bcs, eurocontrol, bis, ember, bog_bop, golden_visa):
         try:
             r = mod.processed(log)
         except Exception as e:                         # one broken source must not stop the rest
@@ -162,9 +162,15 @@ def build_all(log=print) -> dict:
         e.index = pd.to_datetime(e.index + "-01")
         monthly = monthly.join(e, how="outer")
     monthly = monthly.join(other_sources_monthly(log), how="outer")
+    ss = derived.shortstay_monthly(log)
+    if ss is not None:
+        monthly = monthly.join(ss, how="outer")
+    monthly = derived.add_real_monthly(monthly)
     monthly.index.name = "date"
     monthly.to_csv(paths.PROCESSED / "panel_monthly.csv")
-    to_wide(long, "Q").to_csv(paths.PROCESSED / "panel_quarterly.csv")
+    quarterly = derived.add_real_quarterly(to_wide(long, "Q"), monthly)
+    quarterly.index.name = "date"
+    quarterly.to_csv(paths.PROCESSED / "panel_quarterly.csv")
     cov = coverage(long)
     # days_since_last_period_end changes every day: keep it out of the file so that a run with
     # no new data leaves the processed files untouched (and makes no commit)

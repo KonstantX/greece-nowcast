@@ -29,12 +29,20 @@ ppi,sts_inppd_m,M,"Producer prices, domestic market",unit=I21;s_adj=NSA;indic_bt
 retail,sts_trtu_m,M,Retail trade volume ex fuel,unit=I21;s_adj=SCA;indic_bt=VOL_SLS;nace_r2=G47_X_G473,dlog,58,2000-01,2026-09,321,2026-12-18T0843
 retail_food,sts_trtu_m,M,"Retail trade volume, food",unit=I21;s_adj=SCA;indic_bt=VOL_SLS;nace_r2=G47_FOOD,dlog,58,2000-01,2026-09,321,2026-12-18T0843
 motor_trade,sts_trtu_m,M,Motor vehicle trade volume,unit=I21;s_adj=SCA;indic_bt=VOL_SLS;nace_r2=G45,dlog,58,2021-01,2026-09,69,2026-12-18T0843
+permits_nonres,sts_cobp_m,M,"Building permits, non-residential, m2 of floor area",unit=I21;s_adj=SCA;indic_bt=BPRM_SQM;cpa2_1=CPA_F41002,dlog,100,2001-01,2026-08,308,2026-12-18T0843
+permits_total,sts_cobp_m,M,"Building permits, all buildings, m2 of floor area",unit=I21;s_adj=SCA;indic_bt=BPRM_SQM;cpa2_1=CPA_F41001_41002,dlog,100,2001-01,2026-08,308,2026-12-18T0843
 permits_dw,sts_cobp_m,M,"Building permits, residential, m2 of floor area",unit=I21;s_adj=SCA;indic_bt=BPRM_SQM;cpa2_1=CPA_F41001,dlog,100,2001-01,2026-08,308,2026-12-18T0843
 unemp,une_rt_m,M,"Unemployment rate, SA",unit=PC_ACT;s_adj=SA;sex=T;age=TOTAL,diff,35,1998-04,2026-10,343,2026-12-18T0843
 unemp_youth,une_rt_m,M,"Youth unemployment rate, SA",unit=PC_ACT;s_adj=SA;sex=T;age=Y_LT25,diff,35,1998-04,2026-10,343,2026-12-18T0843
-hicp,prc_hicp_minr,M,HICP all items (2025=100),unit=I25;coicop18=TOTAL,dlog,17,1996-01,2026-11,371,2026-12-18T0843
-hicp_core,prc_hicp_minr,M,HICP ex energy and food,unit=I25;coicop18=TOT_X_NRG_FOOD,dlog,17,1996-01,2026-11,371,2026-12-18T0843
-hicp_energy,prc_hicp_minr,M,HICP energy,unit=I25;coicop18=NRG,dlog,17,1996-01,2026-11,371,2026-12-18T0843
+hicp,prc_hicp_minr,M,HICP all items (2025=100),unit=I25;coicop18=TOTAL,dlog,17,1996-01,2026-11,371,2026-12-18T1615
+hicp_core,prc_hicp_minr,M,HICP ex energy and food,unit=I25;coicop18=TOT_X_NRG_FOOD,dlog,17,1996-01,2026-11,371,2026-12-18T1615
+hicp_serv,prc_hicp_minr,M,HICP services,unit=I25;coicop18=SERV,dlog,17,1996-01,2026-11,371,2026-12-18T1615
+hicp_serv_transport,prc_hicp_minr,M,HICP services related to transport,unit=I25;coicop18=SERV_TRA,dlog,17,1996-01,2026-11,371,2026-12-18T1615
+hicp_rest_accom,prc_hicp_minr,M,HICP restaurants and accommodation services,unit=I25;coicop18=CP11,dlog,17,1996-01,2026-11,371,2026-12-18T1615
+hicp_restaurants,prc_hicp_minr,M,HICP food and beverage serving services,unit=I25;coicop18=CP111,dlog,17,1996-01,2026-11,371,2026-12-18T1615
+hicp_accom,prc_hicp_minr,M,HICP accommodation services,unit=I25;coicop18=CP112,dlog,17,1996-01,2026-11,371,2026-12-18T1615
+hicp_air,prc_hicp_minr,M,HICP passenger transport by air,unit=I25;coicop18=CP0733,dlog,17,1996-01,2026-11,371,2026-12-18T1615
+hicp_energy,prc_hicp_minr,M,HICP energy,unit=I25;coicop18=NRG,dlog,17,1996-01,2026-11,371,2026-12-18T1615
 exp_goods,ei_eteu27_2020_m,M,"Goods exports, EUR, SA",partner=WORLD;unit=MIO-EUR-SA;stk_flow=EXP;indic=ET-T,dlog,45,2002-01,2026-10,298,2026-12-18T0843
 imp_goods,ei_eteu27_2020_m,M,"Goods imports, EUR, SA",partner=WORLD;unit=MIO-EUR-SA;stk_flow=IMP;indic=ET-T,dlog,45,2002-01,2026-10,298,2026-12-18T0843
 exp_vol,ei_eteu27_2020_m,M,"Goods export volume index, SA",partner=WORLD;unit=IVOL-SA;stk_flow=EXP;indic=ET-T,dlog,45,2002-01,2026-09,297,2026-12-18T0843

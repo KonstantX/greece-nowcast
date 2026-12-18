@@ -14,10 +14,12 @@ and builds tidy panels for the model. First nowcast models and their pseudo-real
 | Eurostat API | 55 series for Greece: quarterly national accounts, industry, retail, services, construction, labour, prices, trade, tourism, energy, EC business and consumer surveys, bond yields | On ELSTAT / EC release days |
 | OECD revisions database | Monthly vintages of Greek GDP, its components, IP, retail, CPI, unemployment, employment back to 1999-2004 | Monthly edition |
 | Ministry of Labour (ERGANI) | Private-sector hires, exits and net balance, parsed from the public monthly reports, 2001 to date | When a new report appears |
-| ECB Data Portal (Bank of Greece data) | Bank credit to firms and households (stocks, flows, growth), new loans by purpose, half-yearly card payments | Weekdays from the 25th to the 5th |
+| ECB Data Portal (Bank of Greece data) | Bank credit to firms and households (stocks, flows, growth), new loans by purpose, deposits of households and firms, half-yearly card payments; Greek and German 10-year yields (spread) | Weekdays from the 25th to the 5th |
 | IPTO / ADMIE | Daily electricity load: system, large industry (150 kV), Attica, 2011 to date | Mondays and Thursdays |
 | ELSTAT (direct) | First registrations of cars and motorcycles | ELSTAT calendar |
-| Ministry of Finance | State budget revenue: VAT, excise, income taxes, from the monthly bulletin | Ministry calendar (15th and 25th) |
+| Ministry of Finance | State budget revenue (VAT, excise, income taxes) and public investment spending (Public Investment Budget, Recovery Fund), from the monthly bulletin | Ministry calendar (15th and 25th) |
+| EUROCONTROL | Daily flights at 13 Greek airports (Athens, Thessaloniki, islands), 2016 to date | Mondays and Thursdays until last month is in |
+| BIS (Bank of Greece index) | Residential property prices, nominal and real, quarterly from 1997 | Monday sweep |
 | Google Trends | Search interest for labour, consumption and tourism terms | Monthly |
 | European Commission (DG ECFIN) surveys, run by IOBE | Full business and consumer survey detail: every question, sub-sector and industrial grouping | End of each month |
 
@@ -27,7 +29,7 @@ series such as the PMI are used only on a machine that has them (`data/external/
 committed); this repository and the public site then show only model outputs.
 
 Full list with codes, coverage and caveats: [docs/data_sources.md](docs/data_sources.md),
-[docs/ergani.md](docs/ergani.md) and, for the planned news index, [docs/news_sentiment.md](docs/news_sentiment.md). Current series list: `data/processed/series_catalog.csv`.
+[docs/ergani.md](docs/ergani.md), [docs/greek_indicators.md](docs/greek_indicators.md) (Greece-specific additions and how they test) and, for the planned news index, [docs/news_sentiment.md](docs/news_sentiment.md). Current series list: `data/processed/series_catalog.csv`.
 
 ## How updates are scheduled
 
