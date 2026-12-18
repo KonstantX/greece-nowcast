@@ -2,7 +2,8 @@
 
 An open, real-time nowcast of Greek GDP growth. This repository holds the data layer: it
 collects monthly and quarterly indicators for Greece as they are released, keeps every vintage,
-and builds tidy panels for the model. The nowcast model will follow.
+and builds tidy panels for the model. First nowcast models and their pseudo-real-time backtest:
+[docs/model_results.md](docs/model_results.md) (code in `nowcast_model/`).
 
 **Website: https://konstantx.github.io/greece-nowcast/** (headline indicators and release calendar).
 
