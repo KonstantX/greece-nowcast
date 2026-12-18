@@ -55,6 +55,12 @@ DATASETS = {
     # --- Energy -----------------------------------------------------------------------
     "ei_isen_m": {},
     "nrg_cb_em": {},
+    # Oil deliveries to the domestic market (Ministry of Environment and Energy via Eurostat)
+    "nrg_cb_oilm": {"nrg_bal": ["GID_OBS"], "unit": ["THS_T"],
+                    "siec": ["O4600", "O4652XR5210B", "O4671XR5220B"]},
+    # --- Balance of payments (Bank of Greece via Eurostat) ---------------------------
+    "bop_c6_m": {"currency": ["MIO_EUR"], "bop_item": ["CA", "G", "S"], "stk_flow": ["CRE", "DEB", "BAL"],
+                 "partner": ["WRL_REST"], "sector10": ["S1"], "sectpart": ["S1"]},
     # --- Financial --------------------------------------------------------------------
     "irt_lt_mcby_m": {},
     "ei_mfir_m": {},
@@ -109,6 +115,12 @@ SERIES = [
     dict(id="air_pass", ds="avia_paoc", sel=dict(unit="PAS", tra_meas="PAS_CRD", tra_cov="TOTAL", schedule="TOTAL"), freq="M", lag=90, tf="dlog_yoy", desc="Air passengers carried, NSA"),
     dict(id="elec_cons", ds="ei_isen_m", sel=dict(s_adj="NSA", indic="IS-CEL-GWH"), freq="M", lag=45, tf="dlog_yoy", desc="Electricity consumption, GWh, NSA"),
     dict(id="gas_cons", ds="ei_isen_m", sel=dict(s_adj="NSA", indic="IS-CNG-TJ"), freq="M", lag=45, tf="dlog_yoy", desc="Natural gas consumption, TJ, NSA"),
+    dict(id="oil_deliv", ds="nrg_cb_oilm", sel=dict(nrg_bal="GID_OBS", unit="THS_T", siec="O4600"), freq="M", lag=70, tf="dlog_yoy", desc="Oil products, gross inland deliveries, thousand t"),
+    dict(id="gasoline_deliv", ds="nrg_cb_oilm", sel=dict(nrg_bal="GID_OBS", unit="THS_T", siec="O4652XR5210B"), freq="M", lag=70, tf="dlog_yoy", desc="Motor gasoline (excl. bio) deliveries, thousand t"),
+    dict(id="diesel_deliv", ds="nrg_cb_oilm", sel=dict(nrg_bal="GID_OBS", unit="THS_T", siec="O4671XR5220B"), freq="M", lag=70, tf="dlog_yoy", desc="Gas oil and diesel (excl. bio) deliveries, thousand t"),
+    dict(id="bop_serv_exp", ds="bop_c6_m", sel=dict(currency="MIO_EUR", bop_item="S", stk_flow="CRE", partner="WRL_REST", sector10="S1", sectpart="S1"), freq="M", lag=50, tf="dlog_yoy", desc="Services exports (BoP credit), EUR mn, NSA: mostly travel and shipping"),
+    dict(id="bop_goods_exp", ds="bop_c6_m", sel=dict(currency="MIO_EUR", bop_item="G", stk_flow="CRE", partner="WRL_REST", sector10="S1", sectpart="S1"), freq="M", lag=50, tf="dlog_yoy", desc="Goods exports (BoP credit), EUR mn, NSA"),
+    dict(id="bop_ca", ds="bop_c6_m", sel=dict(currency="MIO_EUR", bop_item="CA", stk_flow="BAL", partner="WRL_REST", sector10="S1", sectpart="S1"), freq="M", lag=50, tf="level", desc="Current account balance, EUR mn, NSA"),
     # Surveys (published before the month ends)
     dict(id="esi", ds="ei_bssi_m_r2", sel=dict(s_adj="SA", indic="BS-ESI-I"), freq="M", lag=-2, tf="level", desc="Economic sentiment indicator"),
     dict(id="conf_ind", ds="ei_bssi_m_r2", sel=dict(s_adj="SA", indic="BS-ICI-BAL"), freq="M", lag=-2, tf="level", desc="Industrial confidence"),

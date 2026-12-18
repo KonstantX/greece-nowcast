@@ -3,6 +3,7 @@
     python scripts/update_data.py                       # everything: all Eurostat datasets, OECD, ERGANI
     python scripts/update_data.py --datasets sts_inpr_m prc_hicp_minr   # only these Eurostat datasets
     python scripts/update_data.py --no-eurostat --no-oecd               # only check ERGANI
+    python scripts/update_data.py --extras ipto ecb                     # plus only these other sources
     python scripts/update_data.py --process-only
 
 Files are stored only when their data changed (see nowcast_data/vintages.py). The scheduled
@@ -17,7 +18,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from nowcast_data import ergani, panel, paths, vintages  # noqa: E402
+from nowcast_data import (ecb, elstat_vehicles, ergani, gtrends, ipto, mof_budget,  # noqa: E402
+                          panel, paths, vintages)
+
+EXTRAS = ["ipto", "ecb", "elstat_vehicles", "mof_budget", "gtrends"]
 
 
 def fetch(eurostat: list[str] | None | bool = None, oecd: bool = True, ergani_check: bool = True,
@@ -48,6 +52,33 @@ def fetch(eurostat: list[str] | None | bool = None, oecd: bool = True, ergani_ch
     return out
 
 
+def fetch_extras(names: list[str], log=print) -> list[str]:
+    """Non-Eurostat sources. Returns those that brought new data. A failing source is logged
+    and skipped so that the others still update."""
+    changed = []
+    for name in names:
+        try:
+            if name == "ipto":
+                n = ipto.update(log=log)
+            elif name == "ecb":
+                n = sum(bool(r.get("stored")) for r in ecb.fetch(vintages.new_vintage_id(), log=log))
+            elif name == "elstat_vehicles":
+                n = elstat_vehicles.update(log=log)
+            elif name == "mof_budget":
+                n = mof_budget.update(log=log)
+            elif name == "gtrends":
+                n = int(gtrends.fetch(vintages.new_vintage_id(), log=log) is not None)
+            else:
+                log(f"unknown source {name}")
+                continue
+        except Exception as e:
+            log(f"  {name}: failed ({str(e)[:200]})")
+            continue
+        if n:
+            changed.append(name)
+    return changed
+
+
 def process(log=print) -> None:
     res = panel.build_all(log)
     cov = res["coverage"]
@@ -63,10 +94,13 @@ def main() -> int:
     ap.add_argument("--no-oecd", action="store_true")
     ap.add_argument("--no-ergani", action="store_true")
     ap.add_argument("--process-only", action="store_true")
+    ap.add_argument("--extras", nargs="*", default=EXTRAS,
+                    help=f"other sources to update (default all: {' '.join(EXTRAS)}); give none to skip")
     a = ap.parse_args()
     print(f"project root: {paths.ROOT}")
     if not a.process_only:
         fetch(False if a.no_eurostat else a.datasets, oecd=not a.no_oecd, ergani_check=not a.no_ergani)
+        fetch_extras(a.extras)
     process()
     return 0
 
