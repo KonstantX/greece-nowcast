@@ -1,0 +1,241 @@
+period,model,variant,quarters,rmse,bias,dm_p_vs_dfm14
+2015Q1-2026Q3 ex COVID,AR(1),none,39,0.7409,-0.3751,0.2226
+2015Q1-2026Q3 ex COVID,DFM-14,none,39,0.6072,0.0320,
+2015Q1-2026Q3 ex COVID,Bridge pool,none,39,0.6727,-0.2934,0.4108
+2015Q1-2026Q3 ex COVID,DFM-14 + top 5 indicators,none,39,0.6104,-0.0686,0.8929
+2015Q1-2026Q3 ex COVID,AR(1),window 4,39,0.6837,-0.0217,0.3119
+2015Q1-2026Q3 ex COVID,DFM-14,window 4,39,0.6406,0.0186,0.2774
+2015Q1-2026Q3 ex COVID,Bridge pool,window 4,39,0.6608,0.0048,0.3830
+2015Q1-2026Q3 ex COVID,DFM-14 + top 5 indicators,window 4,39,0.6469,-0.0050,0.3149
+2015Q1-2026Q3 ex COVID,AR(1),window 8,39,0.6574,-0.0478,0.4474
+2015Q1-2026Q3 ex COVID,DFM-14,window 8,39,0.6298,0.0657,0.4783
+2015Q1-2026Q3 ex COVID,Bridge pool,window 8,39,0.6344,0.0128,0.5834
+2015Q1-2026Q3 ex COVID,DFM-14 + top 5 indicators,window 8,39,0.6301,0.0208,0.4446
+2015Q1-2026Q3 ex COVID,AR(1),window 12,39,0.6549,-0.1017,0.4774
+2015Q1-2026Q3 ex COVID,DFM-14,window 12,39,0.6205,0.1035,0.6851
+2015Q1-2026Q3 ex COVID,Bridge pool,window 12,39,0.6220,0.0037,0.7376
+2015Q1-2026Q3 ex COVID,DFM-14 + top 5 indicators,window 12,39,0.6250,0.0343,0.5113
+2015Q1-2026Q3 ex COVID,AR(1),expanding,39,0.7964,-0.4798,0.0943
+2015Q1-2026Q3 ex COVID,DFM-14,expanding,39,0.6402,0.2228,0.3135
+2015Q1-2026Q3 ex COVID,Bridge pool,expanding,39,0.6314,-0.1318,0.6849
+2015Q1-2026Q3 ex COVID,DFM-14 + top 5 indicators,expanding,39,0.6227,0.1030,0.5191
+2015Q1-2026Q3 ex COVID,AR(1),"decay, half-life 2q",39,0.6994,-0.0471,0.2480
+2015Q1-2026Q3 ex COVID,DFM-14,"decay, half-life 2q",39,0.6437,0.0323,0.2331
+2015Q1-2026Q3 ex COVID,Bridge pool,"decay, half-life 2q",39,0.6807,-0.0015,0.2490
+2015Q1-2026Q3 ex COVID,DFM-14 + top 5 indicators,"decay, half-life 2q",39,0.6586,-0.0022,0.2131
+2015Q1-2026Q3 ex COVID,AR(1),"decay, half-life 4q",39,0.6732,-0.1046,0.3798
+2015Q1-2026Q3 ex COVID,DFM-14,"decay, half-life 4q",39,0.6220,0.0823,0.5731
+2015Q1-2026Q3 ex COVID,Bridge pool,"decay, half-life 4q",39,0.6432,-0.0078,0.4997
+2015Q1-2026Q3 ex COVID,DFM-14 + top 5 indicators,"decay, half-life 4q",39,0.6325,0.0237,0.3991
+2015Q1-2026Q3 ex COVID,AR(1),"decay, half-life 8q",39,0.6873,-0.2098,0.3411
+2015Q1-2026Q3 ex COVID,DFM-14,"decay, half-life 8q",39,0.6197,0.1377,0.6512
+2015Q1-2026Q3 ex COVID,Bridge pool,"decay, half-life 8q",39,0.6294,-0.0352,0.6633
+2015Q1-2026Q3 ex COVID,DFM-14 + top 5 indicators,"decay, half-life 8q",39,0.6235,0.0536,0.5243
+2015Q1-2026Q3 ex COVID,AR(1),"window 8, half the bias",39,0.6713,-0.2114,0.4679
+2015Q1-2026Q3 ex COVID,DFM-14,"window 8, half the bias",39,0.6069,0.0489,0.9861
+2015Q1-2026Q3 ex COVID,Bridge pool,"window 8, half the bias",39,0.6336,-0.1403,0.6767
+2015Q1-2026Q3 ex COVID,DFM-14 + top 5 indicators,"window 8, half the bias",39,0.6129,-0.0239,0.8143
+2015Q1-2026Q3 ex COVID,AR(1),"decay 4q, half the bias",39,0.6833,-0.2398,0.4116
+2015Q1-2026Q3 ex COVID,DFM-14,"decay 4q, half the bias",39,0.6058,0.0572,0.9173
+2015Q1-2026Q3 ex COVID,Bridge pool,"decay 4q, half the bias",39,0.6404,-0.1506,0.6124
+2015Q1-2026Q3 ex COVID,DFM-14 + top 5 indicators,"decay 4q, half the bias",39,0.6155,-0.0225,0.7381
+2015Q1-2026Q3 ex COVID,AR(1),"window 8, same horizon",39,0.6566,-0.0493,0.4575
+2015Q1-2026Q3 ex COVID,DFM-14,"window 8, same horizon",39,0.6388,0.0699,0.3402
+2015Q1-2026Q3 ex COVID,Bridge pool,"window 8, same horizon",39,0.6397,0.0153,0.5115
+2015Q1-2026Q3 ex COVID,DFM-14 + top 5 indicators,"window 8, same horizon",39,0.6272,-0.0002,0.4770
+2015Q1-2026Q3 ex COVID,AR(1),"decay 4q, same horizon",39,0.6696,-0.1003,0.4085
+2015Q1-2026Q3 ex COVID,DFM-14,"decay 4q, same horizon",39,0.6310,0.0898,0.4061
+2015Q1-2026Q3 ex COVID,Bridge pool,"decay 4q, same horizon",39,0.6443,-0.0004,0.4839
+2015Q1-2026Q3 ex COVID,DFM-14 + top 5 indicators,"decay 4q, same horizon",39,0.6325,0.0044,0.3887
+2015Q1-2026Q3 ex COVID,AR(1),"window 8, vs current GDP",39,0.6599,-0.0305,0.4061
+2015Q1-2026Q3 ex COVID,DFM-14,"window 8, vs current GDP",39,0.6409,0.0829,0.3222
+2015Q1-2026Q3 ex COVID,Bridge pool,"window 8, vs current GDP",39,0.6433,0.0301,0.4503
+2015Q1-2026Q3 ex COVID,DFM-14 + top 5 indicators,"window 8, vs current GDP",39,0.6424,0.0396,0.2673
+2015Q1-2026Q3 ex COVID,AR(1),"decay 4q, vs current GDP",39,0.6822,-0.0944,0.3026
+2015Q1-2026Q3 ex COVID,DFM-14,"decay 4q, vs current GDP",39,0.6363,0.0925,0.3166
+2015Q1-2026Q3 ex COVID,Bridge pool,"decay 4q, vs current GDP",39,0.6584,0.0024,0.3235
+2015Q1-2026Q3 ex COVID,DFM-14 + top 5 indicators,"decay 4q, vs current GDP",39,0.6472,0.0336,0.1994
+2015Q1-2026Q3 ex COVID,AR(1),"window 8, from 2022 (live rule)",39,0.7126,-0.0778,0.2741
+2015Q1-2026Q3 ex COVID,DFM-14,"window 8, from 2022 (live rule)",39,0.6353,0.0988,0.3543
+2015Q1-2026Q3 ex COVID,Bridge pool,"window 8, from 2022 (live rule)",39,0.6634,-0.0024,0.3931
+2015Q1-2026Q3 ex COVID,DFM-14 + top 5 indicators,"window 8, from 2022 (live rule)",39,0.6335,0.0426,0.3273
+2015Q1-2019Q4,AR(1),none,20,0.6092,-0.2273,0.9951
+2015Q1-2019Q4,DFM-14,none,20,0.6086,-0.0821,
+2015Q1-2019Q4,Bridge pool,none,20,0.6175,-0.2747,0.9122
+2015Q1-2019Q4,DFM-14 + top 5 indicators,none,20,0.6192,-0.1310,0.7001
+2015Q1-2019Q4,AR(1),window 4,20,0.6021,0.0004,0.9272
+2015Q1-2019Q4,DFM-14,window 4,20,0.6334,0.0874,0.5692
+2015Q1-2019Q4,Bridge pool,window 4,20,0.5839,0.0431,0.6246
+2015Q1-2019Q4,DFM-14 + top 5 indicators,window 4,20,0.6226,0.0575,0.7333
+2015Q1-2019Q4,AR(1),window 8,20,0.6016,-0.0606,0.9145
+2015Q1-2019Q4,DFM-14,window 8,20,0.6618,0.1470,0.3389
+2015Q1-2019Q4,Bridge pool,window 8,20,0.5867,0.0385,0.6078
+2015Q1-2019Q4,DFM-14 + top 5 indicators,window 8,20,0.6397,0.0859,0.3752
+2015Q1-2019Q4,AR(1),window 12,20,0.6011,-0.1647,0.9196
+2015Q1-2019Q4,DFM-14,window 12,20,0.6503,0.1725,0.4861
+2015Q1-2019Q4,Bridge pool,window 12,20,0.5711,0.0027,0.3353
+2015Q1-2019Q4,DFM-14 + top 5 indicators,window 12,20,0.6381,0.0860,0.3839
+2015Q1-2019Q4,AR(1),expanding,20,0.7529,-0.4988,0.2206
+2015Q1-2019Q4,DFM-14,expanding,20,0.6324,0.1701,0.6640
+2015Q1-2019Q4,Bridge pool,expanding,20,0.5898,-0.1674,0.7550
+2015Q1-2019Q4,DFM-14 + top 5 indicators,expanding,20,0.6272,0.0817,0.5588
+2015Q1-2019Q4,AR(1),"decay, half-life 2q",20,0.6127,-0.0411,0.9481
+2015Q1-2019Q4,DFM-14,"decay, half-life 2q",20,0.6390,0.1059,0.4639
+2015Q1-2019Q4,Bridge pool,"decay, half-life 2q",20,0.6068,0.0311,0.9684
+2015Q1-2019Q4,DFM-14 + top 5 indicators,"decay, half-life 2q",20,0.6383,0.0598,0.4319
+2015Q1-2019Q4,AR(1),"decay, half-life 4q",20,0.6067,-0.1427,0.9783
+2015Q1-2019Q4,DFM-14,"decay, half-life 4q",20,0.6349,0.1397,0.5822
+2015Q1-2019Q4,Bridge pool,"decay, half-life 4q",20,0.5853,-0.0033,0.5790
+2015Q1-2019Q4,DFM-14 + top 5 indicators,"decay, half-life 4q",20,0.6325,0.0677,0.4631
+2015Q1-2019Q4,AR(1),"decay, half-life 8q",20,0.6400,-0.2739,0.7102
+2015Q1-2019Q4,DFM-14,"decay, half-life 8q",20,0.6339,0.1597,0.6264
+2015Q1-2019Q4,Bridge pool,"decay, half-life 8q",20,0.5790,-0.0590,0.5127
+2015Q1-2019Q4,DFM-14 + top 5 indicators,"decay, half-life 8q",20,0.6302,0.0723,0.4907
+2015Q1-2019Q4,AR(1),"window 8, half the bias",20,0.5909,-0.1440,0.8308
+2015Q1-2019Q4,DFM-14,"window 8, half the bias",20,0.6205,0.0324,0.6649
+2015Q1-2019Q4,Bridge pool,"window 8, half the bias",20,0.5785,-0.1181,0.5962
+2015Q1-2019Q4,DFM-14 + top 5 indicators,"window 8, half the bias",20,0.6168,-0.0225,0.7085
+2015Q1-2019Q4,AR(1),"decay 4q, half the bias",20,0.5976,-0.1850,0.8968
+2015Q1-2019Q4,DFM-14,"decay 4q, half the bias",20,0.6097,0.0288,0.9602
+2015Q1-2019Q4,Bridge pool,"decay 4q, half the bias",20,0.5834,-0.1390,0.6720
+2015Q1-2019Q4,DFM-14 + top 5 indicators,"decay 4q, half the bias",20,0.6154,-0.0316,0.7597
+2015Q1-2019Q4,AR(1),"window 8, same horizon",20,0.6027,-0.0633,0.9280
+2015Q1-2019Q4,DFM-14,"window 8, same horizon",20,0.6774,0.1524,0.2383
+2015Q1-2019Q4,Bridge pool,"window 8, same horizon",20,0.5990,0.0442,0.8271
+2015Q1-2019Q4,DFM-14 + top 5 indicators,"window 8, same horizon",20,0.6347,0.0403,0.4170
+2015Q1-2019Q4,AR(1),"decay 4q, same horizon",20,0.6031,-0.1346,0.9364
+2015Q1-2019Q4,DFM-14,"decay 4q, same horizon",20,0.6511,0.1512,0.4154
+2015Q1-2019Q4,Bridge pool,"decay 4q, same horizon",20,0.5923,0.0111,0.6972
+2015Q1-2019Q4,DFM-14 + top 5 indicators,"decay 4q, same horizon",20,0.6344,0.0266,0.4205
+2015Q1-2019Q4,AR(1),"window 8, vs current GDP",20,0.6097,-0.0323,0.9853
+2015Q1-2019Q4,DFM-14,"window 8, vs current GDP",20,0.6780,0.1753,0.2540
+2015Q1-2019Q4,Bridge pool,"window 8, vs current GDP",20,0.6054,0.0668,0.9402
+2015Q1-2019Q4,DFM-14 + top 5 indicators,"window 8, vs current GDP",20,0.6608,0.1173,0.2115
+2015Q1-2019Q4,AR(1),"decay 4q, vs current GDP",20,0.6154,-0.1245,0.9146
+2015Q1-2019Q4,DFM-14,"decay 4q, vs current GDP",20,0.6494,0.1579,0.4418
+2015Q1-2019Q4,Bridge pool,"decay 4q, vs current GDP",20,0.6022,0.0149,0.8744
+2015Q1-2019Q4,DFM-14 + top 5 indicators,"decay 4q, vs current GDP",20,0.6479,0.0857,0.2733
+2015Q1-2019Q4,AR(1),"window 8, from 2022 (live rule)",20,0.6016,-0.0606,0.9145
+2015Q1-2019Q4,DFM-14,"window 8, from 2022 (live rule)",20,0.6618,0.1470,0.3389
+2015Q1-2019Q4,Bridge pool,"window 8, from 2022 (live rule)",20,0.5867,0.0385,0.6078
+2015Q1-2019Q4,DFM-14 + top 5 indicators,"window 8, from 2022 (live rule)",20,0.6397,0.0859,0.3752
+2022Q1-2026Q3,AR(1),none,19,0.8579,-0.5306,0.1825
+2022Q1-2026Q3,DFM-14,none,19,0.6057,0.1522,
+2022Q1-2026Q3,Bridge pool,none,19,0.7263,-0.3129,0.3864
+2022Q1-2026Q3,DFM-14 + top 5 indicators,none,19,0.6010,-0.0030,0.9091
+2022Q1-2026Q3,AR(1),window 4,19,0.7602,-0.0450,0.2469
+2022Q1-2026Q3,DFM-14,window 4,19,0.6482,-0.0538,0.3487
+2022Q1-2026Q3,Bridge pool,window 4,19,0.7332,-0.0355,0.2511
+2022Q1-2026Q3,DFM-14 + top 5 indicators,window 4,19,0.6715,-0.0707,0.3436
+2022Q1-2026Q3,AR(1),window 8,19,0.7114,-0.0342,0.3655
+2022Q1-2026Q3,DFM-14,window 8,19,0.5941,-0.0199,0.6851
+2022Q1-2026Q3,Bridge pool,window 8,19,0.6810,-0.0142,0.4062
+2022Q1-2026Q3,DFM-14 + top 5 indicators,window 8,19,0.6197,-0.0478,0.7824
+2022Q1-2026Q3,AR(1),window 12,19,0.7071,-0.0354,0.3752
+2022Q1-2026Q3,DFM-14,window 12,19,0.5874,0.0309,0.4139
+2022Q1-2026Q3,Bridge pool,window 12,19,0.6715,0.0048,0.4119
+2022Q1-2026Q3,DFM-14 + top 5 indicators,window 12,19,0.6110,-0.0201,0.9045
+2022Q1-2026Q3,AR(1),expanding,19,0.8398,-0.4599,0.2370
+2022Q1-2026Q3,DFM-14,expanding,19,0.6483,0.2782,0.2536
+2022Q1-2026Q3,Bridge pool,expanding,19,0.6724,-0.0942,0.5256
+2022Q1-2026Q3,DFM-14 + top 5 indicators,expanding,19,0.6179,0.1254,0.7456
+2022Q1-2026Q3,AR(1),"decay, half-life 2q",19,0.7803,-0.0534,0.2286
+2022Q1-2026Q3,DFM-14,"decay, half-life 2q",19,0.6487,-0.0451,0.3604
+2022Q1-2026Q3,Bridge pool,"decay, half-life 2q",19,0.7506,-0.0359,0.2216
+2022Q1-2026Q3,DFM-14 + top 5 indicators,"decay, half-life 2q",19,0.6793,-0.0675,0.3316
+2022Q1-2026Q3,AR(1),"decay, half-life 4q",19,0.7367,-0.0644,0.3310
+2022Q1-2026Q3,DFM-14,"decay, half-life 4q",19,0.6082,0.0219,0.9054
+2022Q1-2026Q3,Bridge pool,"decay, half-life 4q",19,0.6989,-0.0125,0.3429
+2022Q1-2026Q3,DFM-14 + top 5 indicators,"decay, half-life 4q",19,0.6325,-0.0226,0.6115
+2022Q1-2026Q3,AR(1),"decay, half-life 8q",19,0.7337,-0.1422,0.3880
+2022Q1-2026Q3,DFM-14,"decay, half-life 8q",19,0.6044,0.1145,0.9403
+2022Q1-2026Q3,Bridge pool,"decay, half-life 8q",19,0.6784,-0.0102,0.4316
+2022Q1-2026Q3,DFM-14 + top 5 indicators,"decay, half-life 8q",19,0.6164,0.0340,0.8014
+2022Q1-2026Q3,AR(1),"window 8, half the bias",19,0.7466,-0.2824,0.3660
+2022Q1-2026Q3,DFM-14,"window 8, half the bias",19,0.5922,0.0662,0.3534
+2022Q1-2026Q3,Bridge pool,"window 8, half the bias",19,0.6869,-0.1636,0.4783
+2022Q1-2026Q3,DFM-14 + top 5 indicators,"window 8, half the bias",19,0.6088,-0.0254,0.9453
+2022Q1-2026Q3,AR(1),"decay 4q, half the bias",19,0.7632,-0.2975,0.3376
+2022Q1-2026Q3,DFM-14,"decay 4q, half the bias",19,0.6016,0.0871,0.7098
+2022Q1-2026Q3,Bridge pool,"decay 4q, half the bias",19,0.6953,-0.1627,0.4471
+2022Q1-2026Q3,DFM-14 + top 5 indicators,"decay 4q, half the bias",19,0.6156,-0.0128,0.8315
+2022Q1-2026Q3,AR(1),"window 8, same horizon",19,0.7089,-0.0345,0.3801
+2022Q1-2026Q3,DFM-14,"window 8, same horizon",19,0.5954,-0.0170,0.7075
+2022Q1-2026Q3,Bridge pool,"window 8, same horizon",19,0.6799,-0.0151,0.4122
+2022Q1-2026Q3,DFM-14 + top 5 indicators,"window 8, same horizon",19,0.6193,-0.0428,0.7794
+2022Q1-2026Q3,AR(1),"decay 4q, same horizon",19,0.7331,-0.0642,0.3470
+2022Q1-2026Q3,DFM-14,"decay 4q, same horizon",19,0.6091,0.0251,0.8745
+2022Q1-2026Q3,Bridge pool,"decay 4q, same horizon",19,0.6949,-0.0126,0.3634
+2022Q1-2026Q3,DFM-14 + top 5 indicators,"decay 4q, same horizon",19,0.6304,-0.0191,0.6311
+2022Q1-2026Q3,AR(1),"window 8, vs current GDP",19,0.7088,-0.0286,0.3574
+2022Q1-2026Q3,DFM-14,"window 8, vs current GDP",19,0.5993,-0.0142,0.8065
+2022Q1-2026Q3,Bridge pool,"window 8, vs current GDP",19,0.6810,-0.0085,0.3889
+2022Q1-2026Q3,DFM-14 + top 5 indicators,"window 8, vs current GDP",19,0.6224,-0.0422,0.7374
+2022Q1-2026Q3,AR(1),"decay 4q, vs current GDP",19,0.7461,-0.0626,0.2843
+2022Q1-2026Q3,DFM-14,"decay 4q, vs current GDP",19,0.6222,0.0237,0.4661
+2022Q1-2026Q3,Bridge pool,"decay 4q, vs current GDP",19,0.7128,-0.0107,0.2649
+2022Q1-2026Q3,DFM-14 + top 5 indicators,"decay 4q, vs current GDP",19,0.6465,-0.0213,0.4447
+2022Q1-2026Q3,AR(1),"window 8, from 2022 (live rule)",19,0.8133,-0.0958,0.2409
+2022Q1-2026Q3,DFM-14,"window 8, from 2022 (live rule)",19,0.6061,0.0481,0.9826
+2022Q1-2026Q3,Bridge pool,"window 8, from 2022 (live rule)",19,0.7356,-0.0455,0.2920
+2022Q1-2026Q3,DFM-14 + top 5 indicators,"window 8, from 2022 (live rule)",19,0.6269,-0.0031,0.6182
+2024Q1-2026Q3,AR(1),none,11,0.5644,-0.4467,0.1447
+2024Q1-2026Q3,DFM-14,none,11,0.3436,0.1555,
+2024Q1-2026Q3,Bridge pool,none,11,0.4337,-0.2557,0.4671
+2024Q1-2026Q3,DFM-14 + top 5 indicators,none,11,0.3267,-0.0402,0.7986
+2024Q1-2026Q3,AR(1),window 4,11,0.3661,0.0029,0.6582
+2024Q1-2026Q3,DFM-14,window 4,11,0.3666,-0.0847,0.7636
+2024Q1-2026Q3,Bridge pool,window 4,11,0.3781,-0.0047,0.5779
+2024Q1-2026Q3,DFM-14 + top 5 indicators,window 4,11,0.4051,-0.0944,0.5247
+2024Q1-2026Q3,AR(1),window 8,11,0.3402,0.0462,0.9294
+2024Q1-2026Q3,DFM-14,window 8,11,0.3128,-0.0633,0.6212
+2024Q1-2026Q3,Bridge pool,window 8,11,0.3512,0.0263,0.8894
+2024Q1-2026Q3,DFM-14 + top 5 indicators,window 8,11,0.3606,-0.0969,0.8471
+2024Q1-2026Q3,AR(1),window 12,11,0.3654,0.0577,0.5469
+2024Q1-2026Q3,DFM-14,window 12,11,0.3175,-0.0493,0.6358
+2024Q1-2026Q3,Bridge pool,window 12,11,0.3693,0.0352,0.6069
+2024Q1-2026Q3,DFM-14 + top 5 indicators,window 12,11,0.3596,-0.1083,0.8522
+2024Q1-2026Q3,AR(1),expanding,11,0.4893,-0.3334,0.2878
+2024Q1-2026Q3,DFM-14,expanding,11,0.3934,0.2496,0.0848
+2024Q1-2026Q3,Bridge pool,expanding,11,0.3556,-0.0294,0.8676
+2024Q1-2026Q3,DFM-14 + top 5 indicators,expanding,11,0.3309,0.0663,0.7258
+2024Q1-2026Q3,AR(1),"decay, half-life 2q",11,0.3769,0.0155,0.4522
+2024Q1-2026Q3,DFM-14,"decay, half-life 2q",11,0.3578,-0.0722,0.8341
+2024Q1-2026Q3,Bridge pool,"decay, half-life 2q",11,0.3947,0.0047,0.4024
+2024Q1-2026Q3,DFM-14 + top 5 indicators,"decay, half-life 2q",11,0.3995,-0.0934,0.5534
+2024Q1-2026Q3,AR(1),"decay, half-life 4q",11,0.3594,0.0276,0.7161
+2024Q1-2026Q3,DFM-14,"decay, half-life 4q",11,0.3217,-0.0313,0.6765
+2024Q1-2026Q3,Bridge pool,"decay, half-life 4q",11,0.3684,0.0277,0.6475
+2024Q1-2026Q3,DFM-14 + top 5 indicators,"decay, half-life 4q",11,0.3609,-0.0807,0.8351
+2024Q1-2026Q3,AR(1),"decay, half-life 8q",11,0.3584,-0.0220,0.8068
+2024Q1-2026Q3,DFM-14,"decay, half-life 8q",11,0.3132,0.0559,0.2515
+2024Q1-2026Q3,Bridge pool,"decay, half-life 8q",11,0.3597,0.0400,0.7575
+2024Q1-2026Q3,DFM-14 + top 5 indicators,"decay, half-life 8q",11,0.3353,-0.0360,0.8988
+2024Q1-2026Q3,AR(1),"window 8, half the bias",11,0.3937,-0.2003,0.6216
+2024Q1-2026Q3,DFM-14,"window 8, half the bias",11,0.3085,0.0461,0.2727
+2024Q1-2026Q3,Bridge pool,"window 8, half the bias",11,0.3672,-0.1147,0.7958
+2024Q1-2026Q3,DFM-14 + top 5 indicators,"window 8, half the bias",11,0.3410,-0.0685,0.9733
+2024Q1-2026Q3,AR(1),"decay 4q, half the bias",11,0.4085,-0.2096,0.5368
+2024Q1-2026Q3,DFM-14,"decay 4q, half the bias",11,0.3186,0.0621,0.3442
+2024Q1-2026Q3,Bridge pool,"decay 4q, half the bias",11,0.3756,-0.1140,0.7259
+2024Q1-2026Q3,DFM-14 + top 5 indicators,"decay 4q, half the bias",11,0.3426,-0.0604,0.9888
+2024Q1-2026Q3,AR(1),"window 8, same horizon",11,0.3377,0.0483,0.8740
+2024Q1-2026Q3,DFM-14,"window 8, same horizon",11,0.3097,-0.0606,0.5864
+2024Q1-2026Q3,Bridge pool,"window 8, same horizon",11,0.3555,0.0249,0.8315
+2024Q1-2026Q3,DFM-14 + top 5 indicators,"window 8, same horizon",11,0.3593,-0.0871,0.8508
+2024Q1-2026Q3,AR(1),"decay 4q, same horizon",11,0.3565,0.0292,0.7685
+2024Q1-2026Q3,DFM-14,"decay 4q, same horizon",11,0.3201,-0.0286,0.6579
+2024Q1-2026Q3,Bridge pool,"decay 4q, same horizon",11,0.3708,0.0273,0.6316
+2024Q1-2026Q3,DFM-14 + top 5 indicators,"decay 4q, same horizon",11,0.3619,-0.0743,0.8213
+2024Q1-2026Q3,AR(1),"window 8, vs current GDP",11,0.3434,0.0409,0.9963
+2024Q1-2026Q3,DFM-14,"window 8, vs current GDP",11,0.3217,-0.0685,0.7221
+2024Q1-2026Q3,Bridge pool,"window 8, vs current GDP",11,0.3551,0.0211,0.8336
+2024Q1-2026Q3,DFM-14 + top 5 indicators,"window 8, vs current GDP",11,0.3642,-0.1021,0.8175
+2024Q1-2026Q3,AR(1),"decay 4q, vs current GDP",11,0.3647,0.0191,0.6504
+2024Q1-2026Q3,DFM-14,"decay 4q, vs current GDP",11,0.3284,-0.0397,0.7831
+2024Q1-2026Q3,Bridge pool,"decay 4q, vs current GDP",11,0.3746,0.0193,0.5904
+2024Q1-2026Q3,DFM-14 + top 5 indicators,"decay 4q, vs current GDP",11,0.3690,-0.0893,0.7689
+2024Q1-2026Q3,AR(1),"window 8, from 2022 (live rule)",11,0.3318,0.0621,0.7440
+2024Q1-2026Q3,DFM-14,"window 8, from 2022 (live rule)",11,0.2996,-0.0476,0.4636
+2024Q1-2026Q3,Bridge pool,"window 8, from 2022 (live rule)",11,0.3400,0.0415,0.9425
+2024Q1-2026Q3,DFM-14 + top 5 indicators,"window 8, from 2022 (live rule)",11,0.3409,-0.0819,0.9739
