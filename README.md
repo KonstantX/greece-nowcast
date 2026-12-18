@@ -2,7 +2,9 @@
 
 An open, real-time nowcast of Greek GDP growth. This repository holds the data layer: it
 collects monthly and quarterly indicators for Greece as they are released, keeps every vintage,
-and builds tidy panels for the model. The nowcast model and a public website will follow.
+and builds tidy panels for the model. The nowcast model will follow.
+
+**Website: https://konstantx.github.io/greece-nowcast/** (headline indicators and release calendar).
 
 ## What is collected
 
@@ -70,3 +72,18 @@ Python 3.10+. Reading new ERGANI Word reports needs LibreOffice; PDFs need `pdft
 
 Code: MIT ([LICENSE](LICENSE)). Data produced here: CC BY 4.0, with credit to the original
 sources ([data/LICENSE.md](data/LICENSE.md)).
+
+## Website
+
+`site/` holds a static page (plain HTML/CSS/JS, charts with [Apache ECharts](https://echarts.apache.org/)).
+`scripts/build_site.py` copies it to `_site/` and writes the data it shows
+(`data/indicators.json`, `data/calendar.json`, `data/meta.json`). `.github/workflows/site.yml`
+rebuilds and deploys it to GitHub Pages after every data or calendar update, on pushes that touch
+the site or the data, and once a day.
+
+- Headline indicators are listed in `INDICATORS` at the top of `scripts/build_site.py`: add an
+  entry there to show another series. Release dates come from `calendar/releases.csv` by dataset
+  (and, where several releases feed one dataset, by release name).
+- A series marked `publishable = false` in `data/processed/series_catalog.csv` is never written
+  to the site.
+- Preview locally: `python scripts/build_site.py && python -m http.server -d _site`.
