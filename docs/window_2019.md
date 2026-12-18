@@ -19,7 +19,7 @@ later period, and tests estimating DFM-14 on shorter samples.
   significantly worse in 2024–26, which is expected: DFM-14 was chosen on those quarters.
 * The top of every ranking is within 3% of DFM-14, except in 2024–26. With about 100 candidates,
   the best of them will look about that much better by chance alone.
-* 2019 is still hard: in 2019Q4 the first release was −0.69% and DFM-14 forecast about +0.9%.
+* 2019 is still hard: in 2019Q4 the first release was −0.69% and DFM-14 forecast +0.5% to +1.05%.
 
 ## Shorter estimation samples
 
