@@ -225,7 +225,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .card-foot .v .vs { font-weight: 400; color: var(--text-tertiary); }
 
 /* Nowcast */
-#nowcast { display: grid; gap: 16px; }
+#nowcast { display: grid; gap: 16px; margin-top: 24px; }
 .nc-hero {
   display: grid; grid-template-columns: 1fr auto; gap: 8px 32px; padding: 26px 28px 20px;
   border-top: 3px solid var(--brand);
@@ -237,17 +237,18 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .nc-sub { display: flex; gap: 8px; flex-wrap: wrap; font-size: 14px; color: var(--text-secondary); }
 .nc-sub span:first-child { color: var(--text-primary); font-weight: 600; }
 .nc-sub .dot { color: var(--text-tertiary); }
-.nc-release {
-  align-self: start; text-align: right; background: var(--surface-2); border-radius: 12px; padding: 14px 18px; min-width: 210px;
-}
+.nc-boxes { display: flex; flex-direction: column; gap: 10px; align-self: start; min-width: 230px; }
+.nc-release { text-align: right; background: var(--surface-2); border-radius: 12px; padding: 12px 18px; }
+.nc-latest { background: transparent; border: 1px solid var(--border); }
+.nc-rel-d { font-size: 12px; color: var(--text-tertiary); }
+.nc-release .vs { font-size: 13px; font-weight: 500; color: var(--text-tertiary); }
 .nc-rel-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--text-tertiary); }
 .nc-rel-v { font-size: 20px; font-weight: 700; margin: 2px 0 4px; }
-.nc-release .rel { display: inline-block; font-size: 11px; font-weight: 700; color: var(--brand); background: var(--brand-soft); padding: 1px 8px; border-radius: 99px; }
-.nc-rel-src { font-size: 12px; color: var(--text-tertiary); margin-top: 6px; }
 .nc-stats {
   grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px 24px;
   margin: 14px 0 0; padding-top: 14px; border-top: 1px solid var(--border);
 }
+.nc-stats .nc-updated { text-align: right; }
 .nc-stats dt { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--text-tertiary); }
 .nc-stats dd { margin: 2px 0 0; font-size: 15px; font-weight: 650; }
 .nc-stats .vs, .nc-chart-card .vs { font-weight: 400; color: var(--text-tertiary); font-size: 12px; }
@@ -255,13 +256,14 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .nc-legend span { display: inline-flex; align-items: center; gap: 7px; }
 .mk { display: inline-block; width: 12px; height: 12px; border-radius: 50%; vertical-align: -1px; box-sizing: border-box; }
 .mk-nc { border: 2.5px solid var(--series-1); background: var(--surface-1); }
-.mk-fr { border: 2px dashed var(--series-2); width: 14px; height: 14px; }
-.mk-rv { background: var(--text-primary); width: 8px; height: 8px; margin: 0 2px; }
+.mk-fr { border: 2px dashed var(--series-2); }
+.mk-rv { background: var(--text-primary); }
 .nc-chart { height: 340px; margin-top: 8px; }
 .nc-chart-card .table-view { max-height: none; }
 @media (max-width: 640px) {
   .nc-hero { grid-template-columns: 1fr; padding: 20px; }
   .nc-release { text-align: left; }
+  .nc-boxes { min-width: 0; }
   .nc-value { font-size: 52px; }
   .nc-chart { height: 280px; }
 }
