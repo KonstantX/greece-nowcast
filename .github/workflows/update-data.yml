@@ -70,7 +70,7 @@ jobs:
           git push
 
       # Real-time record of the frozen DFM-14 nowcast: logged only when its inputs changed
-      # (results/live/dfm14: nowcast, data vintage, news decomposition since the last run)
+      # (results/live/dfm14: bias-corrected headline, inputs as received, news since the last run)
       - name: Live DFM-14 nowcast
         if: steps.plan.outputs.run == 'true'
         run: |

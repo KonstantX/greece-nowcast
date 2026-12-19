@@ -4,15 +4,19 @@
     python scripts/live_dfm14.py --force    # log even if the inputs are the same as last time
 
 Writes, under results/live/dfm14/:
-  log.csv          one row per run and target quarter: raw q/q, bias-adjusted q/q, y/y,
-                   the data commit and a hash of the exact model inputs (the data vintage)
+  latest.csv       the current nowcast: bias-corrected q/q and y/y (the headline), raw next to it
+  log.csv          one row per run and target quarter: bias-corrected q/q and y/y, the correction,
+                   raw q/q and y/y, the data commit and a hash of the exact model inputs
+  releases.csv     every input value as received (series, date first seen, period, level), on
+                   every run, including runs whose model inputs are unchanged. GDP is in levels.
   news.csv         what moved each target since the previous logged run: parameter re-estimation,
                    revisions to data already seen, and the news in each new observation
                    (statsmodels DynamicFactorMQ news decomposition at today's parameters)
   inputs/DATE.csv.gz   the model inputs of that run, so any run can be re-created or compared
 
-The specification is frozen in nowcast_model/dfm14.py. The headline is the raw forecast; the
-bias-adjusted figure is logged next to it so both can be scored once GDP is released.
+The specification is frozen in nowcast_model/dfm14.py. The headline is the bias-corrected
+forecast (raw minus the mean first-release error of the last eight released quarters from 2022,
+nowcast_model.dfm14.bias_adjustment). The raw forecast is logged next to it so both can be scored.
 """
 from __future__ import annotations
 
@@ -37,6 +41,39 @@ from nowcast_model import backtest, data, dfm14, models, nowcast  # noqa: E402
 OUT = ROOT / "results" / "live" / "dfm14"
 REPLAY = ROOT / "results" / "dfm14" / "realtime_grid.csv"
 REPLAY_SPEC = "14x2p1"
+LOG_COLUMNS = ["as_of", "run_utc", "data_commit", "inputs_hash", "last_gdp", "last_obs",
+               "em_iterations", "target", "horizon", "adj_qoq", "adj_yoy", "bias_adj",
+               "raw_qoq", "raw_yoy"]
+
+
+def record_releases(as_of: pd.Timestamp, path: Path) -> int:
+    """Append each input level that is new or changed since the last recorded value.
+
+    Values come from the processed panels as they stand now, so this is only meaningful for
+    today's run: it is how the archive of what we received, and when, builds up."""
+    m = data.monthly_levels()[dfm14.SERIES]
+    long = m.stack().dropna().rename("value").reset_index()
+    long.columns = ["period", "series", "value"]
+    long["period"] = long["period"].astype(str)
+    g = data.gdp_level_latest().rename("value").reset_index()
+    g.columns = ["period", "value"]
+    g["period"] = g["period"].astype(str)
+    g["series"] = "gdp"
+    now = pd.concat([long, g[["period", "series", "value"]]], ignore_index=True)
+    now["value"] = now["value"].astype(float).round(6)
+    old = pd.read_csv(path, dtype={"period": str}) if path.exists() else pd.DataFrame()
+    if not old.empty:
+        last = old.drop_duplicates(["series", "period"], keep="last").set_index(
+            ["series", "period"])["value"]
+        prev = now.set_index(["series", "period"]).index.map(last.to_dict().get)
+        prev = pd.to_numeric(pd.Series(prev, index=now.index), errors="coerce")
+        now = now[prev.isna() | ((now["value"] - prev).abs() > 1e-6)]
+    if now.empty:
+        return 0
+    now = now.assign(date=str(as_of.date()), seeded=old.empty)
+    now = now[["series", "date", "period", "value", "seeded"]].sort_values(["series", "period"])
+    pd.concat([old, now], ignore_index=True).to_csv(path, index=False)
+    return len(now)
 
 
 def git_commit() -> str:
@@ -102,6 +139,9 @@ def main():
     (OUT / "inputs").mkdir(parents=True, exist_ok=True)
     log_file, news_file = OUT / "log.csv", OUT / "news.csv"
     log = pd.read_csv(log_file) if log_file.exists() else pd.DataFrame()
+    if as_of == pd.Timestamp.today().normalize():
+        n = record_releases(as_of, OUT / "releases.csv")
+        print(f"{n} new or revised input values recorded in releases.csv")
 
     v = data.vintage(as_of)
     targets = backtest.targets_for(as_of)
@@ -161,14 +201,17 @@ def main():
                                           expected=np.nan, observed=np.nan, impact=gap))
 
     packed.to_csv(OUT / "inputs" / f"{as_of.date()}.csv.gz", float_format="%.6f")
-    new_log = pd.concat([log, pd.DataFrame(rows)], ignore_index=True)
+    new_log = pd.concat([log, pd.DataFrame(rows)], ignore_index=True)[LOG_COLUMNS]
     new_log.to_csv(log_file, index=False, float_format="%.4f")
+    latest = pd.DataFrame(rows)[["as_of", "target", "horizon", "adj_qoq", "adj_yoy", "bias_adj",
+                                 "raw_qoq", "raw_yoy", "last_gdp"]]
+    latest.to_csv(OUT / "latest.csv", index=False, float_format="%.4f")
     if news_rows:
         nw = pd.DataFrame(news_rows)
         old = pd.read_csv(news_file) if news_file.exists() else pd.DataFrame()
         pd.concat([old, nw], ignore_index=True).to_csv(news_file, index=False, float_format="%.5f")
         print(nw.groupby(["target", "kind"])["impact"].sum().round(3).to_string())
-    print(pd.DataFrame(rows)[["target", "horizon", "raw_qoq", "adj_qoq", "raw_yoy", "adj_yoy"]]
+    print(pd.DataFrame(rows)[["target", "horizon", "adj_qoq", "adj_yoy", "raw_qoq", "raw_yoy"]]
           .round(2).to_string(index=False))
 
 
