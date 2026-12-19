@@ -3,10 +3,13 @@
 import argparse
 from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
+from io import StringIO
 from pathlib import Path
+
 import numpy as np
 import pandas as pd
-from nowcast_model import dfm14, data, config
+
+from nowcast_model import config, data, dfm14
 
 R = Path("results/dfm14_vintages")
 SOURCE = Path("data/processed/vintages")
@@ -142,20 +145,20 @@ def task(job):
     assert min(qs) > v.last_q
     f, r = dfm14.predict(v, qs, series=list(v.x))
     return [
-        dict(
-            as_of=d,
-            target=str(q),
-            horizon=h,
-            model=n,
-            forecast=f[q],
-            inputs=r.model.k_endog_M,
-            iterations=r.mle_retvals["iter"],
-        )
+        {
+            "as_of": d,
+            "target": str(q),
+            "horizon": h,
+            "model": n,
+            "forecast": f[q],
+            "inputs": r.model.k_endog_M,
+            "iterations": r.mle_retvals["iter"],
+        }
         for q, h in qs.items()
     ]
 
 
-def replay(workers):
+def replay(workers, check):
     p = base()
     jobs = []
     for d, g in reversed(list(p.groupby("as_of"))):
@@ -184,9 +187,21 @@ def replay(workers):
         p[n + "_bc"] = corrections(p, p[n])
         cols.extend([n, n + "_bc"])
     assert len(p) == 314 and p[cols].notna().all().all()
-    R.mkdir(exist_ok=True, parents=True)
-    p.to_csv(R / "forecasts.csv", index=False, float_format="%.10f")
-    report(p, cols)
+    scores, coverage = report(p, cols)
+    outputs = {"forecasts": p, "scores": scores, "coverage": coverage}
+    if not check:
+        R.mkdir(exist_ok=True, parents=True)
+    for name, frame in outputs.items():
+        dest = R / (name + ".csv")
+        if check:
+            # Compare the public CSV representation, including missing targets.
+            actual = pd.read_csv(
+                StringIO(frame.to_csv(index=False, float_format="%.10f"))
+            )
+            pd.testing.assert_frame_equal(pd.read_csv(dest), actual, rtol=0, atol=1e-8)
+            print("Verified", dest, len(frame), "rows")
+        else:
+            frame.to_csv(dest, index=False, float_format="%.10f")
 
 
 def report(p, cols):
@@ -218,21 +233,21 @@ def report(p, cols):
             lo, hi = np.quantile(draws - draws[:, 1:2], [0.025, 0.975], axis=0)
         scores.append(
             pd.DataFrame(
-                dict(
-                    period=period,
-                    truth=truth,
-                    model=cols,
-                    n=len(g),
-                    quarters=len(sq),
-                    rmse=rm.values,
-                    mae=e.abs().mean().values,
-                    bias=e.mean().values,
-                    vs_raw=rm.values - rm.raw,
-                    vs_corrected=rm.values - rm.confirmed,
-                    low=lo,
-                    high=hi,
-                    wins=sq.lt(sq.confirmed, axis=0).sum().values,
-                )
+                {
+                    "period": period,
+                    "truth": truth,
+                    "model": cols,
+                    "n": len(g),
+                    "quarters": len(sq),
+                    "rmse": rm.values,
+                    "mae": e.abs().mean().values,
+                    "bias": e.mean().values,
+                    "vs_raw": rm.values - rm.raw,
+                    "vs_corrected": rm.values - rm.confirmed,
+                    "low": lo,
+                    "high": hi,
+                    "wins": sq.lt(sq.confirmed, axis=0).sum().values,
+                }
             )
         )
 
@@ -251,7 +266,6 @@ def report(p, cols):
             evaluate(g[g.year.notna()], name + "_matched", y)
     for h in range(-3, 5):
         evaluate(p[p.horizon == h], "h" + str(h), "year")
-    pd.concat(scores).to_csv(R / "scores.csv", index=False, float_format="%.10f")
     coverage = []
     stream = archive()
     for d in sorted(p.as_of.unique()):
@@ -267,19 +281,23 @@ def report(p, cols):
                 ix = ix.intersection(ix + 12)
             backed = len(s) if c in X else int(s.index.isin(ix).sum())
             coverage.append(
-                dict(
-                    date=d,
-                    series=c,
-                    available=len(s),
-                    archived=backed,
-                    lag_proxy=len(s) - backed,
-                    last=s.index.max(),
-                )
+                {
+                    "date": d,
+                    "series": c,
+                    "available": len(s),
+                    "archived": backed,
+                    "lag_proxy": len(s) - backed,
+                    "last": s.index.max(),
+                }
             )
-    pd.DataFrame(coverage).to_csv(R / "coverage.csv", index=False)
+    return pd.concat(scores, ignore_index=True), pd.DataFrame(coverage)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--workers", type=int, default=2)
-    replay(parser.parse_args().workers)
+    parser.add_argument(
+        "--check", action="store_true", help="Verify all results without writing"
+    )
+    args = parser.parse_args()
+    replay(args.workers, args.check)
