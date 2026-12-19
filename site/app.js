@@ -279,31 +279,33 @@
   const qLabel = (k) => periodLabel(k);
 
   function nowcastHtml(nc) {
-    const t = nc.target, today = athensToday();
-    const days = daysBetween(today, t.release);
-    const when = days > 1 ? `in ${days} days` : days === 1 ? "tomorrow" : days === 0 ? "today" : "";
+    const t = nc.target;
     const last = nc.quarters[nc.quarters.length - 1];
     const stats = [
-      nc.next ? [`${esc(nc.next.label)} forecast`, `${pct(nc.next.qoq)} <span class="vs">q/q</span>`] : null,
-      last ? [`${esc(last.label)} first release`, `${pct(last.first)} <span class="vs">q/q</span>`] : null,
-      ["Updated", fmtDate(nc.as_of)],
-    ].filter(Boolean);
+      nc.next ? `<div><dt>${esc(nc.next.label)} nowcast</dt><dd>${pct(nc.next.qoq)} <span class="vs">q/q</span></dd></div>` : "",
+      `<div class="nc-updated"><dt>Updated</dt><dd>${fmtDate(nc.as_of)}</dd></div>`,
+    ].join("");
     return `<article class="card nc-hero">
       <div class="nc-main">
-        <div class="nc-kicker">Real GDP growth · ${esc(t.label)}</div>
+        <div class="nc-kicker">Nowcast · Real GDP growth · ${esc(t.label)}</div>
         <div class="nc-figure"><span class="nc-value">${pct(t.qoq)}</span><span class="nc-unit">q/q</span></div>
-        <div class="nc-sub"><span>${pct(t.yoy, 1)} y/y</span><span class="dot" aria-hidden="true">·</span><span>${esc(nc.model)}</span></div>
+        <div class="nc-sub"><span>${pct(t.yoy, 1)} y/y</span></div>
       </div>
-      <div class="nc-release">
-        <div class="nc-rel-k">First release</div>
-        <div class="nc-rel-v">${t.release_scheduled ? "" : "≈ "}${fmtDate(t.release)}</div>
-        ${when ? `<span class="rel">${when}</span>` : ""}
-        <div class="nc-rel-src">ELSTAT quarterly national accounts</div>
+      <div class="nc-boxes">
+        <div class="nc-release">
+          <div class="nc-rel-k">${esc(t.label)} first release</div>
+          <div class="nc-rel-v">${t.release_scheduled ? "" : "≈ "}${fmtDate(t.release)}</div>
+        </div>
+        ${last ? `<div class="nc-release nc-latest">
+          <div class="nc-rel-k">Latest release · ${esc(last.label)}</div>
+          <div class="nc-rel-v">${pct(last.first)} <span class="vs">q/q</span></div>
+          <div class="nc-rel-d">First release, ${fmtDate(last.released)}</div>
+        </div>` : ""}
       </div>
-      <dl class="nc-stats">${stats.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>
+      <dl class="nc-stats">${stats}</dl>
     </article>
     <article class="card nc-chart-card">
-      <div class="card-head"><h3 class="card-title">Nowcast and outturn, real GDP q/q</h3><span class="card-period">Last ${nc.quarters.length} quarters</span></div>
+      <div class="card-head"><h3 class="card-title">Real GDP q/q, seasonally and calendar adjusted</h3><span class="card-period">Since ${esc(nc.quarters.length ? nc.quarters[0].label : "")}</span></div>
       <div class="nc-legend">
         <span><i class="mk mk-nc"></i>Nowcast</span>
         <span><i class="mk mk-fr"></i>First release</span>
@@ -325,6 +327,7 @@
     const text2 = css("--text-secondary"), text3 = css("--text-tertiary"), grid = css("--grid"), surface = css("--surface-1");
     const cNc = css("--series-1"), cFr = css("--series-2"), cRv = css("--text-primary");
     const rows = ncRows(nc);
+    const dot = window.innerWidth > 720 ? 13 : 9;
     const keys = rows.map((r) => r.q);
     const lastIdx = rows.length - 1;
     const vals = rows.flatMap((r) => [r.nowcast, r.first, r.revised]).filter((v) => v != null);
@@ -371,7 +374,7 @@
         type: "category", data: keys, boundaryGap: true,
         axisLine: { lineStyle: { color: grid } }, axisTick: { show: false },
         axisLabel: {
-          color: text3, fontSize: 11, interval: 0,
+          color: text3, fontSize: 11, interval: (i) => rows.length <= 10 || window.innerWidth > 720 || i % 2 === (rows.length - 1) % 2,
           formatter: (v, i) => {
             const [y, q] = v.split("-");
             return i === lastIdx ? `{cur|${q}}\n{cur|${y}}` : `${q}\n${y}`;
@@ -387,13 +390,13 @@
       },
       series: [
         connector,
-        sc("First release", "first", 17, { color: "transparent", borderColor: cFr, borderWidth: 2, borderType: [3, 2.5] }, 3),
-        sc("Nowcast", "nowcast", 11, { color: surface, borderColor: cNc, borderWidth: 2.5 }, 4, {
+        sc("First release", "first", dot, { color: "transparent", borderColor: cFr, borderWidth: 2, borderType: [3, 2.5] }, 3),
+        sc("Nowcast", "nowcast", dot, { color: surface, borderColor: cNc, borderWidth: 2.5 }, 4, {
           label: { show: true, position: "top", distance: 8, color: cNc, fontWeight: 700, fontSize: 12,
             formatter: (p) => (p.dataIndex === lastIdx ? pct(p.value) : "") },
           markLine: { silent: true, symbol: "none", label: { show: false }, lineStyle: { color: css("--ref"), width: 1, type: "solid" }, data: [{ yAxis: 0 }] },
         }),
-        sc("Revised", "revised", 7, { color: cRv }, 5),
+        sc("Revised", "revised", dot, { color: cRv, borderColor: surface, borderWidth: 1 }, 2),
       ],
     };
   }

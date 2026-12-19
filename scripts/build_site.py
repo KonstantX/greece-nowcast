@@ -35,7 +35,7 @@ SITE_SRC = ROOT / "site"
 LIVE = ROOT / "results" / "live" / "dfm14"
 REPLAY = ROOT / "results" / "dfm14_vintages" / "forecasts.csv"
 GDP_FIRST = PROCESSED / "oecd_gdp_first_release.csv"
-NOWCAST_QUARTERS = 8          # released quarters shown in the nowcast chart
+NOWCAST_FROM = "2023Q1"       # first quarter shown in the nowcast chart
 GDP_LAG_DAYS = 65             # fallback release lag when a quarter is not in the calendar
 
 HISTORY_START = "2010"   # first year kept for charts
@@ -399,7 +399,7 @@ def gdp_release_dates(cal: list[dict]) -> dict[str, str]:
 
 def build_nowcast(cal: list[dict], data: dict[str, pd.Series], today: date) -> dict | None:
     """Headline: the earliest target quarter in the live log's latest run (bias-corrected DFM-14).
-    History: for each of the last NOWCAST_QUARTERS released quarters, the last bias-corrected
+    History: for each released quarter from NOWCAST_FROM, the last bias-corrected
     nowcast made before its first release (live log, else the historical replay), the first
     release (OECD real-time editions, else ELSTAT via Eurostat) and the estimate one year after
     the first release where it exists."""
@@ -456,7 +456,7 @@ def build_nowcast(cal: list[dict], data: dict[str, pd.Series], today: date) -> d
     # released quarters, newest last
     quarters = []
     q = hq - 1
-    while len(quarters) < NOWCAST_QUARTERS and q.year >= 2015:
+    while q >= pd.Period(NOWCAST_FROM, "Q"):
         fr, rev, lat = first_release(q)
         if fr is not None:
             rd = released_on(q)
