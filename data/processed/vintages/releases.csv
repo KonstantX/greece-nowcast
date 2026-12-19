@@ -1,0 +1,3658 @@
+series,date,period,value,source,timing
+ergani_balance,2013-07-19,2012-05,41820.0,2021_02_ERGANH_2013-05.pdf,49 days
+ergani_balance,2013-07-19,2013-05,55733.0,2021_02_ERGANH_2013-05.pdf,49 days
+ergani_balance,2013-08-18,2012-06,10180.0,2021_02_ERGANH_2013-06.pdf,49 days
+ergani_balance,2013-08-18,2013-06,14341.0,2021_02_ERGANH_2013-06.pdf,49 days
+ergani_balance,2013-09-18,2012-07,14131.0,2021_02_ERGANH_2013-07.pdf,49 days
+ergani_balance,2013-09-18,2013-07,1077.0,2021_02_ERGANH_2013-07.pdf,49 days
+ergani_balance,2013-10-19,2012-08,-2178.0,2021_02_ERGANH_2013-08.pdf,49 days
+ergani_balance,2013-10-19,2013-08,10969.0,2021_02_ERGANH_2013-08.pdf,49 days
+ergani_balance,2013-11-18,2012-09,2384.0,2021_02_ERGANH_2013-09.pdf,49 days
+ergani_balance,2013-11-18,2013-09,63122.0,2021_02_ERGANH_2013-09.pdf,49 days
+ergani_balance,2013-12-19,2012-10,-50473.0,2021_02_ERGANH_2013-10.pdf,49 days
+ergani_balance,2013-12-19,2013-10,-34999.0,2021_02_ERGANH_2013-10.pdf,49 days
+ergani_balance,2014-01-18,2012-11,-34138.0,2021_02_ERGANH_2013-11.pdf,49 days
+ergani_balance,2014-01-18,2013-11,-17214.0,2021_02_ERGANH_2013-11.pdf,49 days
+veh_pcars_new,2014-02-10,2012-01,8405.0,car2014-01,printed
+veh_pcars_new,2014-02-10,2013-01,5526.0,car2014-01,printed
+veh_pcars_new,2014-02-10,2014-01,6169.0,car2014-01,printed
+ergani_balance,2014-02-18,2012-12,-21049.0,2021_02_ERGANH_2013-12.pdf,49 days
+ergani_balance,2014-02-18,2013-12,19999.0,2021_02_ERGANH_2013-12.pdf,49 days
+veh_pcars_new,2014-03-07,2012-02,3817.0,car2014-02,printed
+veh_pcars_new,2014-03-07,2013-02,4127.0,car2014-02,printed
+veh_pcars_new,2014-03-07,2014-02,4358.0,car2014-02,printed
+ergani_balance,2014-03-21,2013-01,-17507.0,2021_02_ERGANH_2014-01.pdf,49 days
+ergani_balance,2014-03-21,2014-01,6397.0,2021_02_ERGANH_2014-01.pdf,49 days
+veh_pcars_new,2014-04-08,2012-03,4898.0,car2014-03,printed
+veh_pcars_new,2014-04-08,2013-03,4488.0,car2014-03,printed
+veh_pcars_new,2014-04-08,2014-03,5865.0,car2014-03,printed
+ergani_balance,2014-04-18,2013-02,-281.0,2021_02_ERGANH_2014-02.pdf,49 days
+ergani_balance,2014-04-18,2014-02,19912.0,2021_02_ERGANH_2014-02.pdf,49 days
+veh_pcars_new,2014-05-09,2012-04,4407.0,car2014-04,printed
+veh_pcars_new,2014-05-09,2013-04,5322.0,car2014-04,printed
+veh_pcars_new,2014-05-09,2014-04,5442.0,car2014-04,printed
+ergani_balance,2014-05-19,2013-03,8950.0,2021_02_ERGANH_2014-03.pdf,49 days
+ergani_balance,2014-05-19,2014-03,14567.0,2021_02_ERGANH_2014-03.pdf,49 days
+veh_pcars_new,2014-06-06,2012-05,5271.0,car2014-05,printed
+veh_pcars_new,2014-06-06,2013-05,5246.0,car2014-05,printed
+veh_pcars_new,2014-06-06,2014-05,7446.0,car2014-05,printed
+ergani_balance,2014-06-18,2013-04,29298.0,2021_02_ERGANH_2014-04.pdf,49 days
+ergani_balance,2014-06-18,2014-04,60600.0,2021_02_ERGANH_2014-04.pdf,49 days
+veh_pcars_new,2014-07-09,2012-06,5528.0,car2014-06,printed
+veh_pcars_new,2014-07-09,2013-06,5648.0,car2014-06,printed
+veh_pcars_new,2014-07-09,2014-06,7924.0,car2014-06,printed
+ergani_balance,2014-07-19,2013-05,55733.0,2021_02_ERGANH_2014-05.pdf,49 days
+ergani_balance,2014-07-19,2014-05,59470.0,2021_02_ERGANH_2014-05.pdf,49 days
+veh_pcars_new,2014-08-08,2012-07,5743.0,car2014-07,printed
+veh_pcars_new,2014-08-08,2013-07,6461.0,car2014-07,printed
+veh_pcars_new,2014-08-08,2014-07,7540.0,car2014-07,printed
+veh_pcars_new,2014-09-09,2012-08,3872.0,car2014-08,printed
+veh_pcars_new,2014-09-09,2013-08,3369.0,car2014-08,printed
+veh_pcars_new,2014-09-09,2014-08,3671.0,car2014-08,printed
+veh_pcars_new,2014-10-09,2012-09,3454.0,car2014-09,printed
+veh_pcars_new,2014-10-09,2013-09,3816.0,car2014-09,printed
+veh_pcars_new,2014-10-09,2014-09,5037.0,car2014-09,printed
+veh_pcars_new,2014-11-10,2012-10,5101.0,car2014-10,printed
+veh_pcars_new,2014-11-10,2013-10,4970.0,car2014-10,printed
+veh_pcars_new,2014-11-10,2014-10,6000.0,car2014-10,printed
+veh_pcars_new,2014-12-09,2012-11,4162.0,car2014-11,printed
+veh_pcars_new,2014-12-09,2013-11,5465.0,car2014-11,printed
+veh_pcars_new,2014-12-09,2014-11,4975.0,car2014-11,printed
+veh_pcars_new,2015-01-12,2012-12,3641.0,car2014-12,printed
+veh_pcars_new,2015-01-12,2013-12,4248.0,car2014-12,printed
+veh_pcars_new,2015-01-12,2014-12,6383.0,car2014-12,printed
+veh_pcars_new,2015-02-09,2013-01,5526.0,car2015-01,printed
+veh_pcars_new,2015-02-09,2014-01,6169.0,car2015-01,printed
+veh_pcars_new,2015-02-09,2015-01,5838.0,car2015-01,printed
+ergani_balance,2015-02-18,2013-12,19999.0,2021_02_ERGANH_2014-12.pdf,49 days
+ergani_balance,2015-02-18,2014-12,-834.0,2021_02_ERGANH_2014-12.pdf,49 days
+veh_pcars_new,2015-03-09,2013-02,4127.0,car2015-02,printed
+veh_pcars_new,2015-03-09,2014-02,4358.0,car2015-02,printed
+veh_pcars_new,2015-03-09,2015-02,4892.0,car2015-02,printed
+ergani_balance,2015-03-21,2014-01,6397.0,2021_02_ERGANH_2015-01.pdf,49 days
+ergani_balance,2015-03-21,2015-01,-9273.0,2021_02_ERGANH_2015-01.pdf,49 days
+veh_pcars_new,2015-04-08,2013-03,4488.0,car2015-03,printed
+veh_pcars_new,2015-04-08,2014-03,5865.0,car2015-03,printed
+veh_pcars_new,2015-04-08,2015-03,6523.0,car2015-03,printed
+ergani_balance,2015-04-18,2014-02,19912.0,2021_02_ERGANH_2015-02.pdf,49 days
+ergani_balance,2015-04-18,2015-02,15124.0,2021_02_ERGANH_2015-02.pdf,49 days
+veh_pcars_new,2015-05-11,2013-04,5322.0,car2015-04,printed
+veh_pcars_new,2015-05-11,2014-04,5442.0,car2015-04,printed
+veh_pcars_new,2015-05-11,2015-04,7801.0,car2015-04,printed
+ergani_balance,2015-05-19,2014-03,14567.0,2021_02_ERGANH_2015-03.pdf,49 days
+ergani_balance,2015-05-19,2015-03,22313.0,2021_02_ERGANH_2015-03.pdf,49 days
+veh_pcars_new,2015-06-09,2013-05,5246.0,car2015-05,printed
+veh_pcars_new,2015-06-09,2014-05,7446.0,car2015-05,printed
+veh_pcars_new,2015-06-09,2015-05,9064.0,car2015-05,printed
+ergani_balance,2015-06-18,2014-04,60600.0,2021_02_ERGANH_2015-04.pdf,49 days
+ergani_balance,2015-06-18,2015-04,80223.0,2021_02_ERGANH_2015-04.pdf,49 days
+veh_pcars_new,2015-07-09,2013-06,5648.0,car2015-06,printed
+veh_pcars_new,2015-07-09,2014-06,7924.0,car2015-06,printed
+veh_pcars_new,2015-07-09,2015-06,8994.0,car2015-06,printed
+ergani_balance,2015-07-19,2014-05,59470.0,2021_02_ERGANH_2015-05.pdf,49 days
+ergani_balance,2015-07-19,2015-05,86146.0,2021_02_ERGANH_2015-05.pdf,49 days
+veh_pcars_new,2015-08-10,2013-07,6461.0,car2015-07,printed
+veh_pcars_new,2015-08-10,2014-07,7540.0,car2015-07,printed
+veh_pcars_new,2015-08-10,2015-07,5215.0,car2015-07,printed
+ergani_balance,2015-08-18,2014-06,15351.0,2021_02_ERGANH_2015-06.pdf,49 days
+ergani_balance,2015-08-18,2015-06,8590.0,2021_02_ERGANH_2015-06.pdf,49 days
+veh_pcars_new,2015-09-09,2013-08,3369.0,car2015-08,printed
+veh_pcars_new,2015-09-09,2014-08,3671.0,car2015-08,printed
+veh_pcars_new,2015-09-09,2015-08,4469.0,car2015-08,printed
+ergani_balance,2015-09-18,2014-07,13275.0,2021_02_ERGANH_2015-07.pdf,49 days
+ergani_balance,2015-09-18,2015-07,-16658.0,2021_02_ERGANH_2015-07.pdf,49 days
+veh_pcars_new,2015-10-09,2013-09,3816.0,car2015-09,printed
+veh_pcars_new,2015-10-09,2014-09,5037.0,car2015-09,printed
+veh_pcars_new,2015-10-09,2015-09,5098.0,car2015-09,printed
+ergani_balance,2015-10-19,2014-08,1311.0,2021_02_ERGANH_2015-08.pdf,49 days
+ergani_balance,2015-10-19,2015-08,-441.0,2021_02_ERGANH_2015-08.pdf,49 days
+veh_pcars_new,2015-11-10,2013-10,4970.0,car2015-10,printed
+veh_pcars_new,2015-11-10,2014-10,6000.0,car2015-10,printed
+veh_pcars_new,2015-11-10,2015-10,4940.0,car2015-10,printed
+ergani_balance,2015-11-18,2014-09,-3960.0,2021_02_ERGANH_2015-09.pdf,49 days
+ergani_balance,2015-11-18,2015-09,-13003.0,2021_02_ERGANH_2015-09.pdf,49 days
+veh_pcars_new,2015-12-09,2013-11,5465.0,car2015-11,printed
+veh_pcars_new,2015-12-09,2014-11,4975.0,car2015-11,printed
+veh_pcars_new,2015-12-09,2015-11,5851.0,car2015-11,printed
+ergani_balance,2015-12-19,2014-10,-66636.0,2021_02_ERGANH_2015-10.pdf,49 days
+ergani_balance,2015-12-19,2015-10,-56473.0,2021_02_ERGANH_2015-10.pdf,49 days
+veh_pcars_new,2016-01-12,2013-12,4248.0,car2015-12,printed
+veh_pcars_new,2016-01-12,2014-12,6383.0,car2015-12,printed
+veh_pcars_new,2016-01-12,2015-12,6812.0,car2015-12,printed
+veh_pcars_new,2016-02-08,2014-01,6169.0,car2016-01,printed
+veh_pcars_new,2016-02-08,2015-01,5838.0,car2016-01,printed
+veh_pcars_new,2016-02-08,2016-01,5689.0,car2016-01,printed
+ergani_balance,2016-02-18,2014-12,-834.0,2021_02_ERGANH_2015-12.pdf,49 days
+ergani_balance,2016-02-18,2015-12,7826.0,2021_02_ERGANH_2015-12.pdf,49 days
+veh_pcars_new,2016-03-08,2014-02,4358.0,car2016-02,printed
+veh_pcars_new,2016-03-08,2015-02,4892.0,car2016-02,printed
+veh_pcars_new,2016-03-08,2016-02,3305.0,car2016-02,printed
+ergani_balance,2016-03-20,2015-01,-9273.0,2021_02_ERGANH_2016-01.pdf,49 days
+ergani_balance,2016-03-20,2016-01,-9954.0,2021_02_ERGANH_2016-01.pdf,49 days
+veh_pcars_new,2016-04-08,2014-03,5865.0,car2016-03,printed
+veh_pcars_new,2016-04-08,2015-03,6523.0,car2016-03,printed
+veh_pcars_new,2016-04-08,2016-03,6305.0,car2016-03,printed
+ergani_balance,2016-04-18,2015-02,15124.0,2021_02_ERGANH_2016-02.pdf,49 days
+ergani_balance,2016-04-18,2016-02,14437.0,2021_02_ERGANH_2016-02.pdf,49 days
+veh_pcars_new,2016-05-10,2014-04,5442.0,car2016-04,printed
+veh_pcars_new,2016-05-10,2015-04,7801.0,car2016-04,printed
+veh_pcars_new,2016-05-10,2016-04,9733.0,car2016-04,printed
+ergani_balance,2016-05-19,2015-03,22313.0,2021_02_ERGANH_2016-03.pdf,49 days
+ergani_balance,2016-05-19,2016-03,29351.0,2021_02_ERGANH_2016-03.pdf,49 days
+veh_pcars_new,2016-06-08,2014-05,7446.0,car2016-05,printed
+veh_pcars_new,2016-06-08,2015-05,9064.0,car2016-05,printed
+veh_pcars_new,2016-06-08,2016-05,13483.0,car2016-05,printed
+ergani_balance,2016-06-18,2015-04,80223.0,2021_02_ERGANH_2016-04.pdf,49 days
+ergani_balance,2016-06-18,2016-04,90631.0,2021_02_ERGANH_2016-04.pdf,49 days
+veh_pcars_new,2016-07-08,2014-06,7924.0,car2016-06,printed
+veh_pcars_new,2016-07-08,2015-06,8994.0,car2016-06,printed
+veh_pcars_new,2016-07-08,2016-06,8856.0,car2016-06,printed
+ergani_balance,2016-07-19,2015-05,86146.0,2021_02_ERGANH_2016-05.pdf,49 days
+ergani_balance,2016-07-19,2016-05,76591.0,2021_02_ERGANH_2016-05.pdf,49 days
+veh_pcars_new,2016-08-08,2014-07,7540.0,car2016-07,printed
+veh_pcars_new,2016-08-08,2015-07,5215.0,car2016-07,printed
+veh_pcars_new,2016-08-08,2016-07,7028.0,car2016-07,printed
+ergani_balance,2016-08-18,2015-06,8590.0,2021_02_ERGANH_2016-06.pdf,49 days
+ergani_balance,2016-08-18,2016-06,33608.0,2021_02_ERGANH_2016-06.pdf,49 days
+veh_pcars_new,2016-09-08,2014-08,3671.0,car2016-08,printed
+veh_pcars_new,2016-09-08,2015-08,4469.0,car2016-08,printed
+veh_pcars_new,2016-09-08,2016-08,4168.0,car2016-08,printed
+ergani_balance,2016-09-18,2015-07,-16658.0,2021_02_ERGANH_2016-07.pdf,49 days
+ergani_balance,2016-09-18,2016-07,19281.0,2021_02_ERGANH_2016-07.pdf,49 days
+veh_pcars_new,2016-10-10,2014-09,5037.0,car2016-09,printed
+veh_pcars_new,2016-10-10,2015-09,5098.0,car2016-09,printed
+veh_pcars_new,2016-10-10,2016-09,4593.0,car2016-09,printed
+ergani_balance,2016-10-19,2015-08,-441.0,2021_02_ERGANH_2016-08.pdf,49 days
+ergani_balance,2016-10-19,2016-08,-16128.0,2021_02_ERGANH_2016-08.pdf,49 days
+veh_pcars_new,2016-11-08,2014-10,6000.0,car2016-10,printed
+veh_pcars_new,2016-11-08,2015-10,4940.0,car2016-10,printed
+veh_pcars_new,2016-11-08,2016-10,4984.0,car2016-10,printed
+conf_cons,2016-11-30,2015-12,-61.1,ec331,month end
+conf_constr,2016-11-30,2015-12,-49.1,ec331,month end
+conf_ind,2016-11-30,2015-12,-13.6,ec331,month end
+conf_retail,2016-11-30,2015-12,-5.3,ec331,month end
+conf_serv,2016-11-30,2015-12,-16.6,ec331,month end
+conf_cons,2016-11-30,2016-01,-63.9,ec331,month end
+conf_constr,2016-11-30,2016-01,-37.9,ec331,month end
+conf_ind,2016-11-30,2016-01,-10.1,ec331,month end
+conf_retail,2016-11-30,2016-01,-3.4,ec331,month end
+conf_serv,2016-11-30,2016-01,-5.3,ec331,month end
+conf_cons,2016-11-30,2016-02,-66.8,ec331,month end
+conf_constr,2016-11-30,2016-02,-37.5,ec331,month end
+conf_ind,2016-11-30,2016-02,-10.2,ec331,month end
+conf_retail,2016-11-30,2016-02,3.2,ec331,month end
+conf_serv,2016-11-30,2016-02,-23.1,ec331,month end
+conf_cons,2016-11-30,2016-03,-71.9,ec331,month end
+conf_constr,2016-11-30,2016-03,-35.9,ec331,month end
+conf_ind,2016-11-30,2016-03,-7.8,ec331,month end
+conf_retail,2016-11-30,2016-03,3.0,ec331,month end
+conf_serv,2016-11-30,2016-03,-17.3,ec331,month end
+conf_cons,2016-11-30,2016-04,-73.7,ec331,month end
+conf_constr,2016-11-30,2016-04,-45.9,ec331,month end
+conf_ind,2016-11-30,2016-04,-7.8,ec331,month end
+conf_retail,2016-11-30,2016-04,5.6,ec331,month end
+conf_serv,2016-11-30,2016-04,-13.0,ec331,month end
+conf_cons,2016-11-30,2016-05,-71.9,ec331,month end
+conf_constr,2016-11-30,2016-05,-39.0,ec331,month end
+conf_ind,2016-11-30,2016-05,-11.6,ec331,month end
+conf_retail,2016-11-30,2016-05,5.1,ec331,month end
+conf_serv,2016-11-30,2016-05,-11.4,ec331,month end
+conf_cons,2016-11-30,2016-06,-68.0,ec331,month end
+conf_constr,2016-11-30,2016-06,-39.8,ec331,month end
+conf_ind,2016-11-30,2016-06,-9.1,ec331,month end
+conf_retail,2016-11-30,2016-06,4.7,ec331,month end
+conf_serv,2016-11-30,2016-06,-17.5,ec331,month end
+conf_cons,2016-11-30,2016-07,-69.2,ec331,month end
+conf_constr,2016-11-30,2016-07,-55.6,ec331,month end
+conf_ind,2016-11-30,2016-07,-7.3,ec331,month end
+conf_retail,2016-11-30,2016-07,8.2,ec331,month end
+conf_serv,2016-11-30,2016-07,-8.3,ec331,month end
+conf_cons,2016-11-30,2016-08,-70.1,ec331,month end
+conf_constr,2016-11-30,2016-08,-52.5,ec331,month end
+conf_ind,2016-11-30,2016-08,-5.1,ec331,month end
+conf_retail,2016-11-30,2016-08,9.3,ec331,month end
+conf_serv,2016-11-30,2016-08,-4.0,ec331,month end
+conf_cons,2016-11-30,2016-09,-65.9,ec331,month end
+conf_constr,2016-11-30,2016-09,-59.5,ec331,month end
+conf_ind,2016-11-30,2016-09,-6.2,ec331,month end
+conf_retail,2016-11-30,2016-09,15.0,ec331,month end
+conf_serv,2016-11-30,2016-09,-6.9,ec331,month end
+conf_cons,2016-11-30,2016-10,-63.6,ec331,month end
+conf_constr,2016-11-30,2016-10,-67.1,ec331,month end
+conf_ind,2016-11-30,2016-10,-4.7,ec331,month end
+conf_retail,2016-11-30,2016-10,10.7,ec331,month end
+conf_serv,2016-11-30,2016-10,1.3,ec331,month end
+conf_cons,2016-11-30,2016-11,-66.9,ec331,month end
+conf_constr,2016-11-30,2016-11,-53.8,ec331,month end
+conf_ind,2016-11-30,2016-11,-7.8,ec331,month end
+conf_retail,2016-11-30,2016-11,10.9,ec331,month end
+conf_serv,2016-11-30,2016-11,3.5,ec331,month end
+veh_pcars_new,2016-12-08,2014-11,4975.0,car2016-11,printed
+veh_pcars_new,2016-12-08,2015-11,5851.0,car2016-11,printed
+veh_pcars_new,2016-12-08,2016-11,5882.0,car2016-11,printed
+ergani_balance,2016-12-19,2015-10,-56473.0,2021_02_ERGANH_2016-10.pdf,49 days
+ergani_balance,2016-12-19,2016-10,-82810.0,2021_02_ERGANH_2016-10.pdf,49 days
+veh_pcars_new,2017-01-10,2014-12,6383.0,car2016-12,printed
+veh_pcars_new,2017-01-10,2015-12,6812.0,car2016-12,printed
+veh_pcars_new,2017-01-10,2016-12,4764.0,car2016-12,printed
+veh_pcars_new,2017-02-08,2015-01,5838.0,car2017-01,printed
+veh_pcars_new,2017-02-08,2016-01,5689.0,car2017-01,printed
+veh_pcars_new,2017-02-08,2017-01,6451.0,car2017-01,printed
+ergani_balance,2017-02-18,2015-12,7826.0,2021_02_ERGANH_2016-12.pdf,49 days
+ergani_balance,2017-02-18,2016-12,11132.0,2021_02_ERGANH_2016-12.pdf,49 days
+conf_cons,2017-02-28,2016-03,-71.9,ec322,month end
+conf_constr,2017-02-28,2016-03,-35.9,ec322,month end
+conf_ind,2017-02-28,2016-03,-7.8,ec322,month end
+conf_retail,2017-02-28,2016-03,3.0,ec322,month end
+conf_serv,2017-02-28,2016-03,-17.3,ec322,month end
+conf_cons,2017-02-28,2016-04,-73.7,ec322,month end
+conf_constr,2017-02-28,2016-04,-45.9,ec322,month end
+conf_ind,2017-02-28,2016-04,-7.8,ec322,month end
+conf_retail,2017-02-28,2016-04,5.6,ec322,month end
+conf_serv,2017-02-28,2016-04,-13.0,ec322,month end
+conf_cons,2017-02-28,2016-05,-71.9,ec322,month end
+conf_constr,2017-02-28,2016-05,-39.0,ec322,month end
+conf_ind,2017-02-28,2016-05,-11.6,ec322,month end
+conf_retail,2017-02-28,2016-05,5.1,ec322,month end
+conf_serv,2017-02-28,2016-05,-11.4,ec322,month end
+conf_cons,2017-02-28,2016-06,-68.0,ec322,month end
+conf_constr,2017-02-28,2016-06,-39.8,ec322,month end
+conf_ind,2017-02-28,2016-06,-9.1,ec322,month end
+conf_retail,2017-02-28,2016-06,4.7,ec322,month end
+conf_serv,2017-02-28,2016-06,-17.5,ec322,month end
+conf_cons,2017-02-28,2016-07,-69.2,ec322,month end
+conf_constr,2017-02-28,2016-07,-55.6,ec322,month end
+conf_ind,2017-02-28,2016-07,-7.3,ec322,month end
+conf_retail,2017-02-28,2016-07,8.2,ec322,month end
+conf_serv,2017-02-28,2016-07,-8.3,ec322,month end
+conf_cons,2017-02-28,2016-08,-70.1,ec322,month end
+conf_constr,2017-02-28,2016-08,-52.5,ec322,month end
+conf_ind,2017-02-28,2016-08,-5.1,ec322,month end
+conf_retail,2017-02-28,2016-08,9.3,ec322,month end
+conf_serv,2017-02-28,2016-08,-4.0,ec322,month end
+conf_cons,2017-02-28,2016-09,-65.9,ec322,month end
+conf_constr,2017-02-28,2016-09,-59.5,ec322,month end
+conf_ind,2017-02-28,2016-09,-6.2,ec322,month end
+conf_retail,2017-02-28,2016-09,15.0,ec322,month end
+conf_serv,2017-02-28,2016-09,-6.9,ec322,month end
+conf_cons,2017-02-28,2016-10,-63.6,ec322,month end
+conf_constr,2017-02-28,2016-10,-67.1,ec322,month end
+conf_ind,2017-02-28,2016-10,-4.7,ec322,month end
+conf_retail,2017-02-28,2016-10,10.7,ec322,month end
+conf_serv,2017-02-28,2016-10,1.3,ec322,month end
+conf_cons,2017-02-28,2016-11,-66.9,ec322,month end
+conf_constr,2017-02-28,2016-11,-53.8,ec322,month end
+conf_ind,2017-02-28,2016-11,-7.8,ec322,month end
+conf_retail,2017-02-28,2016-11,10.9,ec322,month end
+conf_serv,2017-02-28,2016-11,3.5,ec322,month end
+conf_cons,2017-02-28,2016-12,-64.4,ec322,month end
+conf_constr,2017-02-28,2016-12,-44.0,ec322,month end
+conf_ind,2017-02-28,2016-12,-5.7,ec322,month end
+conf_retail,2017-02-28,2016-12,9.8,ec322,month end
+conf_serv,2017-02-28,2016-12,-3.1,ec322,month end
+conf_cons,2017-02-28,2017-01,-67.8,ec322,month end
+conf_constr,2017-02-28,2017-01,-45.3,ec322,month end
+conf_ind,2017-02-28,2017-01,-5.0,ec322,month end
+conf_retail,2017-02-28,2017-01,12.9,ec322,month end
+conf_serv,2017-02-28,2017-01,-3.2,ec322,month end
+conf_cons,2017-02-28,2017-02,-73.3,ec322,month end
+conf_constr,2017-02-28,2017-02,-59.7,ec322,month end
+conf_ind,2017-02-28,2017-02,-5.1,ec322,month end
+conf_retail,2017-02-28,2017-02,1.9,ec322,month end
+conf_serv,2017-02-28,2017-02,1.9,ec322,month end
+veh_pcars_new,2017-03-08,2015-02,4892.0,car2017-02,printed
+veh_pcars_new,2017-03-08,2016-02,3305.0,car2017-02,printed
+veh_pcars_new,2017-03-08,2017-02,5189.0,car2017-02,printed
+ergani_balance,2017-03-21,2016-01,-9954.0,2021_02_ERGANH_2017-01.pdf,49 days
+ergani_balance,2017-03-21,2017-01,-29817.0,2021_02_ERGANH_2017-01.pdf,49 days
+veh_pcars_new,2017-04-10,2015-03,6523.0,car2017-03,printed
+veh_pcars_new,2017-04-10,2016-03,6305.0,car2017-03,printed
+veh_pcars_new,2017-04-10,2017-03,9435.0,car2017-03,printed
+ergani_balance,2017-04-18,2016-02,14437.0,2021_02_ERGANH_2017-02.pdf,49 days
+ergani_balance,2017-04-18,2017-02,24938.0,2021_02_ERGANH_2017-02.pdf,49 days
+conf_cons,2017-04-30,2016-05,-71.9,ec316,month end
+conf_constr,2017-04-30,2016-05,-39.0,ec316,month end
+conf_ind,2017-04-30,2016-05,-11.6,ec316,month end
+conf_retail,2017-04-30,2016-05,5.1,ec316,month end
+conf_serv,2017-04-30,2016-05,-11.4,ec316,month end
+conf_cons,2017-04-30,2016-06,-68.0,ec316,month end
+conf_constr,2017-04-30,2016-06,-39.8,ec316,month end
+conf_ind,2017-04-30,2016-06,-9.1,ec316,month end
+conf_retail,2017-04-30,2016-06,4.7,ec316,month end
+conf_serv,2017-04-30,2016-06,-17.5,ec316,month end
+conf_cons,2017-04-30,2016-07,-69.2,ec316,month end
+conf_constr,2017-04-30,2016-07,-55.6,ec316,month end
+conf_ind,2017-04-30,2016-07,-7.3,ec316,month end
+conf_retail,2017-04-30,2016-07,8.2,ec316,month end
+conf_serv,2017-04-30,2016-07,-8.3,ec316,month end
+conf_cons,2017-04-30,2016-08,-70.1,ec316,month end
+conf_constr,2017-04-30,2016-08,-52.5,ec316,month end
+conf_ind,2017-04-30,2016-08,-5.1,ec316,month end
+conf_retail,2017-04-30,2016-08,9.3,ec316,month end
+conf_serv,2017-04-30,2016-08,-4.0,ec316,month end
+conf_cons,2017-04-30,2016-09,-65.9,ec316,month end
+conf_constr,2017-04-30,2016-09,-59.5,ec316,month end
+conf_ind,2017-04-30,2016-09,-6.2,ec316,month end
+conf_retail,2017-04-30,2016-09,15.0,ec316,month end
+conf_serv,2017-04-30,2016-09,-6.9,ec316,month end
+conf_cons,2017-04-30,2016-10,-63.6,ec316,month end
+conf_constr,2017-04-30,2016-10,-67.1,ec316,month end
+conf_ind,2017-04-30,2016-10,-4.7,ec316,month end
+conf_retail,2017-04-30,2016-10,10.7,ec316,month end
+conf_serv,2017-04-30,2016-10,1.3,ec316,month end
+conf_cons,2017-04-30,2016-11,-66.9,ec316,month end
+conf_constr,2017-04-30,2016-11,-53.8,ec316,month end
+conf_ind,2017-04-30,2016-11,-7.8,ec316,month end
+conf_retail,2017-04-30,2016-11,10.9,ec316,month end
+conf_serv,2017-04-30,2016-11,3.5,ec316,month end
+conf_cons,2017-04-30,2016-12,-64.4,ec316,month end
+conf_constr,2017-04-30,2016-12,-44.0,ec316,month end
+conf_ind,2017-04-30,2016-12,-5.7,ec316,month end
+conf_retail,2017-04-30,2016-12,9.8,ec316,month end
+conf_serv,2017-04-30,2016-12,-3.1,ec316,month end
+conf_cons,2017-04-30,2017-01,-67.8,ec316,month end
+conf_constr,2017-04-30,2017-01,-45.3,ec316,month end
+conf_ind,2017-04-30,2017-01,-5.0,ec316,month end
+conf_retail,2017-04-30,2017-01,12.9,ec316,month end
+conf_serv,2017-04-30,2017-01,-3.2,ec316,month end
+conf_cons,2017-04-30,2017-02,-73.3,ec316,month end
+conf_constr,2017-04-30,2017-02,-59.7,ec316,month end
+conf_ind,2017-04-30,2017-02,-5.1,ec316,month end
+conf_retail,2017-04-30,2017-02,1.9,ec316,month end
+conf_serv,2017-04-30,2017-02,1.9,ec316,month end
+conf_cons,2017-04-30,2017-03,-74.4,ec316,month end
+conf_constr,2017-04-30,2017-03,-49.8,ec316,month end
+conf_ind,2017-04-30,2017-03,-6.7,ec316,month end
+conf_retail,2017-04-30,2017-03,2.7,ec316,month end
+conf_serv,2017-04-30,2017-03,6.6,ec316,month end
+conf_cons,2017-04-30,2017-04,-72.2,ec316,month end
+conf_constr,2017-04-30,2017-04,-53.5,ec316,month end
+conf_ind,2017-04-30,2017-04,-5.6,ec316,month end
+conf_retail,2017-04-30,2017-04,3.0,ec316,month end
+conf_serv,2017-04-30,2017-04,8.9,ec316,month end
+veh_pcars_new,2017-05-10,2015-04,7801.0,car2017-04,printed
+veh_pcars_new,2017-05-10,2016-04,9733.0,car2017-04,printed
+veh_pcars_new,2017-05-10,2017-04,8444.0,car2017-04,printed
+veh_pcars_new,2017-06-09,2015-05,9064.0,car2017-05,printed
+veh_pcars_new,2017-06-09,2016-05,13483.0,car2017-05,printed
+veh_pcars_new,2017-06-09,2017-05,10660.0,car2017-05,printed
+ergani_balance,2017-06-18,2016-04,90631.0,2021_02_ERGANH_2017-04.pdf,49 days
+ergani_balance,2017-06-18,2017-04,92132.0,2021_02_ERGANH_2017-04.pdf,49 days
+veh_pcars_new,2017-07-10,2015-06,8994.0,car2017-06,printed
+veh_pcars_new,2017-07-10,2016-06,8856.0,car2017-06,printed
+veh_pcars_new,2017-07-10,2017-06,10136.0,car2017-06,printed
+ergani_balance,2017-07-19,2016-05,76591.0,2021_02_ERGANH_2017-05.pdf,49 days
+ergani_balance,2017-07-19,2017-05,89534.0,2021_02_ERGANH_2017-05.pdf,49 days
+conf_cons,2017-07-31,2016-08,-70.1,ec307,month end
+conf_constr,2017-07-31,2016-08,-52.5,ec307,month end
+conf_ind,2017-07-31,2016-08,-5.1,ec307,month end
+conf_retail,2017-07-31,2016-08,9.3,ec307,month end
+conf_serv,2017-07-31,2016-08,-4.0,ec307,month end
+conf_cons,2017-07-31,2016-09,-65.9,ec307,month end
+conf_constr,2017-07-31,2016-09,-59.5,ec307,month end
+conf_ind,2017-07-31,2016-09,-6.2,ec307,month end
+conf_retail,2017-07-31,2016-09,15.0,ec307,month end
+conf_serv,2017-07-31,2016-09,-6.9,ec307,month end
+conf_cons,2017-07-31,2016-10,-63.6,ec307,month end
+conf_constr,2017-07-31,2016-10,-67.1,ec307,month end
+conf_ind,2017-07-31,2016-10,-4.7,ec307,month end
+conf_retail,2017-07-31,2016-10,10.7,ec307,month end
+conf_serv,2017-07-31,2016-10,1.3,ec307,month end
+conf_cons,2017-07-31,2016-11,-66.9,ec307,month end
+conf_constr,2017-07-31,2016-11,-53.8,ec307,month end
+conf_ind,2017-07-31,2016-11,-7.8,ec307,month end
+conf_retail,2017-07-31,2016-11,10.9,ec307,month end
+conf_serv,2017-07-31,2016-11,3.5,ec307,month end
+conf_cons,2017-07-31,2016-12,-64.4,ec307,month end
+conf_constr,2017-07-31,2016-12,-44.0,ec307,month end
+conf_ind,2017-07-31,2016-12,-5.7,ec307,month end
+conf_retail,2017-07-31,2016-12,9.8,ec307,month end
+conf_serv,2017-07-31,2016-12,-3.1,ec307,month end
+conf_cons,2017-07-31,2017-01,-67.8,ec307,month end
+conf_constr,2017-07-31,2017-01,-45.3,ec307,month end
+conf_ind,2017-07-31,2017-01,-5.0,ec307,month end
+conf_retail,2017-07-31,2017-01,12.9,ec307,month end
+conf_serv,2017-07-31,2017-01,-3.2,ec307,month end
+conf_cons,2017-07-31,2017-02,-73.3,ec307,month end
+conf_constr,2017-07-31,2017-02,-59.7,ec307,month end
+conf_ind,2017-07-31,2017-02,-5.1,ec307,month end
+conf_retail,2017-07-31,2017-02,1.9,ec307,month end
+conf_serv,2017-07-31,2017-02,1.9,ec307,month end
+conf_cons,2017-07-31,2017-03,-74.4,ec307,month end
+conf_constr,2017-07-31,2017-03,-49.8,ec307,month end
+conf_ind,2017-07-31,2017-03,-6.7,ec307,month end
+conf_retail,2017-07-31,2017-03,2.7,ec307,month end
+conf_serv,2017-07-31,2017-03,6.6,ec307,month end
+conf_cons,2017-07-31,2017-04,-72.2,ec307,month end
+conf_constr,2017-07-31,2017-04,-53.5,ec307,month end
+conf_ind,2017-07-31,2017-04,-5.6,ec307,month end
+conf_retail,2017-07-31,2017-04,3.0,ec307,month end
+conf_serv,2017-07-31,2017-04,8.9,ec307,month end
+conf_cons,2017-07-31,2017-05,-69.7,ec307,month end
+conf_constr,2017-07-31,2017-05,-67.4,ec307,month end
+conf_ind,2017-07-31,2017-05,-10.4,ec307,month end
+conf_retail,2017-07-31,2017-05,1.5,ec307,month end
+conf_serv,2017-07-31,2017-05,11.5,ec307,month end
+conf_cons,2017-07-31,2017-06,-68.8,ec307,month end
+conf_constr,2017-07-31,2017-06,-55.6,ec307,month end
+conf_ind,2017-07-31,2017-06,-7.3,ec307,month end
+conf_retail,2017-07-31,2017-06,-3.4,ec307,month end
+conf_serv,2017-07-31,2017-06,9.0,ec307,month end
+conf_cons,2017-07-31,2017-07,-61.5,ec307,month end
+conf_constr,2017-07-31,2017-07,-39.7,ec307,month end
+conf_ind,2017-07-31,2017-07,-2.7,ec307,month end
+conf_retail,2017-07-31,2017-07,-1.3,ec307,month end
+conf_serv,2017-07-31,2017-07,17.4,ec307,month end
+veh_pcars_new,2017-08-08,2015-07,5215.0,car2017-07,printed
+veh_pcars_new,2017-08-08,2016-07,7028.0,car2017-07,printed
+veh_pcars_new,2017-08-08,2017-07,8419.0,car2017-07,printed
+ergani_balance,2017-08-18,2016-06,33608.0,2021_02_ERGANH_2017-06.pdf,49 days
+ergani_balance,2017-08-18,2017-06,40599.0,2021_02_ERGANH_2017-06.pdf,49 days
+veh_pcars_new,2017-09-11,2015-08,4469.0,car2017-08,printed
+veh_pcars_new,2017-09-11,2016-08,4168.0,car2017-08,printed
+veh_pcars_new,2017-09-11,2017-08,5130.0,car2017-08,printed
+veh_pcars_new,2017-10-09,2015-09,5098.0,car2017-09,printed
+veh_pcars_new,2017-10-09,2016-09,4593.0,car2017-09,printed
+veh_pcars_new,2017-10-09,2017-09,5937.0,car2017-09,printed
+ergani_balance,2017-10-19,2016-08,-16128.0,2021_02_ERGANH_2017-08.pdf,49 days
+ergani_balance,2017-10-19,2017-08,-14402.0,2021_02_ERGANH_2017-08.pdf,49 days
+veh_pcars_new,2017-11-08,2015-10,4940.0,car2017-10,printed
+veh_pcars_new,2017-11-08,2016-10,4984.0,car2017-10,printed
+veh_pcars_new,2017-11-08,2017-10,6304.0,car2017-10,printed
+ergani_balance,2017-11-18,2016-09,7788.0,2021_02_ERGANH_2017-09.pdf,49 days
+ergani_balance,2017-11-18,2017-09,17128.0,2021_02_ERGANH_2017-09.pdf,49 days
+veh_pcars_new,2017-12-08,2015-11,5851.0,car2017-11,printed
+veh_pcars_new,2017-12-08,2016-11,5882.0,car2017-11,printed
+veh_pcars_new,2017-12-08,2017-11,6508.0,car2017-11,printed
+veh_pcars_new,2018-01-10,2015-12,6812.0,car2017-12,printed
+veh_pcars_new,2018-01-10,2016-12,4764.0,car2017-12,printed
+veh_pcars_new,2018-01-10,2017-12,5388.0,car2017-12,printed
+ergani_balance,2018-01-18,2016-11,-37667.0,2021_02_ERGANH_2017-11.pdf,49 days
+ergani_balance,2018-01-18,2017-11,-39221.0,2021_02_ERGANH_2017-11.pdf,49 days
+veh_pcars_new,2018-02-09,2016-01,5689.0,car2018-01,printed
+veh_pcars_new,2018-02-09,2017-01,6451.0,car2018-01,printed
+veh_pcars_new,2018-02-09,2018-01,8876.0,car2018-01,printed
+ergani_balance,2018-02-18,2016-12,11132.0,2021_02_ERGANH_2017-12.pdf,49 days
+ergani_balance,2018-02-18,2017-12,15315.0,2021_02_ERGANH_2017-12.pdf,49 days
+conf_cons,2018-02-28,2017-03,-74.4,ec286,month end
+conf_constr,2018-02-28,2017-03,-49.8,ec286,month end
+conf_ind,2018-02-28,2017-03,-6.7,ec286,month end
+conf_retail,2018-02-28,2017-03,2.7,ec286,month end
+conf_serv,2018-02-28,2017-03,6.6,ec286,month end
+conf_cons,2018-02-28,2017-04,-72.2,ec286,month end
+conf_constr,2018-02-28,2017-04,-53.5,ec286,month end
+conf_ind,2018-02-28,2017-04,-5.6,ec286,month end
+conf_retail,2018-02-28,2017-04,3.0,ec286,month end
+conf_serv,2018-02-28,2017-04,8.9,ec286,month end
+conf_cons,2018-02-28,2017-05,-69.7,ec286,month end
+conf_constr,2018-02-28,2017-05,-67.4,ec286,month end
+conf_ind,2018-02-28,2017-05,-10.4,ec286,month end
+conf_retail,2018-02-28,2017-05,1.5,ec286,month end
+conf_serv,2018-02-28,2017-05,11.5,ec286,month end
+conf_cons,2018-02-28,2017-06,-68.8,ec286,month end
+conf_constr,2018-02-28,2017-06,-55.6,ec286,month end
+conf_ind,2018-02-28,2017-06,-7.3,ec286,month end
+conf_retail,2018-02-28,2017-06,-3.4,ec286,month end
+conf_serv,2018-02-28,2017-06,9.0,ec286,month end
+conf_cons,2018-02-28,2017-07,-61.5,ec286,month end
+conf_constr,2018-02-28,2017-07,-39.7,ec286,month end
+conf_ind,2018-02-28,2017-07,-2.7,ec286,month end
+conf_retail,2018-02-28,2017-07,-1.3,ec286,month end
+conf_serv,2018-02-28,2017-07,17.4,ec286,month end
+conf_cons,2018-02-28,2017-08,-57.0,ec286,month end
+conf_constr,2018-02-28,2017-08,-49.2,ec286,month end
+conf_ind,2018-02-28,2017-08,-3.7,ec286,month end
+conf_retail,2018-02-28,2017-08,-3.6,ec286,month end
+conf_serv,2018-02-28,2017-08,22.9,ec286,month end
+conf_cons,2018-02-28,2017-09,-53.7,ec286,month end
+conf_constr,2018-02-28,2017-09,-36.9,ec286,month end
+conf_ind,2018-02-28,2017-09,-0.7,ec286,month end
+conf_retail,2018-02-28,2017-09,0.0,ec286,month end
+conf_serv,2018-02-28,2017-09,15.3,ec286,month end
+conf_cons,2018-02-28,2017-10,-54.0,ec286,month end
+conf_constr,2018-02-28,2017-10,-44.7,ec286,month end
+conf_ind,2018-02-28,2017-10,-4.7,ec286,month end
+conf_retail,2018-02-28,2017-10,2.0,ec286,month end
+conf_serv,2018-02-28,2017-10,14.4,ec286,month end
+conf_cons,2018-02-28,2017-11,-53.8,ec286,month end
+conf_constr,2018-02-28,2017-11,-59.3,ec286,month end
+conf_ind,2018-02-28,2017-11,-3.9,ec286,month end
+conf_retail,2018-02-28,2017-11,2.3,ec286,month end
+conf_serv,2018-02-28,2017-11,13.6,ec286,month end
+conf_cons,2018-02-28,2017-12,-50.3,ec286,month end
+conf_constr,2018-02-28,2017-12,-58.3,ec286,month end
+conf_ind,2018-02-28,2017-12,0.2,ec286,month end
+conf_retail,2018-02-28,2017-12,-0.4,ec286,month end
+conf_serv,2018-02-28,2017-12,13.4,ec286,month end
+conf_cons,2018-02-28,2018-01,-51.0,ec286,month end
+conf_constr,2018-02-28,2018-01,-50.4,ec286,month end
+conf_ind,2018-02-28,2018-01,1.2,ec286,month end
+conf_retail,2018-02-28,2018-01,1.8,ec286,month end
+conf_serv,2018-02-28,2018-01,8.9,ec286,month end
+conf_cons,2018-02-28,2018-02,-53.0,ec286,month end
+conf_constr,2018-02-28,2018-02,-45.1,ec286,month end
+conf_ind,2018-02-28,2018-02,4.2,ec286,month end
+conf_retail,2018-02-28,2018-02,2.8,ec286,month end
+conf_serv,2018-02-28,2018-02,18.9,ec286,month end
+veh_pcars_new,2018-03-09,2016-02,3305.0,car2018-02,printed
+veh_pcars_new,2018-03-09,2017-02,5189.0,car2018-02,printed
+veh_pcars_new,2018-03-09,2018-02,6833.0,car2018-02,printed
+ergani_balance,2018-03-21,2017-01,-29817.0,2021_02_1.ΕΡΓΑΝΗ-ΙΑΝΟΥΑΡΙΟΣ-2018.pdf,49 days
+ergani_balance,2018-03-21,2018-01,-16542.0,2021_02_1.ΕΡΓΑΝΗ-ΙΑΝΟΥΑΡΙΟΣ-2018.pdf,49 days
+conf_cons,2018-03-31,2017-04,-72.2,ec283,month end
+conf_constr,2018-03-31,2017-04,-53.5,ec283,month end
+conf_ind,2018-03-31,2017-04,-5.6,ec283,month end
+conf_retail,2018-03-31,2017-04,3.0,ec283,month end
+conf_serv,2018-03-31,2017-04,8.9,ec283,month end
+conf_cons,2018-03-31,2017-05,-69.7,ec283,month end
+conf_constr,2018-03-31,2017-05,-67.4,ec283,month end
+conf_ind,2018-03-31,2017-05,-10.4,ec283,month end
+conf_retail,2018-03-31,2017-05,1.5,ec283,month end
+conf_serv,2018-03-31,2017-05,11.5,ec283,month end
+conf_cons,2018-03-31,2017-06,-68.8,ec283,month end
+conf_constr,2018-03-31,2017-06,-55.6,ec283,month end
+conf_ind,2018-03-31,2017-06,-7.3,ec283,month end
+conf_retail,2018-03-31,2017-06,-3.4,ec283,month end
+conf_serv,2018-03-31,2017-06,9.0,ec283,month end
+conf_cons,2018-03-31,2017-07,-61.5,ec283,month end
+conf_constr,2018-03-31,2017-07,-39.7,ec283,month end
+conf_ind,2018-03-31,2017-07,-2.7,ec283,month end
+conf_retail,2018-03-31,2017-07,-1.3,ec283,month end
+conf_serv,2018-03-31,2017-07,17.4,ec283,month end
+conf_cons,2018-03-31,2017-08,-57.0,ec283,month end
+conf_constr,2018-03-31,2017-08,-49.2,ec283,month end
+conf_ind,2018-03-31,2017-08,-3.7,ec283,month end
+conf_retail,2018-03-31,2017-08,-3.6,ec283,month end
+conf_serv,2018-03-31,2017-08,22.9,ec283,month end
+conf_cons,2018-03-31,2017-09,-53.7,ec283,month end
+conf_constr,2018-03-31,2017-09,-36.9,ec283,month end
+conf_ind,2018-03-31,2017-09,-0.7,ec283,month end
+conf_retail,2018-03-31,2017-09,0.0,ec283,month end
+conf_serv,2018-03-31,2017-09,15.3,ec283,month end
+conf_cons,2018-03-31,2017-10,-54.0,ec283,month end
+conf_constr,2018-03-31,2017-10,-44.7,ec283,month end
+conf_ind,2018-03-31,2017-10,-4.7,ec283,month end
+conf_retail,2018-03-31,2017-10,2.0,ec283,month end
+conf_serv,2018-03-31,2017-10,14.4,ec283,month end
+conf_cons,2018-03-31,2017-11,-53.8,ec283,month end
+conf_constr,2018-03-31,2017-11,-59.3,ec283,month end
+conf_ind,2018-03-31,2017-11,-3.9,ec283,month end
+conf_retail,2018-03-31,2017-11,2.3,ec283,month end
+conf_serv,2018-03-31,2017-11,13.6,ec283,month end
+conf_cons,2018-03-31,2017-12,-50.3,ec283,month end
+conf_constr,2018-03-31,2017-12,-58.3,ec283,month end
+conf_ind,2018-03-31,2017-12,0.2,ec283,month end
+conf_retail,2018-03-31,2017-12,-0.4,ec283,month end
+conf_serv,2018-03-31,2017-12,13.4,ec283,month end
+conf_cons,2018-03-31,2018-01,-51.0,ec283,month end
+conf_constr,2018-03-31,2018-01,-50.4,ec283,month end
+conf_ind,2018-03-31,2018-01,1.2,ec283,month end
+conf_retail,2018-03-31,2018-01,1.8,ec283,month end
+conf_serv,2018-03-31,2018-01,8.9,ec283,month end
+conf_cons,2018-03-31,2018-02,-53.0,ec283,month end
+conf_constr,2018-03-31,2018-02,-45.1,ec283,month end
+conf_ind,2018-03-31,2018-02,4.2,ec283,month end
+conf_retail,2018-03-31,2018-02,2.8,ec283,month end
+conf_serv,2018-03-31,2018-02,18.9,ec283,month end
+conf_cons,2018-03-31,2018-03,-52.8,ec283,month end
+conf_constr,2018-03-31,2018-03,-55.0,ec283,month end
+conf_ind,2018-03-31,2018-03,-3.3,ec283,month end
+conf_retail,2018-03-31,2018-03,2.2,ec283,month end
+conf_serv,2018-03-31,2018-03,17.7,ec283,month end
+veh_pcars_new,2018-04-13,2016-03,6305.0,car2018-03,printed
+veh_pcars_new,2018-04-13,2017-03,9435.0,car2018-03,printed
+veh_pcars_new,2018-04-13,2018-03,11049.0,car2018-03,printed
+ergani_balance,2018-04-18,2017-02,24938.0,2021_02_ERGANH_2018-02.pdf,49 days
+ergani_balance,2018-04-18,2018-02,16628.0,2021_02_ERGANH_2018-02.pdf,49 days
+conf_cons,2018-04-30,2017-05,-69.7,ec280,month end
+conf_constr,2018-04-30,2017-05,-67.4,ec280,month end
+conf_ind,2018-04-30,2017-05,-10.4,ec280,month end
+conf_retail,2018-04-30,2017-05,1.5,ec280,month end
+conf_serv,2018-04-30,2017-05,11.5,ec280,month end
+conf_cons,2018-04-30,2017-06,-68.8,ec280,month end
+conf_constr,2018-04-30,2017-06,-55.6,ec280,month end
+conf_ind,2018-04-30,2017-06,-7.3,ec280,month end
+conf_retail,2018-04-30,2017-06,-3.4,ec280,month end
+conf_serv,2018-04-30,2017-06,9.0,ec280,month end
+conf_cons,2018-04-30,2017-07,-61.5,ec280,month end
+conf_constr,2018-04-30,2017-07,-39.7,ec280,month end
+conf_ind,2018-04-30,2017-07,-2.7,ec280,month end
+conf_retail,2018-04-30,2017-07,-1.3,ec280,month end
+conf_serv,2018-04-30,2017-07,17.4,ec280,month end
+conf_cons,2018-04-30,2017-08,-57.0,ec280,month end
+conf_constr,2018-04-30,2017-08,-49.2,ec280,month end
+conf_ind,2018-04-30,2017-08,-3.7,ec280,month end
+conf_retail,2018-04-30,2017-08,-3.6,ec280,month end
+conf_serv,2018-04-30,2017-08,22.9,ec280,month end
+conf_cons,2018-04-30,2017-09,-53.7,ec280,month end
+conf_constr,2018-04-30,2017-09,-36.9,ec280,month end
+conf_ind,2018-04-30,2017-09,-0.7,ec280,month end
+conf_retail,2018-04-30,2017-09,0.0,ec280,month end
+conf_serv,2018-04-30,2017-09,15.3,ec280,month end
+conf_cons,2018-04-30,2017-10,-54.0,ec280,month end
+conf_constr,2018-04-30,2017-10,-44.7,ec280,month end
+conf_ind,2018-04-30,2017-10,-4.7,ec280,month end
+conf_retail,2018-04-30,2017-10,2.0,ec280,month end
+conf_serv,2018-04-30,2017-10,14.4,ec280,month end
+conf_cons,2018-04-30,2017-11,-53.8,ec280,month end
+conf_constr,2018-04-30,2017-11,-59.3,ec280,month end
+conf_ind,2018-04-30,2017-11,-3.9,ec280,month end
+conf_retail,2018-04-30,2017-11,2.3,ec280,month end
+conf_serv,2018-04-30,2017-11,13.6,ec280,month end
+conf_cons,2018-04-30,2017-12,-50.3,ec280,month end
+conf_constr,2018-04-30,2017-12,-58.3,ec280,month end
+conf_ind,2018-04-30,2017-12,0.2,ec280,month end
+conf_retail,2018-04-30,2017-12,-0.4,ec280,month end
+conf_serv,2018-04-30,2017-12,13.4,ec280,month end
+conf_cons,2018-04-30,2018-01,-51.0,ec280,month end
+conf_constr,2018-04-30,2018-01,-50.4,ec280,month end
+conf_ind,2018-04-30,2018-01,1.2,ec280,month end
+conf_retail,2018-04-30,2018-01,1.8,ec280,month end
+conf_serv,2018-04-30,2018-01,8.9,ec280,month end
+conf_cons,2018-04-30,2018-02,-53.0,ec280,month end
+conf_constr,2018-04-30,2018-02,-45.1,ec280,month end
+conf_ind,2018-04-30,2018-02,4.2,ec280,month end
+conf_retail,2018-04-30,2018-02,2.8,ec280,month end
+conf_serv,2018-04-30,2018-02,18.9,ec280,month end
+conf_cons,2018-04-30,2018-03,-52.8,ec280,month end
+conf_constr,2018-04-30,2018-03,-55.0,ec280,month end
+conf_ind,2018-04-30,2018-03,-3.3,ec280,month end
+conf_retail,2018-04-30,2018-03,2.2,ec280,month end
+conf_serv,2018-04-30,2018-03,17.7,ec280,month end
+conf_cons,2018-04-30,2018-04,-48.8,ec280,month end
+conf_constr,2018-04-30,2018-04,-54.7,ec280,month end
+conf_ind,2018-04-30,2018-04,-1.2,ec280,month end
+conf_retail,2018-04-30,2018-04,10.4,ec280,month end
+conf_serv,2018-04-30,2018-04,23.6,ec280,month end
+veh_pcars_new,2018-05-10,2016-04,9733.0,car2018-04,printed
+veh_pcars_new,2018-05-10,2017-04,8444.0,car2018-04,printed
+veh_pcars_new,2018-05-10,2018-04,10494.0,car2018-04,printed
+ergani_balance,2018-05-19,2017-03,38517.0,2021_02_3.ΕΡΓΑΝΗ-ΜΑΡΤΙΟΣ-2018.pdf,49 days
+ergani_balance,2018-05-19,2018-03,55494.0,2021_02_3.ΕΡΓΑΝΗ-ΜΑΡΤΙΟΣ-2018.pdf,49 days
+veh_pcars_new,2018-06-11,2016-05,13483.0,car2018-05,printed
+veh_pcars_new,2018-06-11,2017-05,10660.0,car2018-05,printed
+veh_pcars_new,2018-06-11,2018-05,12459.0,car2018-05,printed
+ergani_balance,2018-06-18,2017-04,92132.0,2021_02_ERGANH_2018-04.pdf,49 days
+ergani_balance,2018-06-18,2018-04,100246.0,2021_02_ERGANH_2018-04.pdf,49 days
+veh_pcars_new,2018-07-10,2016-06,8856.0,car2018-06,printed
+veh_pcars_new,2018-07-10,2017-06,10136.0,car2018-06,printed
+veh_pcars_new,2018-07-10,2018-06,12566.0,car2018-06,printed
+ergani_balance,2018-07-19,2017-05,89534.0,2021_02_5.ΕΡΓΑΝΗ-ΜΑΪΟΣ-2018.pdf,49 days
+ergani_balance,2018-07-19,2018-05,108725.0,2021_02_5.ΕΡΓΑΝΗ-ΜΑΪΟΣ-2018.pdf,49 days
+veh_pcars_new,2018-08-09,2016-07,7028.0,car2018-07,printed
+veh_pcars_new,2018-08-09,2017-07,8419.0,car2018-07,printed
+veh_pcars_new,2018-08-09,2018-07,9119.0,car2018-07,printed
+ergani_balance,2018-08-18,2017-06,40599.0,2021_02_6.ΕΡΓΑΝΗ-ΙΟΥΝΙΟΣ-2018.pdf,49 days
+ergani_balance,2018-08-18,2018-06,33620.0,2021_02_6.ΕΡΓΑΝΗ-ΙΟΥΝΙΟΣ-2018.pdf,49 days
+conf_cons,2018-08-31,2017-09,-53.7,ec268,month end
+conf_constr,2018-08-31,2017-09,-36.9,ec268,month end
+conf_ind,2018-08-31,2017-09,-0.7,ec268,month end
+conf_retail,2018-08-31,2017-09,0.0,ec268,month end
+conf_serv,2018-08-31,2017-09,15.3,ec268,month end
+conf_cons,2018-08-31,2017-10,-54.0,ec268,month end
+conf_constr,2018-08-31,2017-10,-44.7,ec268,month end
+conf_ind,2018-08-31,2017-10,-4.7,ec268,month end
+conf_retail,2018-08-31,2017-10,2.0,ec268,month end
+conf_serv,2018-08-31,2017-10,14.4,ec268,month end
+conf_cons,2018-08-31,2017-11,-53.8,ec268,month end
+conf_constr,2018-08-31,2017-11,-59.3,ec268,month end
+conf_ind,2018-08-31,2017-11,-3.9,ec268,month end
+conf_retail,2018-08-31,2017-11,2.3,ec268,month end
+conf_serv,2018-08-31,2017-11,13.6,ec268,month end
+conf_cons,2018-08-31,2017-12,-50.3,ec268,month end
+conf_constr,2018-08-31,2017-12,-58.3,ec268,month end
+conf_ind,2018-08-31,2017-12,0.2,ec268,month end
+conf_retail,2018-08-31,2017-12,-0.4,ec268,month end
+conf_serv,2018-08-31,2017-12,13.4,ec268,month end
+conf_cons,2018-08-31,2018-01,-51.0,ec268,month end
+conf_constr,2018-08-31,2018-01,-50.4,ec268,month end
+conf_ind,2018-08-31,2018-01,1.2,ec268,month end
+conf_retail,2018-08-31,2018-01,1.8,ec268,month end
+conf_serv,2018-08-31,2018-01,8.9,ec268,month end
+conf_cons,2018-08-31,2018-02,-53.0,ec268,month end
+conf_constr,2018-08-31,2018-02,-45.1,ec268,month end
+conf_ind,2018-08-31,2018-02,4.2,ec268,month end
+conf_retail,2018-08-31,2018-02,2.8,ec268,month end
+conf_serv,2018-08-31,2018-02,18.9,ec268,month end
+conf_cons,2018-08-31,2018-03,-52.8,ec268,month end
+conf_constr,2018-08-31,2018-03,-55.0,ec268,month end
+conf_ind,2018-08-31,2018-03,-3.3,ec268,month end
+conf_retail,2018-08-31,2018-03,2.2,ec268,month end
+conf_serv,2018-08-31,2018-03,17.7,ec268,month end
+conf_cons,2018-08-31,2018-04,-48.8,ec268,month end
+conf_constr,2018-08-31,2018-04,-54.7,ec268,month end
+conf_ind,2018-08-31,2018-04,-1.2,ec268,month end
+conf_retail,2018-08-31,2018-04,10.4,ec268,month end
+conf_serv,2018-08-31,2018-04,23.6,ec268,month end
+conf_cons,2018-08-31,2018-05,-51.0,ec268,month end
+conf_constr,2018-08-31,2018-05,-39.0,ec268,month end
+conf_ind,2018-08-31,2018-05,-1.5,ec268,month end
+conf_retail,2018-08-31,2018-05,6.4,ec268,month end
+conf_serv,2018-08-31,2018-05,25.1,ec268,month end
+conf_cons,2018-08-31,2018-06,-52.4,ec268,month end
+conf_constr,2018-08-31,2018-06,-47.8,ec268,month end
+conf_ind,2018-08-31,2018-06,-1.6,ec268,month end
+conf_retail,2018-08-31,2018-06,2.6,ec268,month end
+conf_serv,2018-08-31,2018-06,21.0,ec268,month end
+conf_cons,2018-08-31,2018-07,-49.9,ec268,month end
+conf_constr,2018-08-31,2018-07,-45.8,ec268,month end
+conf_ind,2018-08-31,2018-07,5.4,ec268,month end
+conf_retail,2018-08-31,2018-07,14.9,ec268,month end
+conf_serv,2018-08-31,2018-07,15.9,ec268,month end
+conf_cons,2018-08-31,2018-08,-47.8,ec268,month end
+conf_constr,2018-08-31,2018-08,-45.1,ec268,month end
+conf_ind,2018-08-31,2018-08,6.3,ec268,month end
+conf_retail,2018-08-31,2018-08,19.7,ec268,month end
+conf_serv,2018-08-31,2018-08,11.9,ec268,month end
+veh_pcars_new,2018-09-11,2016-08,4168.0,car2018-08,printed
+veh_pcars_new,2018-09-11,2017-08,5130.0,car2018-08,printed
+veh_pcars_new,2018-09-11,2018-08,7681.0,car2018-08,printed
+ergani_balance,2018-09-18,2017-07,7242.0,2021_02_7.ΕΡΓΑΝΗ-ΙΟΥΛΙΟΣ-2018.pdf,49 days
+ergani_balance,2018-09-18,2018-07,-8610.0,2021_02_7.ΕΡΓΑΝΗ-ΙΟΥΛΙΟΣ-2018.pdf,49 days
+veh_pcars_new,2018-10-09,2016-09,4593.0,car2018-09,printed
+veh_pcars_new,2018-10-09,2017-09,5937.0,car2018-09,printed
+veh_pcars_new,2018-10-09,2018-09,4914.0,car2018-09,printed
+ergani_balance,2018-10-19,2017-08,-14402.0,2021_02_ERGANH_2018-08.pdf,49 days
+ergani_balance,2018-10-19,2018-08,-7748.0,2021_02_ERGANH_2018-08.pdf,49 days
+veh_pcars_new,2018-11-09,2016-10,4984.0,car2018-10,printed
+veh_pcars_new,2018-11-09,2017-10,6304.0,car2018-10,printed
+veh_pcars_new,2018-11-09,2018-10,7115.0,car2018-10,printed
+ergani_balance,2018-11-18,2017-09,17128.0,2021_02_9.ΕΡΓΑΝΗ-ΣΕΠΤΕΜΒΡΙΟΣ-2018.pdf,49 days
+ergani_balance,2018-11-18,2018-09,6556.0,2021_02_9.ΕΡΓΑΝΗ-ΣΕΠΤΕΜΒΡΙΟΣ-2018.pdf,49 days
+conf_cons,2018-11-30,2017-12,-50.3,ec259,month end
+conf_constr,2018-11-30,2017-12,-58.3,ec259,month end
+conf_ind,2018-11-30,2017-12,0.2,ec259,month end
+conf_retail,2018-11-30,2017-12,-0.4,ec259,month end
+conf_serv,2018-11-30,2017-12,13.4,ec259,month end
+conf_cons,2018-11-30,2018-01,-51.0,ec259,month end
+conf_constr,2018-11-30,2018-01,-50.4,ec259,month end
+conf_ind,2018-11-30,2018-01,1.2,ec259,month end
+conf_retail,2018-11-30,2018-01,1.8,ec259,month end
+conf_serv,2018-11-30,2018-01,8.9,ec259,month end
+conf_cons,2018-11-30,2018-02,-53.0,ec259,month end
+conf_constr,2018-11-30,2018-02,-45.1,ec259,month end
+conf_ind,2018-11-30,2018-02,4.2,ec259,month end
+conf_retail,2018-11-30,2018-02,2.8,ec259,month end
+conf_serv,2018-11-30,2018-02,18.9,ec259,month end
+conf_cons,2018-11-30,2018-03,-52.8,ec259,month end
+conf_constr,2018-11-30,2018-03,-55.0,ec259,month end
+conf_ind,2018-11-30,2018-03,-3.3,ec259,month end
+conf_retail,2018-11-30,2018-03,2.2,ec259,month end
+conf_serv,2018-11-30,2018-03,17.7,ec259,month end
+conf_cons,2018-11-30,2018-04,-48.8,ec259,month end
+conf_constr,2018-11-30,2018-04,-54.7,ec259,month end
+conf_ind,2018-11-30,2018-04,-1.2,ec259,month end
+conf_retail,2018-11-30,2018-04,10.4,ec259,month end
+conf_serv,2018-11-30,2018-04,23.6,ec259,month end
+conf_cons,2018-11-30,2018-05,-51.0,ec259,month end
+conf_constr,2018-11-30,2018-05,-39.0,ec259,month end
+conf_ind,2018-11-30,2018-05,-1.5,ec259,month end
+conf_retail,2018-11-30,2018-05,6.4,ec259,month end
+conf_serv,2018-11-30,2018-05,25.1,ec259,month end
+conf_cons,2018-11-30,2018-06,-52.4,ec259,month end
+conf_constr,2018-11-30,2018-06,-47.8,ec259,month end
+conf_ind,2018-11-30,2018-06,-1.6,ec259,month end
+conf_retail,2018-11-30,2018-06,2.6,ec259,month end
+conf_serv,2018-11-30,2018-06,21.0,ec259,month end
+conf_cons,2018-11-30,2018-07,-49.9,ec259,month end
+conf_constr,2018-11-30,2018-07,-45.8,ec259,month end
+conf_ind,2018-11-30,2018-07,5.4,ec259,month end
+conf_retail,2018-11-30,2018-07,14.9,ec259,month end
+conf_serv,2018-11-30,2018-07,15.9,ec259,month end
+conf_cons,2018-11-30,2018-08,-47.8,ec259,month end
+conf_constr,2018-11-30,2018-08,-45.1,ec259,month end
+conf_ind,2018-11-30,2018-08,6.3,ec259,month end
+conf_retail,2018-11-30,2018-08,19.7,ec259,month end
+conf_serv,2018-11-30,2018-08,11.9,ec259,month end
+conf_cons,2018-11-30,2018-09,-44.9,ec259,month end
+conf_constr,2018-11-30,2018-09,-54.5,ec259,month end
+conf_ind,2018-11-30,2018-09,0.3,ec259,month end
+conf_retail,2018-11-30,2018-09,21.0,ec259,month end
+conf_serv,2018-11-30,2018-09,10.5,ec259,month end
+conf_cons,2018-11-30,2018-10,-38.3,ec259,month end
+conf_constr,2018-11-30,2018-10,-51.4,ec259,month end
+conf_ind,2018-11-30,2018-10,-3.4,ec259,month end
+conf_retail,2018-11-30,2018-10,16.4,ec259,month end
+conf_serv,2018-11-30,2018-10,10.7,ec259,month end
+conf_cons,2018-11-30,2018-11,-35.8,ec259,month end
+conf_constr,2018-11-30,2018-11,-43.1,ec259,month end
+conf_ind,2018-11-30,2018-11,-3.2,ec259,month end
+conf_retail,2018-11-30,2018-11,10.0,ec259,month end
+conf_serv,2018-11-30,2018-11,11.1,ec259,month end
+veh_pcars_new,2018-12-11,2016-11,5882.0,car2018-11,printed
+veh_pcars_new,2018-12-11,2017-11,6508.0,car2018-11,printed
+veh_pcars_new,2018-12-11,2018-11,6884.0,car2018-11,printed
+ergani_balance,2018-12-19,2017-10,-98420.0,2021_02_10.ΕΡΓΑΝΗ-ΟΚΤΩΒΡΙΟΣ-2018.pdf,49 days
+ergani_balance,2018-12-19,2018-10,-120087.0,2021_02_10.ΕΡΓΑΝΗ-ΟΚΤΩΒΡΙΟΣ-2018.pdf,49 days
+veh_pcars_new,2019-01-10,2016-12,4764.0,car2018-12,printed
+veh_pcars_new,2019-01-10,2017-12,5388.0,car2018-12,printed
+veh_pcars_new,2019-01-10,2018-12,5337.0,car2018-12,printed
+ergani_balance,2019-01-18,2017-11,-39221.0,2021_02_11.ΕΡΓΑΝΗ-ΝΟΕΜΒΡΙΟΣ-2018.pdf,49 days
+ergani_balance,2019-01-18,2018-11,-33249.0,2021_02_11.ΕΡΓΑΝΗ-ΝΟΕΜΒΡΙΟΣ-2018.pdf,49 days
+veh_pcars_new,2019-02-08,2017-01,6451.0,car2019-01,printed
+veh_pcars_new,2019-02-08,2018-01,8876.0,car2019-01,printed
+veh_pcars_new,2019-02-08,2019-01,9198.0,car2019-01,printed
+ergani_balance,2019-02-18,2017-12,15315.0,2021_02_12.ΕΡΓΑΝΗ-ΔΕΚΕΜΒΡΙΟΣ-2018.pdf,49 days
+ergani_balance,2019-02-18,2018-12,5970.0,2021_02_12.ΕΡΓΑΝΗ-ΔΕΚΕΜΒΡΙΟΣ-2018.pdf,49 days
+veh_pcars_new,2019-03-12,2017-02,5189.0,car2019-02,printed
+veh_pcars_new,2019-03-12,2018-02,6833.0,car2019-02,printed
+veh_pcars_new,2019-03-12,2019-02,7553.0,car2019-02,printed
+ergani_balance,2019-03-21,2018-01,-16542.0,2021_02_1.ΕΡΓΑΝΗ-ΙΑΝΟΥΑΡΙΟΣ-2019.pdf,49 days
+ergani_balance,2019-03-21,2019-01,-22333.0,2021_02_1.ΕΡΓΑΝΗ-ΙΑΝΟΥΑΡΙΟΣ-2019.pdf,49 days
+veh_pcars_new,2019-04-09,2017-03,9435.0,car2019-03,printed
+veh_pcars_new,2019-04-09,2018-03,11044.0,car2019-03,printed
+veh_pcars_new,2019-04-09,2019-03,9517.0,car2019-03,printed
+ergani_balance,2019-04-18,2018-02,16628.0,2021_02_2.ΕΡΓΑΝΗ-ΦΕΒΡΟΥΑΡΙΟΣ-2019.pdf,49 days
+ergani_balance,2019-04-18,2019-02,27840.0,2021_02_2.ΕΡΓΑΝΗ-ΦΕΒΡΟΥΑΡΙΟΣ-2019.pdf,49 days
+veh_pcars_new,2019-05-10,2017-04,8444.0,car2019-04,printed
+veh_pcars_new,2019-05-10,2018-04,10494.0,car2019-04,printed
+veh_pcars_new,2019-05-10,2019-04,12294.0,car2019-04,printed
+ergani_balance,2019-05-19,2018-03,55494.0,2021_02_3.ΕΡΓΑΝΗ-ΜΑΡΤΙΟΣ-2019.pdf,49 days
+ergani_balance,2019-05-19,2019-03,43373.0,2021_02_3.ΕΡΓΑΝΗ-ΜΑΡΤΙΟΣ-2019.pdf,49 days
+veh_pcars_new,2019-06-11,2017-05,10660.0,car2019-05,printed
+veh_pcars_new,2019-06-11,2018-05,12459.0,car2019-05,printed
+veh_pcars_new,2019-06-11,2019-05,13828.0,car2019-05,printed
+ergani_balance,2019-06-18,2018-04,100246.0,2021_02_4.ΕΡΓΑΝΗ-ΑΠΡΙΛΙΟΣ-2019.pdf,49 days
+ergani_balance,2019-06-18,2019-04,110895.0,2021_02_4.ΕΡΓΑΝΗ-ΑΠΡΙΛΙΟΣ-2019.pdf,49 days
+veh_pcars_new,2019-07-09,2017-06,10136.0,car2019-06,printed
+veh_pcars_new,2019-07-09,2018-06,12566.0,car2019-06,printed
+veh_pcars_new,2019-07-09,2019-06,13131.0,car2019-06,printed
+ergani_balance,2019-07-19,2018-05,108725.0,2021_02_5.ΕΡΓΑΝΗ-ΜΑΪΟΣ-2019.pdf,49 days
+ergani_balance,2019-07-19,2019-05,105284.0,2021_02_5.ΕΡΓΑΝΗ-ΜΑΪΟΣ-2019.pdf,49 days
+conf_cons,2019-07-31,2018-08,-45.0,ec235,month end
+conf_constr,2019-07-31,2018-08,-45.1,ec235,month end
+conf_ind,2019-07-31,2018-08,6.3,ec235,month end
+conf_retail,2019-07-31,2018-08,19.7,ec235,month end
+conf_serv,2019-07-31,2018-08,11.9,ec235,month end
+conf_cons,2019-07-31,2018-09,-42.7,ec235,month end
+conf_constr,2019-07-31,2018-09,-54.5,ec235,month end
+conf_ind,2019-07-31,2018-09,0.3,ec235,month end
+conf_retail,2019-07-31,2018-09,21.0,ec235,month end
+conf_serv,2019-07-31,2018-09,10.5,ec235,month end
+conf_cons,2019-07-31,2018-10,-34.1,ec235,month end
+conf_constr,2019-07-31,2018-10,-51.4,ec235,month end
+conf_ind,2019-07-31,2018-10,-3.4,ec235,month end
+conf_retail,2019-07-31,2018-10,16.4,ec235,month end
+conf_serv,2019-07-31,2018-10,10.7,ec235,month end
+conf_cons,2019-07-31,2018-11,-32.7,ec235,month end
+conf_constr,2019-07-31,2018-11,-43.1,ec235,month end
+conf_ind,2019-07-31,2018-11,-3.2,ec235,month end
+conf_retail,2019-07-31,2018-11,10.0,ec235,month end
+conf_serv,2019-07-31,2018-11,11.1,ec235,month end
+conf_cons,2019-07-31,2018-12,-31.0,ec235,month end
+conf_constr,2019-07-31,2018-12,-53.1,ec235,month end
+conf_ind,2019-07-31,2018-12,-5.0,ec235,month end
+conf_retail,2019-07-31,2018-12,18.4,ec235,month end
+conf_serv,2019-07-31,2018-12,11.4,ec235,month end
+conf_cons,2019-07-31,2019-01,-28.3,ec235,month end
+conf_constr,2019-07-31,2019-01,-51.3,ec235,month end
+conf_ind,2019-07-31,2019-01,-4.6,ec235,month end
+conf_retail,2019-07-31,2019-01,23.0,ec235,month end
+conf_serv,2019-07-31,2019-01,-1.6,ec235,month end
+conf_cons,2019-07-31,2019-02,-33.3,ec235,month end
+conf_constr,2019-07-31,2019-02,-61.3,ec235,month end
+conf_ind,2019-07-31,2019-02,-1.2,ec235,month end
+conf_retail,2019-07-31,2019-02,13.3,ec235,month end
+conf_serv,2019-07-31,2019-02,6.1,ec235,month end
+conf_cons,2019-07-31,2019-03,-31.6,ec235,month end
+conf_constr,2019-07-31,2019-03,-48.0,ec235,month end
+conf_ind,2019-07-31,2019-03,-2.3,ec235,month end
+conf_retail,2019-07-31,2019-03,7.4,ec235,month end
+conf_serv,2019-07-31,2019-03,10.5,ec235,month end
+conf_cons,2019-07-31,2019-04,-30.9,ec235,month end
+conf_constr,2019-07-31,2019-04,-49.5,ec235,month end
+conf_ind,2019-07-31,2019-04,-0.9,ec235,month end
+conf_retail,2019-07-31,2019-04,1.4,ec235,month end
+conf_serv,2019-07-31,2019-04,5.6,ec235,month end
+conf_cons,2019-07-31,2019-05,-29.5,ec235,month end
+conf_constr,2019-07-31,2019-05,-53.6,ec235,month end
+conf_ind,2019-07-31,2019-05,-0.2,ec235,month end
+conf_retail,2019-07-31,2019-05,-0.7,ec235,month end
+conf_serv,2019-07-31,2019-05,7.3,ec235,month end
+conf_cons,2019-07-31,2019-06,-27.8,ec235,month end
+conf_constr,2019-07-31,2019-06,-55.5,ec235,month end
+conf_ind,2019-07-31,2019-06,-0.6,ec235,month end
+conf_retail,2019-07-31,2019-06,9.2,ec235,month end
+conf_serv,2019-07-31,2019-06,7.9,ec235,month end
+conf_cons,2019-07-31,2019-07,-20.2,ec235,month end
+conf_constr,2019-07-31,2019-07,-48.1,ec235,month end
+conf_ind,2019-07-31,2019-07,1.7,ec235,month end
+conf_retail,2019-07-31,2019-07,13.7,ec235,month end
+conf_serv,2019-07-31,2019-07,22.1,ec235,month end
+ergani_balance,2019-08-18,2018-06,33620.0,2021_02_6.ΕΡΓΑΝΗ-ΙΟΥΝΙΟΣ-2019.pdf,49 days
+ergani_balance,2019-08-18,2019-06,31407.0,2021_02_6.ΕΡΓΑΝΗ-ΙΟΥΝΙΟΣ-2019.pdf,49 days
+conf_cons,2019-08-31,2018-09,-42.7,ec232,month end
+conf_constr,2019-08-31,2018-09,-54.5,ec232,month end
+conf_ind,2019-08-31,2018-09,0.3,ec232,month end
+conf_retail,2019-08-31,2018-09,21.0,ec232,month end
+conf_serv,2019-08-31,2018-09,10.5,ec232,month end
+conf_cons,2019-08-31,2018-10,-34.1,ec232,month end
+conf_constr,2019-08-31,2018-10,-51.4,ec232,month end
+conf_ind,2019-08-31,2018-10,-3.4,ec232,month end
+conf_retail,2019-08-31,2018-10,16.4,ec232,month end
+conf_serv,2019-08-31,2018-10,10.7,ec232,month end
+conf_cons,2019-08-31,2018-11,-32.7,ec232,month end
+conf_constr,2019-08-31,2018-11,-43.1,ec232,month end
+conf_ind,2019-08-31,2018-11,-3.2,ec232,month end
+conf_retail,2019-08-31,2018-11,10.0,ec232,month end
+conf_serv,2019-08-31,2018-11,11.1,ec232,month end
+conf_cons,2019-08-31,2018-12,-31.0,ec232,month end
+conf_constr,2019-08-31,2018-12,-53.1,ec232,month end
+conf_ind,2019-08-31,2018-12,-5.0,ec232,month end
+conf_retail,2019-08-31,2018-12,18.4,ec232,month end
+conf_serv,2019-08-31,2018-12,11.4,ec232,month end
+conf_cons,2019-08-31,2019-01,-28.3,ec232,month end
+conf_constr,2019-08-31,2019-01,-51.3,ec232,month end
+conf_ind,2019-08-31,2019-01,-4.6,ec232,month end
+conf_retail,2019-08-31,2019-01,23.0,ec232,month end
+conf_serv,2019-08-31,2019-01,-1.6,ec232,month end
+conf_cons,2019-08-31,2019-02,-33.3,ec232,month end
+conf_constr,2019-08-31,2019-02,-61.3,ec232,month end
+conf_ind,2019-08-31,2019-02,-1.2,ec232,month end
+conf_retail,2019-08-31,2019-02,13.3,ec232,month end
+conf_serv,2019-08-31,2019-02,6.1,ec232,month end
+conf_cons,2019-08-31,2019-03,-31.6,ec232,month end
+conf_constr,2019-08-31,2019-03,-48.0,ec232,month end
+conf_ind,2019-08-31,2019-03,-2.3,ec232,month end
+conf_retail,2019-08-31,2019-03,7.4,ec232,month end
+conf_serv,2019-08-31,2019-03,10.5,ec232,month end
+conf_cons,2019-08-31,2019-04,-30.9,ec232,month end
+conf_constr,2019-08-31,2019-04,-49.5,ec232,month end
+conf_ind,2019-08-31,2019-04,-0.9,ec232,month end
+conf_retail,2019-08-31,2019-04,1.4,ec232,month end
+conf_serv,2019-08-31,2019-04,5.6,ec232,month end
+conf_cons,2019-08-31,2019-05,-29.5,ec232,month end
+conf_constr,2019-08-31,2019-05,-53.6,ec232,month end
+conf_ind,2019-08-31,2019-05,-0.2,ec232,month end
+conf_retail,2019-08-31,2019-05,-0.7,ec232,month end
+conf_serv,2019-08-31,2019-05,7.3,ec232,month end
+conf_cons,2019-08-31,2019-06,-27.8,ec232,month end
+conf_constr,2019-08-31,2019-06,-55.5,ec232,month end
+conf_ind,2019-08-31,2019-06,-0.6,ec232,month end
+conf_retail,2019-08-31,2019-06,9.2,ec232,month end
+conf_serv,2019-08-31,2019-06,7.9,ec232,month end
+conf_cons,2019-08-31,2019-07,-20.2,ec232,month end
+conf_constr,2019-08-31,2019-07,-48.1,ec232,month end
+conf_ind,2019-08-31,2019-07,1.7,ec232,month end
+conf_retail,2019-08-31,2019-07,13.7,ec232,month end
+conf_serv,2019-08-31,2019-07,22.1,ec232,month end
+conf_cons,2019-08-31,2019-08,-8.2,ec232,month end
+conf_constr,2019-08-31,2019-08,-52.3,ec232,month end
+conf_ind,2019-08-31,2019-08,0.6,ec232,month end
+conf_retail,2019-08-31,2019-08,22.6,ec232,month end
+conf_serv,2019-08-31,2019-08,28.8,ec232,month end
+veh_pcars_new,2019-09-10,2017-07,8419.0,car2019-07,printed
+veh_pcars_new,2019-09-10,2017-08,5130.0,car2019-08,printed
+veh_pcars_new,2019-09-10,2018-07,9119.0,car2019-07,printed
+veh_pcars_new,2019-09-10,2018-08,7681.0,car2019-08,printed
+veh_pcars_new,2019-09-10,2019-07,11715.0,car2019-07,printed
+veh_pcars_new,2019-09-10,2019-08,9592.0,car2019-08,printed
+ergani_balance,2019-09-18,2018-07,-8610.0,2021_02_7.ΕΡΓΑΝΗ-ΙΟΥΛΙΟΣ-2019.pdf,49 days
+ergani_balance,2019-09-18,2019-07,-14691.0,2021_02_7.ΕΡΓΑΝΗ-ΙΟΥΛΙΟΣ-2019.pdf,49 days
+veh_pcars_new,2019-10-09,2017-09,5937.0,car2019-09,printed
+veh_pcars_new,2019-10-09,2018-09,4914.0,car2019-09,printed
+veh_pcars_new,2019-10-09,2019-09,5896.0,car2019-09,printed
+ergani_balance,2019-10-19,2018-08,-7748.0,2021_02_8.ΕΡΓΑΝΗ-ΑΥΓΟΥΣΤΟΣ-2019.pdf,49 days
+ergani_balance,2019-10-19,2019-08,3111.0,2021_02_8.ΕΡΓΑΝΗ-ΑΥΓΟΥΣΤΟΣ-2019.pdf,49 days
+veh_pcars_new,2019-11-11,2017-10,6304.0,car2019-10,printed
+veh_pcars_new,2019-11-11,2018-10,7115.0,car2019-10,printed
+veh_pcars_new,2019-11-11,2019-10,7250.0,car2019-10,printed
+ergani_balance,2019-11-18,2018-09,6556.0,2026_06_9.-ERGANH-ΣΕΠΤΕΜΒΡΙΟΣ-2019.pdf,49 days
+ergani_balance,2019-11-18,2019-09,2651.0,2026_06_9.-ERGANH-ΣΕΠΤΕΜΒΡΙΟΣ-2019.pdf,49 days
+conf_cons,2019-11-30,2018-12,-31.0,ec223,month end
+conf_constr,2019-11-30,2018-12,-53.1,ec223,month end
+conf_ind,2019-11-30,2018-12,-5.0,ec223,month end
+conf_retail,2019-11-30,2018-12,18.4,ec223,month end
+conf_serv,2019-11-30,2018-12,11.4,ec223,month end
+conf_cons,2019-11-30,2019-01,-28.3,ec223,month end
+conf_constr,2019-11-30,2019-01,-51.3,ec223,month end
+conf_ind,2019-11-30,2019-01,-4.6,ec223,month end
+conf_retail,2019-11-30,2019-01,23.0,ec223,month end
+conf_serv,2019-11-30,2019-01,-1.6,ec223,month end
+conf_cons,2019-11-30,2019-02,-33.3,ec223,month end
+conf_constr,2019-11-30,2019-02,-61.3,ec223,month end
+conf_ind,2019-11-30,2019-02,-1.2,ec223,month end
+conf_retail,2019-11-30,2019-02,13.3,ec223,month end
+conf_serv,2019-11-30,2019-02,6.1,ec223,month end
+conf_cons,2019-11-30,2019-03,-31.6,ec223,month end
+conf_constr,2019-11-30,2019-03,-48.0,ec223,month end
+conf_ind,2019-11-30,2019-03,-2.3,ec223,month end
+conf_retail,2019-11-30,2019-03,7.4,ec223,month end
+conf_serv,2019-11-30,2019-03,10.5,ec223,month end
+conf_cons,2019-11-30,2019-04,-30.9,ec223,month end
+conf_constr,2019-11-30,2019-04,-49.5,ec223,month end
+conf_ind,2019-11-30,2019-04,-0.9,ec223,month end
+conf_retail,2019-11-30,2019-04,1.4,ec223,month end
+conf_serv,2019-11-30,2019-04,5.6,ec223,month end
+conf_cons,2019-11-30,2019-05,-29.5,ec223,month end
+conf_constr,2019-11-30,2019-05,-53.6,ec223,month end
+conf_ind,2019-11-30,2019-05,-0.2,ec223,month end
+conf_retail,2019-11-30,2019-05,-0.7,ec223,month end
+conf_serv,2019-11-30,2019-05,7.3,ec223,month end
+conf_cons,2019-11-30,2019-06,-27.8,ec223,month end
+conf_constr,2019-11-30,2019-06,-55.5,ec223,month end
+conf_ind,2019-11-30,2019-06,-0.6,ec223,month end
+conf_retail,2019-11-30,2019-06,9.2,ec223,month end
+conf_serv,2019-11-30,2019-06,7.9,ec223,month end
+conf_cons,2019-11-30,2019-07,-20.2,ec223,month end
+conf_constr,2019-11-30,2019-07,-48.1,ec223,month end
+conf_ind,2019-11-30,2019-07,1.7,ec223,month end
+conf_retail,2019-11-30,2019-07,13.7,ec223,month end
+conf_serv,2019-11-30,2019-07,22.1,ec223,month end
+conf_cons,2019-11-30,2019-08,-8.2,ec223,month end
+conf_constr,2019-11-30,2019-08,-52.3,ec223,month end
+conf_ind,2019-11-30,2019-08,0.6,ec223,month end
+conf_retail,2019-11-30,2019-08,22.6,ec223,month end
+conf_serv,2019-11-30,2019-08,28.8,ec223,month end
+conf_cons,2019-11-30,2019-09,-6.8,ec223,month end
+conf_constr,2019-11-30,2019-09,-56.2,ec223,month end
+conf_ind,2019-11-30,2019-09,1.0,ec223,month end
+conf_retail,2019-11-30,2019-09,32.9,ec223,month end
+conf_serv,2019-11-30,2019-09,20.2,ec223,month end
+conf_cons,2019-11-30,2019-10,-8.4,ec223,month end
+conf_constr,2019-11-30,2019-10,-50.4,ec223,month end
+conf_ind,2019-11-30,2019-10,1.9,ec223,month end
+conf_retail,2019-11-30,2019-10,26.3,ec223,month end
+conf_serv,2019-11-30,2019-10,15.4,ec223,month end
+conf_cons,2019-11-30,2019-11,-6.8,ec223,month end
+conf_constr,2019-11-30,2019-11,-51.7,ec223,month end
+conf_ind,2019-11-30,2019-11,1.4,ec223,month end
+conf_retail,2019-11-30,2019-11,25.0,ec223,month end
+conf_serv,2019-11-30,2019-11,17.8,ec223,month end
+veh_pcars_new,2019-12-09,2017-11,6508.0,car2019-11,printed
+veh_pcars_new,2019-12-09,2018-11,6884.0,car2019-11,printed
+veh_pcars_new,2019-12-09,2019-11,7446.0,car2019-11,printed
+ergani_balance,2019-12-19,2018-10,-120087.0,2021_02_10.-ERGANH-ΟΚΤΩΒΡΙΟΣ-2019.pdf,49 days
+ergani_balance,2019-12-19,2019-10,-125668.0,2021_02_10.-ERGANH-ΟΚΤΩΒΡΙΟΣ-2019.pdf,49 days
+veh_pcars_new,2020-01-14,2017-12,5388.0,car2019-12,printed
+veh_pcars_new,2020-01-14,2018-12,5337.0,car2019-12,printed
+veh_pcars_new,2020-01-14,2019-12,6587.0,car2019-12,printed
+ergani_balance,2020-01-18,2018-11,-33249.0,2021_02_11.ΕΡΓΑΝΗ-ΝΟΕΜΒΡΙΟΣ-2019.pdf,49 days
+ergani_balance,2020-01-18,2019-11,-30559.0,2021_02_11.ΕΡΓΑΝΗ-ΝΟΕΜΒΡΙΟΣ-2019.pdf,49 days
+conf_cons,2020-01-31,2019-02,-33.3,ec217,month end
+conf_constr,2020-01-31,2019-02,-61.3,ec217,month end
+conf_ind,2020-01-31,2019-02,-1.2,ec217,month end
+conf_retail,2020-01-31,2019-02,13.3,ec217,month end
+conf_serv,2020-01-31,2019-02,6.1,ec217,month end
+conf_cons,2020-01-31,2019-03,-31.6,ec217,month end
+conf_constr,2020-01-31,2019-03,-48.0,ec217,month end
+conf_ind,2020-01-31,2019-03,-2.3,ec217,month end
+conf_retail,2020-01-31,2019-03,7.4,ec217,month end
+conf_serv,2020-01-31,2019-03,10.5,ec217,month end
+conf_cons,2020-01-31,2019-04,-30.9,ec217,month end
+conf_constr,2020-01-31,2019-04,-49.5,ec217,month end
+conf_ind,2020-01-31,2019-04,-0.9,ec217,month end
+conf_retail,2020-01-31,2019-04,1.4,ec217,month end
+conf_serv,2020-01-31,2019-04,5.6,ec217,month end
+conf_cons,2020-01-31,2019-05,-29.5,ec217,month end
+conf_constr,2020-01-31,2019-05,-53.6,ec217,month end
+conf_ind,2020-01-31,2019-05,-0.2,ec217,month end
+conf_retail,2020-01-31,2019-05,-0.7,ec217,month end
+conf_serv,2020-01-31,2019-05,7.3,ec217,month end
+conf_cons,2020-01-31,2019-06,-27.8,ec217,month end
+conf_constr,2020-01-31,2019-06,-55.5,ec217,month end
+conf_ind,2020-01-31,2019-06,-0.6,ec217,month end
+conf_retail,2020-01-31,2019-06,9.2,ec217,month end
+conf_serv,2020-01-31,2019-06,7.9,ec217,month end
+conf_cons,2020-01-31,2019-07,-20.2,ec217,month end
+conf_constr,2020-01-31,2019-07,-48.1,ec217,month end
+conf_ind,2020-01-31,2019-07,1.7,ec217,month end
+conf_retail,2020-01-31,2019-07,13.7,ec217,month end
+conf_serv,2020-01-31,2019-07,22.1,ec217,month end
+conf_cons,2020-01-31,2019-08,-8.2,ec217,month end
+conf_constr,2020-01-31,2019-08,-52.3,ec217,month end
+conf_ind,2020-01-31,2019-08,0.6,ec217,month end
+conf_retail,2020-01-31,2019-08,22.6,ec217,month end
+conf_serv,2020-01-31,2019-08,28.8,ec217,month end
+conf_cons,2020-01-31,2019-09,-6.8,ec217,month end
+conf_constr,2020-01-31,2019-09,-56.2,ec217,month end
+conf_ind,2020-01-31,2019-09,1.0,ec217,month end
+conf_retail,2020-01-31,2019-09,32.9,ec217,month end
+conf_serv,2020-01-31,2019-09,20.2,ec217,month end
+conf_cons,2020-01-31,2019-10,-8.4,ec217,month end
+conf_constr,2020-01-31,2019-10,-50.4,ec217,month end
+conf_ind,2020-01-31,2019-10,1.9,ec217,month end
+conf_retail,2020-01-31,2019-10,26.3,ec217,month end
+conf_serv,2020-01-31,2019-10,15.4,ec217,month end
+conf_cons,2020-01-31,2019-11,-6.8,ec217,month end
+conf_constr,2020-01-31,2019-11,-51.7,ec217,month end
+conf_ind,2020-01-31,2019-11,1.4,ec217,month end
+conf_retail,2020-01-31,2019-11,25.0,ec217,month end
+conf_serv,2020-01-31,2019-11,17.8,ec217,month end
+conf_cons,2020-01-31,2019-12,-6.2,ec217,month end
+conf_constr,2020-01-31,2019-12,-24.2,ec217,month end
+conf_ind,2020-01-31,2019-12,2.0,ec217,month end
+conf_retail,2020-01-31,2019-12,22.0,ec217,month end
+conf_serv,2020-01-31,2019-12,29.1,ec217,month end
+conf_cons,2020-01-31,2020-01,-10.0,ec217,month end
+conf_constr,2020-01-31,2020-01,-32.1,ec217,month end
+conf_ind,2020-01-31,2020-01,2.7,ec217,month end
+conf_retail,2020-01-31,2020-01,21.5,ec217,month end
+conf_serv,2020-01-31,2020-01,25.2,ec217,month end
+veh_pcars_new,2020-02-11,2018-01,8876.0,car2020-01,printed
+veh_pcars_new,2020-02-11,2019-01,9198.0,car2020-01,printed
+veh_pcars_new,2020-02-11,2020-01,9574.0,car2020-01,printed
+ergani_balance,2020-02-18,2018-12,5970.0,2021_02_12.ΕΡΓΑΝΗ-ΔΕΚΕΜΒΡΙΟΣ-2019.pdf,49 days
+ergani_balance,2020-02-18,2019-12,-3666.0,2021_02_12.ΕΡΓΑΝΗ-ΔΕΚΕΜΒΡΙΟΣ-2019.pdf,49 days
+conf_cons,2020-02-29,2019-03,-31.6,ec215,month end
+conf_constr,2020-02-29,2019-03,-48.0,ec215,month end
+conf_ind,2020-02-29,2019-03,-2.3,ec215,month end
+conf_retail,2020-02-29,2019-03,7.4,ec215,month end
+conf_serv,2020-02-29,2019-03,10.5,ec215,month end
+conf_cons,2020-02-29,2019-04,-30.9,ec215,month end
+conf_constr,2020-02-29,2019-04,-49.5,ec215,month end
+conf_ind,2020-02-29,2019-04,-0.9,ec215,month end
+conf_retail,2020-02-29,2019-04,1.4,ec215,month end
+conf_serv,2020-02-29,2019-04,5.6,ec215,month end
+conf_cons,2020-02-29,2019-05,-29.5,ec215,month end
+conf_constr,2020-02-29,2019-05,-53.6,ec215,month end
+conf_ind,2020-02-29,2019-05,-0.2,ec215,month end
+conf_retail,2020-02-29,2019-05,-0.7,ec215,month end
+conf_serv,2020-02-29,2019-05,7.3,ec215,month end
+conf_cons,2020-02-29,2019-06,-27.8,ec215,month end
+conf_constr,2020-02-29,2019-06,-55.5,ec215,month end
+conf_ind,2020-02-29,2019-06,-0.6,ec215,month end
+conf_retail,2020-02-29,2019-06,9.2,ec215,month end
+conf_serv,2020-02-29,2019-06,7.9,ec215,month end
+conf_cons,2020-02-29,2019-07,-20.2,ec215,month end
+conf_constr,2020-02-29,2019-07,-48.1,ec215,month end
+conf_ind,2020-02-29,2019-07,1.7,ec215,month end
+conf_retail,2020-02-29,2019-07,13.7,ec215,month end
+conf_serv,2020-02-29,2019-07,22.1,ec215,month end
+conf_cons,2020-02-29,2019-08,-8.2,ec215,month end
+conf_constr,2020-02-29,2019-08,-52.3,ec215,month end
+conf_ind,2020-02-29,2019-08,0.6,ec215,month end
+conf_retail,2020-02-29,2019-08,22.6,ec215,month end
+conf_serv,2020-02-29,2019-08,28.8,ec215,month end
+conf_cons,2020-02-29,2019-09,-6.8,ec215,month end
+conf_constr,2020-02-29,2019-09,-56.2,ec215,month end
+conf_ind,2020-02-29,2019-09,1.0,ec215,month end
+conf_retail,2020-02-29,2019-09,32.9,ec215,month end
+conf_serv,2020-02-29,2019-09,20.2,ec215,month end
+conf_cons,2020-02-29,2019-10,-8.4,ec215,month end
+conf_constr,2020-02-29,2019-10,-50.4,ec215,month end
+conf_ind,2020-02-29,2019-10,1.9,ec215,month end
+conf_retail,2020-02-29,2019-10,26.3,ec215,month end
+conf_serv,2020-02-29,2019-10,15.4,ec215,month end
+conf_cons,2020-02-29,2019-11,-6.8,ec215,month end
+conf_constr,2020-02-29,2019-11,-51.7,ec215,month end
+conf_ind,2020-02-29,2019-11,1.4,ec215,month end
+conf_retail,2020-02-29,2019-11,25.0,ec215,month end
+conf_serv,2020-02-29,2019-11,17.8,ec215,month end
+conf_cons,2020-02-29,2019-12,-6.2,ec215,month end
+conf_constr,2020-02-29,2019-12,-24.2,ec215,month end
+conf_ind,2020-02-29,2019-12,2.0,ec215,month end
+conf_retail,2020-02-29,2019-12,22.0,ec215,month end
+conf_serv,2020-02-29,2019-12,29.1,ec215,month end
+conf_cons,2020-02-29,2020-01,-10.0,ec215,month end
+conf_constr,2020-02-29,2020-01,-32.1,ec215,month end
+conf_ind,2020-02-29,2020-01,2.7,ec215,month end
+conf_retail,2020-02-29,2020-01,21.5,ec215,month end
+conf_serv,2020-02-29,2020-01,25.2,ec215,month end
+conf_cons,2020-02-29,2020-02,-4.8,ec215,month end
+conf_constr,2020-02-29,2020-02,-31.3,ec215,month end
+conf_ind,2020-02-29,2020-02,4.5,ec215,month end
+conf_retail,2020-02-29,2020-02,27.5,ec215,month end
+conf_serv,2020-02-29,2020-02,33.6,ec215,month end
+veh_pcars_new,2020-03-11,2018-02,6833.0,car2020-02,printed
+veh_pcars_new,2020-03-11,2019-02,7553.0,car2020-02,printed
+veh_pcars_new,2020-03-11,2020-02,7854.0,car2020-02,printed
+ergani_balance,2020-03-20,2019-01,-22333.0,2021_02_1.ΕΡΓΑΝΗ-ΙΑΝΟΥΑΡΙΟΣ-2020.pdf,49 days
+ergani_balance,2020-03-20,2020-01,-17318.0,2021_02_1.ΕΡΓΑΝΗ-ΙΑΝΟΥΑΡΙΟΣ-2020.pdf,49 days
+conf_cons,2020-03-31,2019-04,-30.9,ec213,month end
+conf_constr,2020-03-31,2019-04,-49.5,ec213,month end
+conf_ind,2020-03-31,2019-04,-0.9,ec213,month end
+conf_retail,2020-03-31,2019-04,1.4,ec213,month end
+conf_serv,2020-03-31,2019-04,5.6,ec213,month end
+conf_cons,2020-03-31,2019-05,-29.5,ec213,month end
+conf_constr,2020-03-31,2019-05,-53.6,ec213,month end
+conf_ind,2020-03-31,2019-05,-0.2,ec213,month end
+conf_retail,2020-03-31,2019-05,-0.7,ec213,month end
+conf_serv,2020-03-31,2019-05,7.3,ec213,month end
+conf_cons,2020-03-31,2019-06,-27.8,ec213,month end
+conf_constr,2020-03-31,2019-06,-55.5,ec213,month end
+conf_ind,2020-03-31,2019-06,-0.6,ec213,month end
+conf_retail,2020-03-31,2019-06,9.2,ec213,month end
+conf_serv,2020-03-31,2019-06,7.9,ec213,month end
+conf_cons,2020-03-31,2019-07,-20.2,ec213,month end
+conf_constr,2020-03-31,2019-07,-48.1,ec213,month end
+conf_ind,2020-03-31,2019-07,1.7,ec213,month end
+conf_retail,2020-03-31,2019-07,13.7,ec213,month end
+conf_serv,2020-03-31,2019-07,22.1,ec213,month end
+conf_cons,2020-03-31,2019-08,-8.2,ec213,month end
+conf_constr,2020-03-31,2019-08,-52.3,ec213,month end
+conf_ind,2020-03-31,2019-08,0.6,ec213,month end
+conf_retail,2020-03-31,2019-08,22.6,ec213,month end
+conf_serv,2020-03-31,2019-08,28.8,ec213,month end
+conf_cons,2020-03-31,2019-09,-6.8,ec213,month end
+conf_constr,2020-03-31,2019-09,-56.2,ec213,month end
+conf_ind,2020-03-31,2019-09,1.0,ec213,month end
+conf_retail,2020-03-31,2019-09,32.9,ec213,month end
+conf_serv,2020-03-31,2019-09,20.2,ec213,month end
+conf_cons,2020-03-31,2019-10,-8.4,ec213,month end
+conf_constr,2020-03-31,2019-10,-50.4,ec213,month end
+conf_ind,2020-03-31,2019-10,1.9,ec213,month end
+conf_retail,2020-03-31,2019-10,26.3,ec213,month end
+conf_serv,2020-03-31,2019-10,15.4,ec213,month end
+conf_cons,2020-03-31,2019-11,-6.8,ec213,month end
+conf_constr,2020-03-31,2019-11,-51.7,ec213,month end
+conf_ind,2020-03-31,2019-11,1.4,ec213,month end
+conf_retail,2020-03-31,2019-11,25.0,ec213,month end
+conf_serv,2020-03-31,2019-11,17.8,ec213,month end
+conf_cons,2020-03-31,2019-12,-6.2,ec213,month end
+conf_constr,2020-03-31,2019-12,-24.2,ec213,month end
+conf_ind,2020-03-31,2019-12,2.0,ec213,month end
+conf_retail,2020-03-31,2019-12,22.0,ec213,month end
+conf_serv,2020-03-31,2019-12,29.1,ec213,month end
+conf_cons,2020-03-31,2020-01,-10.0,ec213,month end
+conf_constr,2020-03-31,2020-01,-32.1,ec213,month end
+conf_ind,2020-03-31,2020-01,2.7,ec213,month end
+conf_retail,2020-03-31,2020-01,21.5,ec213,month end
+conf_serv,2020-03-31,2020-01,25.2,ec213,month end
+conf_cons,2020-03-31,2020-02,-4.8,ec213,month end
+conf_constr,2020-03-31,2020-02,-31.3,ec213,month end
+conf_ind,2020-03-31,2020-02,4.5,ec213,month end
+conf_retail,2020-03-31,2020-02,27.5,ec213,month end
+conf_serv,2020-03-31,2020-02,33.6,ec213,month end
+conf_cons,2020-03-31,2020-03,-16.5,ec213,month end
+conf_constr,2020-03-31,2020-03,-30.5,ec213,month end
+conf_ind,2020-03-31,2020-03,3.1,ec213,month end
+conf_retail,2020-03-31,2020-03,21.3,ec213,month end
+conf_serv,2020-03-31,2020-03,26.6,ec213,month end
+veh_pcars_new,2020-04-09,2018-03,11044.0,car2020-03,printed
+veh_pcars_new,2020-04-09,2019-03,9517.0,car2020-03,printed
+veh_pcars_new,2020-04-09,2020-03,3703.0,car2020-03,printed
+ergani_balance,2020-04-18,2019-02,27840.0,2021_02_2.ΕΡΓΑΝΗ-ΦΕΒΡΟΥΑΡΙΟΣ-2020.pdf,49 days
+ergani_balance,2020-04-18,2020-02,24867.0,2021_02_2.ΕΡΓΑΝΗ-ΦΕΒΡΟΥΑΡΙΟΣ-2020.pdf,49 days
+veh_pcars_new,2020-05-12,2018-04,10494.0,car2020-04,printed
+veh_pcars_new,2020-05-12,2019-04,12294.0,car2020-04,printed
+veh_pcars_new,2020-05-12,2020-04,2427.0,car2020-04,printed
+ergani_balance,2020-05-19,2019-03,43373.0,2021_02_3.ΕΡΓΑΝΗ-ΜΑΡΤΙΟΣ-2020.pdf,49 days
+ergani_balance,2020-05-19,2020-03,-41903.0,2021_02_3.ΕΡΓΑΝΗ-ΜΑΡΤΙΟΣ-2020.pdf,49 days
+veh_pcars_new,2020-06-10,2018-05,12459.0,car2020-05,printed
+veh_pcars_new,2020-06-10,2019-05,13828.0,car2020-05,printed
+veh_pcars_new,2020-06-10,2020-05,4434.0,car2020-05,printed
+ergani_balance,2020-06-18,2019-04,110895.0,2021_02_4.ΕΡΓΑΝΗ-ΑΠΡΙΛΙΟΣ-2020.pdf,49 days
+ergani_balance,2020-06-18,2020-04,7205.0,2021_02_4.ΕΡΓΑΝΗ-ΑΠΡΙΛΙΟΣ-2020.pdf,49 days
+veh_pcars_new,2020-07-09,2018-06,12566.0,car2020-06,printed
+veh_pcars_new,2020-07-09,2019-06,13131.0,car2020-06,printed
+veh_pcars_new,2020-07-09,2020-06,7929.0,car2020-06,printed
+ergani_balance,2020-07-19,2019-05,105284.0,2021_02_5.ΕΡΓΑΝΗ-ΜΑΪΟΣ-2020.pdf,49 days
+ergani_balance,2020-07-19,2020-05,32975.0,2021_02_5.ΕΡΓΑΝΗ-ΜΑΪΟΣ-2020.pdf,49 days
+veh_pcars_new,2020-08-11,2018-07,9119.0,car2020-07,printed
+veh_pcars_new,2020-08-11,2019-07,11715.0,car2020-07,printed
+veh_pcars_new,2020-08-11,2020-07,9503.0,car2020-07,printed
+ergani_balance,2020-08-18,2019-06,31407.0,2021_02_6.ΕΡΓΑΝΗ-ΙΟΥΝΙΟΣ-2020.pdf,49 days
+ergani_balance,2020-08-18,2020-06,37568.0,2021_02_6.ΕΡΓΑΝΗ-ΙΟΥΝΙΟΣ-2020.pdf,49 days
+conf_cons,2020-08-31,2019-09,-6.8,ec203,month end
+conf_constr,2020-08-31,2019-09,-56.2,ec203,month end
+conf_ind,2020-08-31,2019-09,1.0,ec203,month end
+conf_retail,2020-08-31,2019-09,32.9,ec203,month end
+conf_serv,2020-08-31,2019-09,20.2,ec203,month end
+conf_cons,2020-08-31,2019-10,-8.4,ec203,month end
+conf_constr,2020-08-31,2019-10,-50.4,ec203,month end
+conf_ind,2020-08-31,2019-10,1.9,ec203,month end
+conf_retail,2020-08-31,2019-10,26.3,ec203,month end
+conf_serv,2020-08-31,2019-10,15.4,ec203,month end
+conf_cons,2020-08-31,2019-11,-6.8,ec203,month end
+conf_constr,2020-08-31,2019-11,-51.7,ec203,month end
+conf_ind,2020-08-31,2019-11,1.4,ec203,month end
+conf_retail,2020-08-31,2019-11,25.0,ec203,month end
+conf_serv,2020-08-31,2019-11,17.8,ec203,month end
+conf_cons,2020-08-31,2019-12,-6.2,ec203,month end
+conf_constr,2020-08-31,2019-12,-24.2,ec203,month end
+conf_ind,2020-08-31,2019-12,2.0,ec203,month end
+conf_retail,2020-08-31,2019-12,22.0,ec203,month end
+conf_serv,2020-08-31,2019-12,29.1,ec203,month end
+conf_cons,2020-08-31,2020-01,-10.0,ec203,month end
+conf_constr,2020-08-31,2020-01,-32.1,ec203,month end
+conf_ind,2020-08-31,2020-01,2.7,ec203,month end
+conf_retail,2020-08-31,2020-01,21.5,ec203,month end
+conf_serv,2020-08-31,2020-01,25.2,ec203,month end
+conf_cons,2020-08-31,2020-02,-4.8,ec203,month end
+conf_constr,2020-08-31,2020-02,-31.3,ec203,month end
+conf_ind,2020-08-31,2020-02,4.5,ec203,month end
+conf_retail,2020-08-31,2020-02,27.5,ec203,month end
+conf_serv,2020-08-31,2020-02,33.6,ec203,month end
+conf_cons,2020-08-31,2020-03,-16.5,ec203,month end
+conf_constr,2020-08-31,2020-03,-30.5,ec203,month end
+conf_ind,2020-08-31,2020-03,3.1,ec203,month end
+conf_retail,2020-08-31,2020-03,21.3,ec203,month end
+conf_serv,2020-08-31,2020-03,26.6,ec203,month end
+conf_cons,2020-08-31,2020-04,-32.6,ec203,month end
+conf_constr,2020-08-31,2020-04,-76.3,ec203,month end
+conf_ind,2020-08-31,2020-04,-5.6,ec203,month end
+conf_retail,2020-08-31,2020-04,3.2,ec203,month end
+conf_serv,2020-08-31,2020-04,1.1,ec203,month end
+conf_cons,2020-08-31,2020-05,-33.0,ec203,month end
+conf_constr,2020-08-31,2020-05,-76.1,ec203,month end
+conf_ind,2020-08-31,2020-05,-15.4,ec203,month end
+conf_retail,2020-08-31,2020-05,-22.4,ec203,month end
+conf_serv,2020-08-31,2020-05,-40.3,ec203,month end
+conf_cons,2020-08-31,2020-06,-27.7,ec203,month end
+conf_constr,2020-08-31,2020-06,-55.8,ec203,month end
+conf_ind,2020-08-31,2020-06,-18.1,ec203,month end
+conf_retail,2020-08-31,2020-06,-6.2,ec203,month end
+conf_serv,2020-08-31,2020-06,-46.8,ec203,month end
+conf_cons,2020-08-31,2020-07,-34.7,ec203,month end
+conf_constr,2020-08-31,2020-07,-31.7,ec203,month end
+conf_ind,2020-08-31,2020-07,-13.3,ec203,month end
+conf_retail,2020-08-31,2020-07,-18.3,ec203,month end
+conf_serv,2020-08-31,2020-07,-34.2,ec203,month end
+conf_cons,2020-08-31,2020-08,-35.0,ec203,month end
+conf_constr,2020-08-31,2020-08,-40.9,ec203,month end
+conf_ind,2020-08-31,2020-08,-15.5,ec203,month end
+conf_retail,2020-08-31,2020-08,-20.3,ec203,month end
+conf_serv,2020-08-31,2020-08,-28.8,ec203,month end
+veh_pcars_new,2020-09-09,2018-08,7681.0,car2020-08,printed
+veh_pcars_new,2020-09-09,2019-08,9592.0,car2020-08,printed
+veh_pcars_new,2020-09-09,2020-08,6851.0,car2020-08,printed
+ergani_balance,2020-09-18,2019-07,-14691.0,2021_02_7.ΕΡΓΑΝΗ-ΙΟΥΛΙΟΣ-2020.pdf,49 days
+ergani_balance,2020-09-18,2020-07,67911.0,2021_02_7.ΕΡΓΑΝΗ-ΙΟΥΛΙΟΣ-2020.pdf,49 days
+veh_pcars_new,2020-10-09,2018-09,4914.0,car2020-09,printed
+veh_pcars_new,2020-10-09,2019-09,5896.0,car2020-09,printed
+veh_pcars_new,2020-10-09,2020-09,7106.0,car2020-09,printed
+ergani_balance,2020-10-19,2019-08,3111.0,2021_02_8.ΕΡΓΑΝΗ-ΑΥΓΟΥΣΤΟΣ-2020.pdf,49 days
+ergani_balance,2020-10-19,2020-08,4342.0,2021_02_8.ΕΡΓΑΝΗ-ΑΥΓΟΥΣΤΟΣ-2020.pdf,49 days
+conf_cons,2020-10-31,2019-11,-6.8,ec199,month end
+conf_constr,2020-10-31,2019-11,-51.7,ec199,month end
+conf_ind,2020-10-31,2019-11,1.4,ec199,month end
+conf_retail,2020-10-31,2019-11,25.0,ec199,month end
+conf_serv,2020-10-31,2019-11,17.8,ec199,month end
+conf_cons,2020-10-31,2019-12,-6.2,ec199,month end
+conf_constr,2020-10-31,2019-12,-24.2,ec199,month end
+conf_ind,2020-10-31,2019-12,2.0,ec199,month end
+conf_retail,2020-10-31,2019-12,22.0,ec199,month end
+conf_serv,2020-10-31,2019-12,29.1,ec199,month end
+conf_cons,2020-10-31,2020-01,-10.0,ec199,month end
+conf_constr,2020-10-31,2020-01,-32.1,ec199,month end
+conf_ind,2020-10-31,2020-01,2.7,ec199,month end
+conf_retail,2020-10-31,2020-01,21.5,ec199,month end
+conf_serv,2020-10-31,2020-01,25.2,ec199,month end
+conf_cons,2020-10-31,2020-02,-4.8,ec199,month end
+conf_constr,2020-10-31,2020-02,-31.3,ec199,month end
+conf_ind,2020-10-31,2020-02,4.5,ec199,month end
+conf_retail,2020-10-31,2020-02,27.5,ec199,month end
+conf_serv,2020-10-31,2020-02,33.6,ec199,month end
+conf_cons,2020-10-31,2020-03,-16.5,ec199,month end
+conf_constr,2020-10-31,2020-03,-30.5,ec199,month end
+conf_ind,2020-10-31,2020-03,3.1,ec199,month end
+conf_retail,2020-10-31,2020-03,21.3,ec199,month end
+conf_serv,2020-10-31,2020-03,26.6,ec199,month end
+conf_cons,2020-10-31,2020-04,-32.6,ec199,month end
+conf_constr,2020-10-31,2020-04,-76.3,ec199,month end
+conf_ind,2020-10-31,2020-04,-5.6,ec199,month end
+conf_retail,2020-10-31,2020-04,3.2,ec199,month end
+conf_serv,2020-10-31,2020-04,1.1,ec199,month end
+conf_cons,2020-10-31,2020-05,-33.0,ec199,month end
+conf_constr,2020-10-31,2020-05,-76.1,ec199,month end
+conf_ind,2020-10-31,2020-05,-15.4,ec199,month end
+conf_retail,2020-10-31,2020-05,-22.4,ec199,month end
+conf_serv,2020-10-31,2020-05,-40.3,ec199,month end
+conf_cons,2020-10-31,2020-06,-27.7,ec199,month end
+conf_constr,2020-10-31,2020-06,-55.8,ec199,month end
+conf_ind,2020-10-31,2020-06,-18.1,ec199,month end
+conf_retail,2020-10-31,2020-06,-6.2,ec199,month end
+conf_serv,2020-10-31,2020-06,-46.8,ec199,month end
+conf_cons,2020-10-31,2020-07,-34.7,ec199,month end
+conf_constr,2020-10-31,2020-07,-31.7,ec199,month end
+conf_ind,2020-10-31,2020-07,-13.3,ec199,month end
+conf_retail,2020-10-31,2020-07,-18.3,ec199,month end
+conf_serv,2020-10-31,2020-07,-34.2,ec199,month end
+conf_cons,2020-10-31,2020-08,-35.0,ec199,month end
+conf_constr,2020-10-31,2020-08,-40.9,ec199,month end
+conf_ind,2020-10-31,2020-08,-15.5,ec199,month end
+conf_retail,2020-10-31,2020-08,-20.3,ec199,month end
+conf_serv,2020-10-31,2020-08,-28.8,ec199,month end
+conf_cons,2020-10-31,2020-09,-41.0,ec199,month end
+conf_constr,2020-10-31,2020-09,-52.1,ec199,month end
+conf_ind,2020-10-31,2020-09,-18.1,ec199,month end
+conf_retail,2020-10-31,2020-09,-21.1,ec199,month end
+conf_serv,2020-10-31,2020-09,-26.9,ec199,month end
+conf_cons,2020-10-31,2020-10,-45.5,ec199,month end
+conf_constr,2020-10-31,2020-10,-46.6,ec199,month end
+conf_ind,2020-10-31,2020-10,-9.0,ec199,month end
+conf_retail,2020-10-31,2020-10,-15.3,ec199,month end
+conf_serv,2020-10-31,2020-10,-25.6,ec199,month end
+ergani_balance,2020-11-18,2019-09,2651.0,2021_02_9.ΕΡΓΑΝΗ-ΣΕΠΤΕΜΒΡΙΟΣ-2020.pdf,49 days
+ergani_balance,2020-11-18,2020-09,38529.0,2021_02_9.ΕΡΓΑΝΗ-ΣΕΠΤΕΜΒΡΙΟΣ-2020.pdf,49 days
+veh_pcars_new,2020-12-11,2018-10,7115.0,car2020-10,printed
+veh_pcars_new,2020-12-11,2018-11,6884.0,car2020-11,printed
+veh_pcars_new,2020-12-11,2019-10,7250.0,car2020-10,printed
+veh_pcars_new,2020-12-11,2019-11,7446.0,car2020-11,printed
+veh_pcars_new,2020-12-11,2020-10,6786.0,car2020-10,printed
+veh_pcars_new,2020-12-11,2020-11,7639.0,car2020-11,printed
+ergani_balance,2020-12-19,2019-10,-120087.0,2021_02_10.ΕΡΓΑΝΗ-ΟΚΤΩΒΡΙΟΣ-2020.pdf,49 days
+ergani_balance,2020-12-19,2020-10,-33356.0,2021_02_10.ΕΡΓΑΝΗ-ΟΚΤΩΒΡΙΟΣ-2020.pdf,49 days
+veh_pcars_new,2021-01-14,2018-12,5337.0,car2020-12,printed
+veh_pcars_new,2021-01-14,2019-12,6587.0,car2020-12,printed
+veh_pcars_new,2021-01-14,2020-12,5791.0,car2020-12,printed
+ergani_balance,2021-01-18,2019-11,-30559.0,2021_02_11.ΕΡΓΑΝΗ-ΝΟΕΜΒΡΙΟΣ-2020.pdf,49 days
+ergani_balance,2021-01-18,2020-11,-29933.0,2021_02_11.ΕΡΓΑΝΗ-ΝΟΕΜΒΡΙΟΣ-2020.pdf,49 days
+conf_cons,2021-01-28,2020-02,-4.8,ec192,printed
+conf_constr,2021-01-28,2020-02,-31.3,ec192,printed
+conf_ind,2021-01-28,2020-02,4.5,ec192,printed
+conf_retail,2021-01-28,2020-02,27.5,ec192,printed
+conf_serv,2021-01-28,2020-02,33.6,ec192,printed
+conf_cons,2021-01-28,2020-03,-16.5,ec192,printed
+conf_constr,2021-01-28,2020-03,-30.5,ec192,printed
+conf_ind,2021-01-28,2020-03,3.1,ec192,printed
+conf_retail,2021-01-28,2020-03,21.3,ec192,printed
+conf_serv,2021-01-28,2020-03,26.6,ec192,printed
+conf_cons,2021-01-28,2020-04,-32.6,ec192,printed
+conf_constr,2021-01-28,2020-04,-76.3,ec192,printed
+conf_ind,2021-01-28,2020-04,-5.6,ec192,printed
+conf_retail,2021-01-28,2020-04,3.2,ec192,printed
+conf_serv,2021-01-28,2020-04,1.1,ec192,printed
+conf_cons,2021-01-28,2020-05,-33.0,ec192,printed
+conf_constr,2021-01-28,2020-05,-76.1,ec192,printed
+conf_ind,2021-01-28,2020-05,-15.4,ec192,printed
+conf_retail,2021-01-28,2020-05,-22.4,ec192,printed
+conf_serv,2021-01-28,2020-05,-40.3,ec192,printed
+conf_cons,2021-01-28,2020-06,-27.7,ec192,printed
+conf_constr,2021-01-28,2020-06,-55.8,ec192,printed
+conf_ind,2021-01-28,2020-06,-18.1,ec192,printed
+conf_retail,2021-01-28,2020-06,-6.2,ec192,printed
+conf_serv,2021-01-28,2020-06,-46.8,ec192,printed
+conf_cons,2021-01-28,2020-07,-34.7,ec192,printed
+conf_constr,2021-01-28,2020-07,-31.7,ec192,printed
+conf_ind,2021-01-28,2020-07,-13.3,ec192,printed
+conf_retail,2021-01-28,2020-07,-18.3,ec192,printed
+conf_serv,2021-01-28,2020-07,-34.2,ec192,printed
+conf_cons,2021-01-28,2020-08,-35.0,ec192,printed
+conf_constr,2021-01-28,2020-08,-40.9,ec192,printed
+conf_ind,2021-01-28,2020-08,-15.5,ec192,printed
+conf_retail,2021-01-28,2020-08,-20.3,ec192,printed
+conf_serv,2021-01-28,2020-08,-28.8,ec192,printed
+conf_cons,2021-01-28,2020-09,-41.0,ec192,printed
+conf_constr,2021-01-28,2020-09,-52.1,ec192,printed
+conf_ind,2021-01-28,2020-09,-18.1,ec192,printed
+conf_retail,2021-01-28,2020-09,-21.1,ec192,printed
+conf_serv,2021-01-28,2020-09,-26.9,ec192,printed
+conf_cons,2021-01-28,2020-10,-45.5,ec192,printed
+conf_constr,2021-01-28,2020-10,-46.6,ec192,printed
+conf_ind,2021-01-28,2020-10,-9.0,ec192,printed
+conf_retail,2021-01-28,2020-10,-15.3,ec192,printed
+conf_serv,2021-01-28,2020-10,-25.6,ec192,printed
+conf_cons,2021-01-28,2020-11,-48.3,ec192,printed
+conf_constr,2021-01-28,2020-11,-31.0,ec192,printed
+conf_ind,2021-01-28,2020-11,-12.4,ec192,printed
+conf_retail,2021-01-28,2020-11,-14.3,ec192,printed
+conf_serv,2021-01-28,2020-11,-28.8,ec192,printed
+conf_cons,2021-01-28,2020-12,-44.7,ec192,printed
+conf_constr,2021-01-28,2020-12,-44.0,ec192,printed
+conf_ind,2021-01-28,2020-12,-10.3,ec192,printed
+conf_retail,2021-01-28,2020-12,-22.1,ec192,printed
+conf_serv,2021-01-28,2020-12,-30.4,ec192,printed
+conf_cons,2021-01-28,2021-01,-43.2,ec192,printed
+conf_constr,2021-01-28,2021-01,-25.5,ec192,printed
+conf_ind,2021-01-28,2021-01,-10.0,ec192,printed
+conf_retail,2021-01-28,2021-01,-18.9,ec192,printed
+conf_serv,2021-01-28,2021-01,-28.3,ec192,printed
+veh_pcars_new,2021-02-11,2019-01,9198.0,car2021-01,printed
+veh_pcars_new,2021-02-11,2020-01,9574.0,car2021-01,printed
+veh_pcars_new,2021-02-11,2021-01,7729.0,car2021-01,printed
+ergani_balance,2021-02-18,2019-12,-3666.0,2021_02_12.ΕΡΓΑΝΗ-ΔΕΚΕΜΒΡΙΟΣ-2020.pdf,49 days
+ergani_balance,2021-02-18,2020-12,2116.0,2021_02_12.ΕΡΓΑΝΗ-ΔΕΚΕΜΒΡΙΟΣ-2020.pdf,49 days
+conf_cons,2021-02-25,2020-03,-16.5,ec191,printed
+conf_constr,2021-02-25,2020-03,-30.5,ec191,printed
+conf_ind,2021-02-25,2020-03,3.1,ec191,printed
+conf_retail,2021-02-25,2020-03,21.3,ec191,printed
+conf_serv,2021-02-25,2020-03,26.6,ec191,printed
+conf_cons,2021-02-25,2020-04,-32.6,ec191,printed
+conf_constr,2021-02-25,2020-04,-76.3,ec191,printed
+conf_ind,2021-02-25,2020-04,-5.6,ec191,printed
+conf_retail,2021-02-25,2020-04,3.2,ec191,printed
+conf_serv,2021-02-25,2020-04,1.1,ec191,printed
+conf_cons,2021-02-25,2020-05,-33.0,ec191,printed
+conf_constr,2021-02-25,2020-05,-76.1,ec191,printed
+conf_ind,2021-02-25,2020-05,-15.4,ec191,printed
+conf_retail,2021-02-25,2020-05,-22.4,ec191,printed
+conf_serv,2021-02-25,2020-05,-40.3,ec191,printed
+conf_cons,2021-02-25,2020-06,-27.7,ec191,printed
+conf_constr,2021-02-25,2020-06,-55.8,ec191,printed
+conf_ind,2021-02-25,2020-06,-18.1,ec191,printed
+conf_retail,2021-02-25,2020-06,-6.2,ec191,printed
+conf_serv,2021-02-25,2020-06,-46.8,ec191,printed
+conf_cons,2021-02-25,2020-07,-34.7,ec191,printed
+conf_constr,2021-02-25,2020-07,-31.7,ec191,printed
+conf_ind,2021-02-25,2020-07,-13.3,ec191,printed
+conf_retail,2021-02-25,2020-07,-18.3,ec191,printed
+conf_serv,2021-02-25,2020-07,-34.2,ec191,printed
+conf_cons,2021-02-25,2020-08,-35.0,ec191,printed
+conf_constr,2021-02-25,2020-08,-40.9,ec191,printed
+conf_ind,2021-02-25,2020-08,-15.5,ec191,printed
+conf_retail,2021-02-25,2020-08,-20.3,ec191,printed
+conf_serv,2021-02-25,2020-08,-28.8,ec191,printed
+conf_cons,2021-02-25,2020-09,-41.0,ec191,printed
+conf_constr,2021-02-25,2020-09,-52.1,ec191,printed
+conf_ind,2021-02-25,2020-09,-18.1,ec191,printed
+conf_retail,2021-02-25,2020-09,-21.1,ec191,printed
+conf_serv,2021-02-25,2020-09,-26.9,ec191,printed
+conf_cons,2021-02-25,2020-10,-45.5,ec191,printed
+conf_constr,2021-02-25,2020-10,-46.6,ec191,printed
+conf_ind,2021-02-25,2020-10,-9.0,ec191,printed
+conf_retail,2021-02-25,2020-10,-15.3,ec191,printed
+conf_serv,2021-02-25,2020-10,-25.6,ec191,printed
+conf_cons,2021-02-25,2020-11,-48.3,ec191,printed
+conf_constr,2021-02-25,2020-11,-31.0,ec191,printed
+conf_ind,2021-02-25,2020-11,-12.4,ec191,printed
+conf_retail,2021-02-25,2020-11,-14.3,ec191,printed
+conf_serv,2021-02-25,2020-11,-28.8,ec191,printed
+conf_cons,2021-02-25,2020-12,-44.7,ec191,printed
+conf_constr,2021-02-25,2020-12,-44.0,ec191,printed
+conf_ind,2021-02-25,2020-12,-10.3,ec191,printed
+conf_retail,2021-02-25,2020-12,-22.1,ec191,printed
+conf_serv,2021-02-25,2020-12,-30.4,ec191,printed
+conf_cons,2021-02-25,2021-01,-43.2,ec191,printed
+conf_constr,2021-02-25,2021-01,-25.5,ec191,printed
+conf_ind,2021-02-25,2021-01,-10.0,ec191,printed
+conf_retail,2021-02-25,2021-01,-18.9,ec191,printed
+conf_serv,2021-02-25,2021-01,-28.3,ec191,printed
+conf_cons,2021-02-25,2021-02,-46.2,ec191,printed
+conf_constr,2021-02-25,2021-02,-16.8,ec191,printed
+conf_ind,2021-02-25,2021-02,-10.6,ec191,printed
+conf_retail,2021-02-25,2021-02,-10.1,ec191,printed
+conf_serv,2021-02-25,2021-02,-22.6,ec191,printed
+veh_pcars_new,2021-03-11,2019-02,7553.0,car2021-02,printed
+veh_pcars_new,2021-03-11,2020-02,7854.0,car2021-02,printed
+veh_pcars_new,2021-03-11,2021-02,6652.0,car2021-02,printed
+ergani_balance,2021-03-21,2020-01,-17318.0,2021_02_1.ΕΡΓΑΝΗ-ΙΑΝΟΥΑΡΙΟΣ-2021.pdf,49 days
+ergani_balance,2021-03-21,2021-01,2338.0,2021_02_1.ΕΡΓΑΝΗ-ΙΑΝΟΥΑΡΙΟΣ-2021.pdf,49 days
+conf_cons,2021-03-30,2020-04,-32.6,ec189,printed
+conf_constr,2021-03-30,2020-04,-76.3,ec189,printed
+conf_ind,2021-03-30,2020-04,-5.6,ec189,printed
+conf_retail,2021-03-30,2020-04,3.2,ec189,printed
+conf_serv,2021-03-30,2020-04,1.1,ec189,printed
+conf_cons,2021-03-30,2020-05,-33.0,ec189,printed
+conf_constr,2021-03-30,2020-05,-76.1,ec189,printed
+conf_ind,2021-03-30,2020-05,-15.4,ec189,printed
+conf_retail,2021-03-30,2020-05,-22.4,ec189,printed
+conf_serv,2021-03-30,2020-05,-40.3,ec189,printed
+conf_cons,2021-03-30,2020-06,-27.7,ec189,printed
+conf_constr,2021-03-30,2020-06,-55.8,ec189,printed
+conf_ind,2021-03-30,2020-06,-18.1,ec189,printed
+conf_retail,2021-03-30,2020-06,-6.2,ec189,printed
+conf_serv,2021-03-30,2020-06,-46.8,ec189,printed
+conf_cons,2021-03-30,2020-07,-34.7,ec189,printed
+conf_constr,2021-03-30,2020-07,-31.7,ec189,printed
+conf_ind,2021-03-30,2020-07,-13.3,ec189,printed
+conf_retail,2021-03-30,2020-07,-18.3,ec189,printed
+conf_serv,2021-03-30,2020-07,-34.2,ec189,printed
+conf_cons,2021-03-30,2020-08,-35.0,ec189,printed
+conf_constr,2021-03-30,2020-08,-40.9,ec189,printed
+conf_ind,2021-03-30,2020-08,-15.5,ec189,printed
+conf_retail,2021-03-30,2020-08,-20.3,ec189,printed
+conf_serv,2021-03-30,2020-08,-28.8,ec189,printed
+conf_cons,2021-03-30,2020-09,-41.0,ec189,printed
+conf_constr,2021-03-30,2020-09,-52.1,ec189,printed
+conf_ind,2021-03-30,2020-09,-18.1,ec189,printed
+conf_retail,2021-03-30,2020-09,-21.1,ec189,printed
+conf_serv,2021-03-30,2020-09,-26.9,ec189,printed
+conf_cons,2021-03-30,2020-10,-45.5,ec189,printed
+conf_constr,2021-03-30,2020-10,-46.6,ec189,printed
+conf_ind,2021-03-30,2020-10,-9.0,ec189,printed
+conf_retail,2021-03-30,2020-10,-15.3,ec189,printed
+conf_serv,2021-03-30,2020-10,-25.6,ec189,printed
+conf_cons,2021-03-30,2020-11,-48.3,ec189,printed
+conf_constr,2021-03-30,2020-11,-31.0,ec189,printed
+conf_ind,2021-03-30,2020-11,-12.4,ec189,printed
+conf_retail,2021-03-30,2020-11,-14.3,ec189,printed
+conf_serv,2021-03-30,2020-11,-28.8,ec189,printed
+conf_cons,2021-03-30,2020-12,-44.7,ec189,printed
+conf_constr,2021-03-30,2020-12,-44.0,ec189,printed
+conf_ind,2021-03-30,2020-12,-10.3,ec189,printed
+conf_retail,2021-03-30,2020-12,-22.1,ec189,printed
+conf_serv,2021-03-30,2020-12,-30.4,ec189,printed
+conf_cons,2021-03-30,2021-01,-43.2,ec189,printed
+conf_constr,2021-03-30,2021-01,-25.5,ec189,printed
+conf_ind,2021-03-30,2021-01,-10.0,ec189,printed
+conf_retail,2021-03-30,2021-01,-18.9,ec189,printed
+conf_serv,2021-03-30,2021-01,-28.3,ec189,printed
+conf_cons,2021-03-30,2021-02,-46.2,ec189,printed
+conf_constr,2021-03-30,2021-02,-16.8,ec189,printed
+conf_ind,2021-03-30,2021-02,-10.6,ec189,printed
+conf_retail,2021-03-30,2021-02,-10.1,ec189,printed
+conf_serv,2021-03-30,2021-02,-22.6,ec189,printed
+conf_cons,2021-03-30,2021-03,-39.5,ec189,printed
+conf_constr,2021-03-30,2021-03,-12.2,ec189,printed
+conf_ind,2021-03-30,2021-03,-7.5,ec189,printed
+conf_retail,2021-03-30,2021-03,-1.3,ec189,printed
+conf_serv,2021-03-30,2021-03,-18.2,ec189,printed
+veh_pcars_new,2021-04-09,2019-03,9517.0,car2021-03,printed
+veh_pcars_new,2021-04-09,2020-03,3703.0,car2021-03,printed
+veh_pcars_new,2021-04-09,2021-03,8983.0,car2021-03,printed
+ergani_balance,2021-04-18,2020-02,24867.0,2021_03_ΕΡΓΑΝΗ-ΦΕΒΡΟΥΑΡΙΟΣ-2021.pdf,49 days
+ergani_balance,2021-04-18,2021-02,27233.0,2021_03_ΕΡΓΑΝΗ-ΦΕΒΡΟΥΑΡΙΟΣ-2021.pdf,49 days
+veh_pcars_new,2021-05-14,2019-04,12294.0,car2021-04,printed
+veh_pcars_new,2021-05-14,2020-04,2427.0,car2021-04,printed
+veh_pcars_new,2021-05-14,2021-04,10043.0,car2021-04,printed
+ergani_balance,2021-05-19,2020-03,-41903.0,2021_05_ΕΡΓΑΝΗ_2021_03.pdf,49 days
+ergani_balance,2021-05-19,2021-03,19161.0,2021_05_ΕΡΓΑΝΗ_2021_03.pdf,49 days
+conf_cons,2021-05-28,2020-06,-27.7,ec185,printed
+conf_constr,2021-05-28,2020-06,-55.8,ec185,printed
+conf_ind,2021-05-28,2020-06,-18.1,ec185,printed
+conf_retail,2021-05-28,2020-06,-6.2,ec185,printed
+conf_serv,2021-05-28,2020-06,-46.8,ec185,printed
+conf_cons,2021-05-28,2020-07,-34.7,ec185,printed
+conf_constr,2021-05-28,2020-07,-31.7,ec185,printed
+conf_ind,2021-05-28,2020-07,-13.3,ec185,printed
+conf_retail,2021-05-28,2020-07,-18.3,ec185,printed
+conf_serv,2021-05-28,2020-07,-34.2,ec185,printed
+conf_cons,2021-05-28,2020-08,-35.0,ec185,printed
+conf_constr,2021-05-28,2020-08,-40.9,ec185,printed
+conf_ind,2021-05-28,2020-08,-15.5,ec185,printed
+conf_retail,2021-05-28,2020-08,-20.3,ec185,printed
+conf_serv,2021-05-28,2020-08,-28.8,ec185,printed
+conf_cons,2021-05-28,2020-09,-41.0,ec185,printed
+conf_constr,2021-05-28,2020-09,-52.1,ec185,printed
+conf_ind,2021-05-28,2020-09,-18.1,ec185,printed
+conf_retail,2021-05-28,2020-09,-21.1,ec185,printed
+conf_serv,2021-05-28,2020-09,-26.9,ec185,printed
+conf_cons,2021-05-28,2020-10,-45.5,ec185,printed
+conf_constr,2021-05-28,2020-10,-46.6,ec185,printed
+conf_ind,2021-05-28,2020-10,-9.0,ec185,printed
+conf_retail,2021-05-28,2020-10,-15.3,ec185,printed
+conf_serv,2021-05-28,2020-10,-25.6,ec185,printed
+conf_cons,2021-05-28,2020-11,-48.3,ec185,printed
+conf_constr,2021-05-28,2020-11,-31.0,ec185,printed
+conf_ind,2021-05-28,2020-11,-12.4,ec185,printed
+conf_retail,2021-05-28,2020-11,-14.3,ec185,printed
+conf_serv,2021-05-28,2020-11,-28.8,ec185,printed
+conf_cons,2021-05-28,2020-12,-44.7,ec185,printed
+conf_constr,2021-05-28,2020-12,-44.0,ec185,printed
+conf_ind,2021-05-28,2020-12,-10.3,ec185,printed
+conf_retail,2021-05-28,2020-12,-22.1,ec185,printed
+conf_serv,2021-05-28,2020-12,-30.4,ec185,printed
+conf_cons,2021-05-28,2021-01,-43.2,ec185,printed
+conf_constr,2021-05-28,2021-01,-25.5,ec185,printed
+conf_ind,2021-05-28,2021-01,-10.0,ec185,printed
+conf_retail,2021-05-28,2021-01,-18.9,ec185,printed
+conf_serv,2021-05-28,2021-01,-28.3,ec185,printed
+conf_cons,2021-05-28,2021-02,-46.2,ec185,printed
+conf_constr,2021-05-28,2021-02,-16.8,ec185,printed
+conf_ind,2021-05-28,2021-02,-10.6,ec185,printed
+conf_retail,2021-05-28,2021-02,-10.1,ec185,printed
+conf_serv,2021-05-28,2021-02,-22.6,ec185,printed
+conf_cons,2021-05-28,2021-03,-39.5,ec185,printed
+conf_constr,2021-05-28,2021-03,-12.2,ec185,printed
+conf_ind,2021-05-28,2021-03,-7.5,ec185,printed
+conf_retail,2021-05-28,2021-03,-1.3,ec185,printed
+conf_serv,2021-05-28,2021-03,-18.2,ec185,printed
+conf_cons,2021-05-28,2021-04,-34.6,ec185,printed
+conf_constr,2021-05-28,2021-04,5.1,ec185,printed
+conf_ind,2021-05-28,2021-04,-5.8,ec185,printed
+conf_retail,2021-05-28,2021-04,3.2,ec185,printed
+conf_serv,2021-05-28,2021-04,-17.6,ec185,printed
+conf_cons,2021-05-28,2021-05,-22.2,ec185,printed
+conf_constr,2021-05-28,2021-05,-2.1,ec185,printed
+conf_ind,2021-05-28,2021-05,7.1,ec185,printed
+conf_retail,2021-05-28,2021-05,5.0,ec185,printed
+conf_serv,2021-05-28,2021-05,13.1,ec185,printed
+veh_pcars_new,2021-06-11,2019-05,13828.0,car2021-05,printed
+veh_pcars_new,2021-06-11,2020-05,4434.0,car2021-05,printed
+veh_pcars_new,2021-06-11,2021-05,10845.0,car2021-05,printed
+ergani_balance,2021-06-18,2020-04,7205.0,2021_05_ΕΡΓΑΝΗ_2021_04.pdf,49 days
+ergani_balance,2021-06-18,2021-04,33210.0,2021_05_ΕΡΓΑΝΗ_2021_04.pdf,49 days
+veh_pcars_new,2021-07-09,2019-06,13131.0,car2021-06,printed
+veh_pcars_new,2021-07-09,2020-06,7929.0,car2021-06,printed
+veh_pcars_new,2021-07-09,2021-06,13849.0,car2021-06,printed
+ergani_balance,2021-07-19,2020-05,32975.0,2021_06_5.-ΕΡΓΑΝΗ-ΜΑΙΟΣ-2021.pdf,49 days
+ergani_balance,2021-07-19,2021-05,95166.0,2021_06_5.-ΕΡΓΑΝΗ-ΜΑΙΟΣ-2021.pdf,49 days
+veh_pcars_new,2021-08-11,2019-07,11715.0,car2021-07,printed
+veh_pcars_new,2021-08-11,2020-07,9503.0,car2021-07,printed
+veh_pcars_new,2021-08-11,2021-07,10587.0,car2021-07,printed
+ergani_balance,2021-08-18,2020-06,37568.0,2021_07_6.-ΕΡΓΑΝΗ-ΙΟΥΝΙΟΣ-2021.pdf,49 days
+ergani_balance,2021-08-18,2021-06,73502.0,2021_07_6.-ΕΡΓΑΝΗ-ΙΟΥΝΙΟΣ-2021.pdf,49 days
+conf_cons,2021-08-30,2020-09,-41.0,ec178,printed
+conf_constr,2021-08-30,2020-09,-52.1,ec178,printed
+conf_ind,2021-08-30,2020-09,-18.1,ec178,printed
+conf_retail,2021-08-30,2020-09,-21.1,ec178,printed
+conf_serv,2021-08-30,2020-09,-26.9,ec178,printed
+conf_cons,2021-08-30,2020-10,-45.5,ec178,printed
+conf_constr,2021-08-30,2020-10,-46.6,ec178,printed
+conf_ind,2021-08-30,2020-10,-9.0,ec178,printed
+conf_retail,2021-08-30,2020-10,-15.3,ec178,printed
+conf_serv,2021-08-30,2020-10,-25.6,ec178,printed
+conf_cons,2021-08-30,2020-11,-48.3,ec178,printed
+conf_constr,2021-08-30,2020-11,-31.0,ec178,printed
+conf_ind,2021-08-30,2020-11,-12.4,ec178,printed
+conf_retail,2021-08-30,2020-11,-14.3,ec178,printed
+conf_serv,2021-08-30,2020-11,-28.8,ec178,printed
+conf_cons,2021-08-30,2020-12,-44.7,ec178,printed
+conf_constr,2021-08-30,2020-12,-44.0,ec178,printed
+conf_ind,2021-08-30,2020-12,-10.3,ec178,printed
+conf_retail,2021-08-30,2020-12,-22.1,ec178,printed
+conf_serv,2021-08-30,2020-12,-30.4,ec178,printed
+conf_cons,2021-08-30,2021-01,-43.2,ec178,printed
+conf_constr,2021-08-30,2021-01,-25.5,ec178,printed
+conf_ind,2021-08-30,2021-01,-10.0,ec178,printed
+conf_retail,2021-08-30,2021-01,-18.9,ec178,printed
+conf_serv,2021-08-30,2021-01,-28.3,ec178,printed
+conf_cons,2021-08-30,2021-02,-46.2,ec178,printed
+conf_constr,2021-08-30,2021-02,-16.8,ec178,printed
+conf_ind,2021-08-30,2021-02,-10.6,ec178,printed
+conf_retail,2021-08-30,2021-02,-10.1,ec178,printed
+conf_serv,2021-08-30,2021-02,-22.6,ec178,printed
+conf_cons,2021-08-30,2021-03,-39.5,ec178,printed
+conf_constr,2021-08-30,2021-03,-12.2,ec178,printed
+conf_ind,2021-08-30,2021-03,-7.5,ec178,printed
+conf_retail,2021-08-30,2021-03,-1.3,ec178,printed
+conf_serv,2021-08-30,2021-03,-18.2,ec178,printed
+conf_cons,2021-08-30,2021-04,-34.6,ec178,printed
+conf_constr,2021-08-30,2021-04,5.1,ec178,printed
+conf_ind,2021-08-30,2021-04,-5.8,ec178,printed
+conf_retail,2021-08-30,2021-04,3.2,ec178,printed
+conf_serv,2021-08-30,2021-04,-17.6,ec178,printed
+conf_cons,2021-08-30,2021-05,-22.2,ec178,printed
+conf_constr,2021-08-30,2021-05,-2.1,ec178,printed
+conf_ind,2021-08-30,2021-05,7.1,ec178,printed
+conf_retail,2021-08-30,2021-05,5.0,ec178,printed
+conf_serv,2021-08-30,2021-05,13.1,ec178,printed
+conf_cons,2021-08-30,2021-06,-25.6,ec178,printed
+conf_constr,2021-08-30,2021-06,-6.3,ec178,printed
+conf_ind,2021-08-30,2021-06,3.0,ec178,printed
+conf_retail,2021-08-30,2021-06,2.8,ec178,printed
+conf_serv,2021-08-30,2021-06,27.5,ec178,printed
+conf_cons,2021-08-30,2021-07,-32.9,ec178,printed
+conf_constr,2021-08-30,2021-07,0.4,ec178,printed
+conf_ind,2021-08-30,2021-07,7.4,ec178,printed
+conf_retail,2021-08-30,2021-07,10.8,ec178,printed
+conf_serv,2021-08-30,2021-07,25.4,ec178,printed
+conf_cons,2021-08-30,2021-08,-35.1,ec178,printed
+conf_constr,2021-08-30,2021-08,-1.2,ec178,printed
+conf_ind,2021-08-30,2021-08,10.5,ec178,printed
+conf_retail,2021-08-30,2021-08,9.3,ec178,printed
+conf_serv,2021-08-30,2021-08,26.0,ec178,printed
+veh_pcars_new,2021-09-09,2019-08,9592.0,car2021-08,printed
+veh_pcars_new,2021-09-09,2020-08,6851.0,car2021-08,printed
+veh_pcars_new,2021-09-09,2021-08,6093.0,car2021-08,printed
+ergani_balance,2021-09-18,2020-07,67911.0,2021_08_7.-ΕΡΓΑΝΗ-ΙΟΥΛΙΟΣ-2021.pdf,49 days
+ergani_balance,2021-09-18,2021-07,24395.0,2021_08_7.-ΕΡΓΑΝΗ-ΙΟΥΛΙΟΣ-2021.pdf,49 days
+veh_pcars_new,2021-10-11,2019-09,5896.0,car2021-09,printed
+veh_pcars_new,2021-10-11,2020-09,7106.0,car2021-09,printed
+veh_pcars_new,2021-10-11,2021-09,6596.0,car2021-09,printed
+ergani_balance,2021-10-19,2020-08,4342.0,2021_09_08.2021_ΕΡΓΑΝΗ.pdf,49 days
+ergani_balance,2021-10-19,2021-08,-9875.0,2021_09_08.2021_ΕΡΓΑΝΗ.pdf,49 days
+ergani_balance,2021-11-18,2020-09,38529.0,2021_10_9.2021-ΕΡΓΑΝΗ-ΣΕΠΤΕΜΒΡΙΟΣ.pdf,49 days
+ergani_balance,2021-11-18,2021-09,19727.0,2021_10_9.2021-ΕΡΓΑΝΗ-ΣΕΠΤΕΜΒΡΙΟΣ.pdf,49 days
+veh_pcars_new,2021-11-23,2019-10,7250.0,car2021-10,printed
+veh_pcars_new,2021-11-23,2020-10,6786.0,car2021-10,printed
+veh_pcars_new,2021-11-23,2021-10,6331.0,car2021-10,printed
+veh_pcars_new,2021-12-15,2019-11,7446.0,car2021-11,printed
+veh_pcars_new,2021-12-15,2020-11,7639.0,car2021-11,printed
+veh_pcars_new,2021-12-15,2021-11,7085.0,car2021-11,printed
+ergani_balance,2021-12-19,2020-10,-33356.0,2021_11_10.-ΕΡΓΑΝΗ-ΟΚΤΩΒΡΙΟΣ-2021.pdf,49 days
+ergani_balance,2021-12-19,2021-10,-70048.0,2021_11_10.-ΕΡΓΑΝΗ-ΟΚΤΩΒΡΙΟΣ-2021.pdf,49 days
+veh_pcars_new,2022-01-14,2019-12,6587.0,car2021-12,printed
+veh_pcars_new,2022-01-14,2020-12,5791.0,car2021-12,printed
+veh_pcars_new,2022-01-14,2021-12,5481.0,car2021-12,printed
+ergani_balance,2022-01-18,2020-11,-29933.0,2021_12_12.ΕΡΓΑΝΗ-ΝΟΕΜΒΡΙΟΣ-2021.pdf,49 days
+ergani_balance,2022-01-18,2021-11,-79129.0,2021_12_12.ΕΡΓΑΝΗ-ΝΟΕΜΒΡΙΟΣ-2021.pdf,49 days
+veh_pcars_new,2022-02-11,2020-01,9574.0,car2022-01,printed
+veh_pcars_new,2022-02-11,2021-01,7729.0,car2022-01,printed
+veh_pcars_new,2022-02-11,2022-01,5522.0,car2022-01,printed
+ergani_balance,2022-02-18,2020-12,2116.0,2022_01_12.-ΕΡΓΑΝΗ-ΔΕΚΕΜΒΡΙΟΣ-2021-.pdf,49 days
+ergani_balance,2022-02-18,2021-12,-2598.0,2022_01_12.-ΕΡΓΑΝΗ-ΔΕΚΕΜΒΡΙΟΣ-2021-.pdf,49 days
+veh_pcars_new,2022-03-16,2020-02,7854.0,car2022-02,printed
+veh_pcars_new,2022-03-16,2021-02,6652.0,car2022-02,printed
+veh_pcars_new,2022-03-16,2022-02,8502.0,car2022-02,printed
+ergani_balance,2022-03-21,2021-01,2338.0,2022_02_1.-ΕΡΓΑΝΗ-ΙΑΝΟΥΑΡΙΟΣ-2022.pdf,49 days
+ergani_balance,2022-03-21,2022-01,-25804.0,2022_02_1.-ΕΡΓΑΝΗ-ΙΑΝΟΥΑΡΙΟΣ-2022.pdf,49 days
+conf_cons,2022-03-30,2021-04,-34.6,ec169,printed
+conf_constr,2022-03-30,2021-04,5.1,ec169,printed
+conf_ind,2022-03-30,2021-04,-5.8,ec169,printed
+conf_retail,2022-03-30,2021-04,3.2,ec169,printed
+conf_serv,2022-03-30,2021-04,-17.6,ec169,printed
+conf_cons,2022-03-30,2021-05,-22.2,ec169,printed
+conf_constr,2022-03-30,2021-05,-2.1,ec169,printed
+conf_ind,2022-03-30,2021-05,7.1,ec169,printed
+conf_retail,2022-03-30,2021-05,5.0,ec169,printed
+conf_serv,2022-03-30,2021-05,13.1,ec169,printed
+conf_cons,2022-03-30,2021-06,-25.6,ec169,printed
+conf_constr,2022-03-30,2021-06,-6.3,ec169,printed
+conf_ind,2022-03-30,2021-06,3.0,ec169,printed
+conf_retail,2022-03-30,2021-06,2.8,ec169,printed
+conf_serv,2022-03-30,2021-06,27.5,ec169,printed
+conf_cons,2022-03-30,2021-07,-32.9,ec169,printed
+conf_constr,2022-03-30,2021-07,0.4,ec169,printed
+conf_ind,2022-03-30,2021-07,7.4,ec169,printed
+conf_retail,2022-03-30,2021-07,10.8,ec169,printed
+conf_serv,2022-03-30,2021-07,25.4,ec169,printed
+conf_cons,2022-03-30,2021-08,-35.1,ec169,printed
+conf_constr,2022-03-30,2021-08,-1.2,ec169,printed
+conf_ind,2022-03-30,2021-08,10.5,ec169,printed
+conf_retail,2022-03-30,2021-08,9.3,ec169,printed
+conf_serv,2022-03-30,2021-08,26.0,ec169,printed
+conf_cons,2022-03-30,2021-09,-38.3,ec169,printed
+conf_constr,2022-03-30,2021-09,12.3,ec169,printed
+conf_ind,2022-03-30,2021-09,3.3,ec169,printed
+conf_retail,2022-03-30,2021-09,2.1,ec169,printed
+conf_serv,2022-03-30,2021-09,34.5,ec169,printed
+conf_cons,2022-03-30,2021-10,-44.7,ec169,printed
+conf_constr,2022-03-30,2021-10,6.8,ec169,printed
+conf_ind,2022-03-30,2021-10,8.6,ec169,printed
+conf_retail,2022-03-30,2021-10,17.3,ec169,printed
+conf_serv,2022-03-30,2021-10,40.5,ec169,printed
+conf_cons,2022-03-30,2021-11,-40.8,ec169,printed
+conf_constr,2022-03-30,2021-11,1.4,ec169,printed
+conf_ind,2022-03-30,2021-11,9.3,ec169,printed
+conf_retail,2022-03-30,2021-11,9.7,ec169,printed
+conf_serv,2022-03-30,2021-11,46.3,ec169,printed
+conf_cons,2022-03-30,2021-12,-43.2,ec169,printed
+conf_constr,2022-03-30,2021-12,-7.0,ec169,printed
+conf_ind,2022-03-30,2021-12,7.5,ec169,printed
+conf_retail,2022-03-30,2021-12,19.2,ec169,printed
+conf_serv,2022-03-30,2021-12,37.5,ec169,printed
+conf_cons,2022-03-30,2022-01,-42.3,ec169,printed
+conf_constr,2022-03-30,2022-01,-14.8,ec169,printed
+conf_ind,2022-03-30,2022-01,13.2,ec169,printed
+conf_retail,2022-03-30,2022-01,11.3,ec169,printed
+conf_serv,2022-03-30,2022-01,39.4,ec169,printed
+conf_cons,2022-03-30,2022-02,-39.5,ec169,printed
+conf_constr,2022-03-30,2022-02,-6.6,ec169,printed
+conf_ind,2022-03-30,2022-02,9.8,ec169,printed
+conf_retail,2022-03-30,2022-02,10.0,ec169,printed
+conf_serv,2022-03-30,2022-02,43.2,ec169,printed
+conf_cons,2022-03-30,2022-03,-46.6,ec169,printed
+conf_constr,2022-03-30,2022-03,-3.7,ec169,printed
+conf_ind,2022-03-30,2022-03,11.3,ec169,printed
+conf_retail,2022-03-30,2022-03,8.1,ec169,printed
+conf_serv,2022-03-30,2022-03,37.7,ec169,printed
+veh_pcars_new,2022-04-12,2020-03,3703.0,car2022-03,printed
+veh_pcars_new,2022-04-12,2021-03,8983.0,car2022-03,printed
+veh_pcars_new,2022-04-12,2022-03,8413.0,car2022-03,printed
+ergani_balance,2022-04-18,2021-02,27233.0,2022_03_2.-ΕΡΓΑΝΗ-ΦΕΒΡΟΥΑΡΙΟΣ-2022.pdf,49 days
+ergani_balance,2022-04-18,2022-02,15189.0,2022_03_2.-ΕΡΓΑΝΗ-ΦΕΒΡΟΥΑΡΙΟΣ-2022.pdf,49 days
+veh_pcars_new,2022-05-13,2020-04,2427.0,car2022-04,printed
+veh_pcars_new,2022-05-13,2021-04,10043.0,car2022-04,printed
+veh_pcars_new,2022-05-13,2022-04,9294.0,car2022-04,printed
+ergani_balance,2022-05-19,2021-03,19161.0,2022_04_3.-ΜΑΡΤΙΟΣ-2022.pdf,49 days
+ergani_balance,2022-05-19,2022-03,34373.0,2022_04_3.-ΜΑΡΤΙΟΣ-2022.pdf,49 days
+conf_cons,2022-05-30,2021-06,-24.7,ec163,printed
+conf_constr,2022-05-30,2021-06,-11.0,ec163,printed
+conf_ind,2022-05-30,2021-06,2.1,ec163,printed
+conf_retail,2022-05-30,2021-06,2.5,ec163,printed
+conf_serv,2022-05-30,2021-06,30.7,ec163,printed
+conf_cons,2022-05-30,2021-07,-31.4,ec163,printed
+conf_constr,2022-05-30,2021-07,2.0,ec163,printed
+conf_ind,2022-05-30,2021-07,7.6,ec163,printed
+conf_retail,2022-05-30,2021-07,9.1,ec163,printed
+conf_serv,2022-05-30,2021-07,29.8,ec163,printed
+conf_cons,2022-05-30,2021-08,-32.0,ec163,printed
+conf_constr,2022-05-30,2021-08,-6.3,ec163,printed
+conf_ind,2022-05-30,2021-08,9.3,ec163,printed
+conf_retail,2022-05-30,2021-08,9.4,ec163,printed
+conf_serv,2022-05-30,2021-08,29.8,ec163,printed
+conf_cons,2022-05-30,2021-09,-37.5,ec163,printed
+conf_constr,2022-05-30,2021-09,10.0,ec163,printed
+conf_ind,2022-05-30,2021-09,2.2,ec163,printed
+conf_retail,2022-05-30,2021-09,3.7,ec163,printed
+conf_serv,2022-05-30,2021-09,35.7,ec163,printed
+conf_cons,2022-05-30,2021-10,-39.8,ec163,printed
+conf_constr,2022-05-30,2021-10,3.3,ec163,printed
+conf_ind,2022-05-30,2021-10,8.5,ec163,printed
+conf_retail,2022-05-30,2021-10,20.7,ec163,printed
+conf_serv,2022-05-30,2021-10,40.8,ec163,printed
+conf_cons,2022-05-30,2021-11,-38.5,ec163,printed
+conf_constr,2022-05-30,2021-11,-1.1,ec163,printed
+conf_ind,2022-05-30,2021-11,9.0,ec163,printed
+conf_retail,2022-05-30,2021-11,13.2,ec163,printed
+conf_serv,2022-05-30,2021-11,45.5,ec163,printed
+conf_cons,2022-05-30,2021-12,-38.2,ec163,printed
+conf_constr,2022-05-30,2021-12,-7.2,ec163,printed
+conf_ind,2022-05-30,2021-12,8.8,ec163,printed
+conf_retail,2022-05-30,2021-12,21.3,ec163,printed
+conf_serv,2022-05-30,2021-12,34.4,ec163,printed
+conf_cons,2022-05-30,2022-01,-40.5,ec163,printed
+conf_constr,2022-05-30,2022-01,-9.4,ec163,printed
+conf_ind,2022-05-30,2022-01,13.5,ec163,printed
+conf_retail,2022-05-30,2022-01,15.2,ec163,printed
+conf_serv,2022-05-30,2022-01,33.2,ec163,printed
+conf_cons,2022-05-30,2022-02,-38.9,ec163,printed
+conf_constr,2022-05-30,2022-02,-2.2,ec163,printed
+conf_ind,2022-05-30,2022-02,10.3,ec163,printed
+conf_retail,2022-05-30,2022-02,9.6,ec163,printed
+conf_serv,2022-05-30,2022-02,42.5,ec163,printed
+conf_cons,2022-05-30,2022-03,-51.4,ec163,printed
+conf_constr,2022-05-30,2022-03,1.3,ec163,printed
+conf_ind,2022-05-30,2022-03,10.3,ec163,printed
+conf_retail,2022-05-30,2022-03,6.6,ec163,printed
+conf_serv,2022-05-30,2022-03,36.5,ec163,printed
+conf_cons,2022-05-30,2022-04,-55.3,ec163,printed
+conf_constr,2022-05-30,2022-04,-7.2,ec163,printed
+conf_ind,2022-05-30,2022-04,3.8,ec163,printed
+conf_retail,2022-05-30,2022-04,1.1,ec163,printed
+conf_serv,2022-05-30,2022-04,19.4,ec163,printed
+conf_cons,2022-05-30,2022-05,-51.3,ec163,printed
+conf_constr,2022-05-30,2022-05,-26.5,ec163,printed
+conf_ind,2022-05-30,2022-05,5.9,ec163,printed
+conf_retail,2022-05-30,2022-05,2.2,ec163,printed
+conf_serv,2022-05-30,2022-05,20.4,ec163,printed
+veh_pcars_new,2022-06-10,2020-05,4434.0,car2022-05,printed
+veh_pcars_new,2022-06-10,2021-05,10845.0,car2022-05,printed
+veh_pcars_new,2022-06-10,2022-05,11994.0,car2022-05,printed
+ergani_balance,2022-06-18,2021-04,33210.0,2022_05_4.-ΕΡΓΑΝΗ-ΑΠΡΙΛΙΟΣ-2022.pdf,49 days
+ergani_balance,2022-06-18,2022-04,124365.0,2022_05_4.-ΕΡΓΑΝΗ-ΑΠΡΙΛΙΟΣ-2022.pdf,49 days
+veh_pcars_new,2022-07-12,2020-06,7929.0,car2022-06,printed
+veh_pcars_new,2022-07-12,2021-06,13849.0,car2022-06,printed
+veh_pcars_new,2022-07-12,2022-06,11092.0,car2022-06,printed
+ergani_balance,2022-07-19,2021-05,95166.0,2022_06_5.-ΕΡΓΑΝΗ-ΜΑΙΟΣ-2022.pdf,49 days
+ergani_balance,2022-07-19,2022-05,99956.0,2022_06_5.-ΕΡΓΑΝΗ-ΜΑΙΟΣ-2022.pdf,49 days
+conf_cons,2022-07-28,2021-08,-32.0,ec157,printed
+conf_constr,2022-07-28,2021-08,-5.0,ec157,printed
+conf_ind,2022-07-28,2021-08,9.4,ec157,printed
+conf_retail,2022-07-28,2021-08,9.6,ec157,printed
+conf_serv,2022-07-28,2021-08,29.9,ec157,printed
+conf_cons,2022-07-28,2021-09,-37.5,ec157,printed
+conf_constr,2022-07-28,2021-09,9.8,ec157,printed
+conf_ind,2022-07-28,2021-09,2.2,ec157,printed
+conf_retail,2022-07-28,2021-09,3.8,ec157,printed
+conf_serv,2022-07-28,2021-09,35.7,ec157,printed
+conf_cons,2022-07-28,2021-10,-39.8,ec157,printed
+conf_constr,2022-07-28,2021-10,1.5,ec157,printed
+conf_ind,2022-07-28,2021-10,8.4,ec157,printed
+conf_retail,2022-07-28,2021-10,20.9,ec157,printed
+conf_serv,2022-07-28,2021-10,40.9,ec157,printed
+conf_cons,2022-07-28,2021-11,-38.5,ec157,printed
+conf_constr,2022-07-28,2021-11,-2.8,ec157,printed
+conf_ind,2022-07-28,2021-11,8.9,ec157,printed
+conf_retail,2022-07-28,2021-11,13.3,ec157,printed
+conf_serv,2022-07-28,2021-11,45.6,ec157,printed
+conf_cons,2022-07-28,2021-12,-38.2,ec157,printed
+conf_constr,2022-07-28,2021-12,-7.0,ec157,printed
+conf_ind,2022-07-28,2021-12,8.6,ec157,printed
+conf_retail,2022-07-28,2021-12,21.3,ec157,printed
+conf_serv,2022-07-28,2021-12,34.4,ec157,printed
+conf_cons,2022-07-28,2022-01,-40.5,ec157,printed
+conf_constr,2022-07-28,2022-01,-10.3,ec157,printed
+conf_ind,2022-07-28,2022-01,13.1,ec157,printed
+conf_retail,2022-07-28,2022-01,15.0,ec157,printed
+conf_serv,2022-07-28,2022-01,33.2,ec157,printed
+conf_cons,2022-07-28,2022-02,-38.9,ec157,printed
+conf_constr,2022-07-28,2022-02,-3.4,ec157,printed
+conf_ind,2022-07-28,2022-02,9.8,ec157,printed
+conf_retail,2022-07-28,2022-02,9.3,ec157,printed
+conf_serv,2022-07-28,2022-02,42.4,ec157,printed
+conf_cons,2022-07-28,2022-03,-51.4,ec157,printed
+conf_constr,2022-07-28,2022-03,1.1,ec157,printed
+conf_ind,2022-07-28,2022-03,9.7,ec157,printed
+conf_retail,2022-07-28,2022-03,6.1,ec157,printed
+conf_serv,2022-07-28,2022-03,36.5,ec157,printed
+conf_cons,2022-07-28,2022-04,-55.3,ec157,printed
+conf_constr,2022-07-28,2022-04,-6.7,ec157,printed
+conf_ind,2022-07-28,2022-04,3.0,ec157,printed
+conf_retail,2022-07-28,2022-04,0.4,ec157,printed
+conf_serv,2022-07-28,2022-04,19.3,ec157,printed
+conf_cons,2022-07-28,2022-05,-51.3,ec157,printed
+conf_constr,2022-07-28,2022-05,-25.0,ec157,printed
+conf_ind,2022-07-28,2022-05,5.2,ec157,printed
+conf_retail,2022-07-28,2022-05,1.0,ec157,printed
+conf_serv,2022-07-28,2022-05,20.3,ec157,printed
+conf_cons,2022-07-28,2022-06,-52.5,ec157,printed
+conf_constr,2022-07-28,2022-06,-14.5,ec157,printed
+conf_ind,2022-07-28,2022-06,0.2,ec157,printed
+conf_retail,2022-07-28,2022-06,-1.1,ec157,printed
+conf_serv,2022-07-28,2022-06,16.9,ec157,printed
+conf_cons,2022-07-28,2022-07,-55.3,ec157,printed
+conf_constr,2022-07-28,2022-07,-34.7,ec157,printed
+conf_ind,2022-07-28,2022-07,-0.1,ec157,printed
+conf_retail,2022-07-28,2022-07,3.0,ec157,printed
+conf_serv,2022-07-28,2022-07,15.2,ec157,printed
+veh_pcars_new,2022-08-11,2020-07,9503.0,car2022-07,printed
+veh_pcars_new,2022-08-11,2021-07,10587.0,car2022-07,printed
+veh_pcars_new,2022-08-11,2022-07,10875.0,car2022-07,printed
+ergani_balance,2022-08-18,2021-06,73502.0,2022_07_6.-ΕΡΓΑΝΗ-ΙΟΥΝΙΟΣ-2022.pdf,49 days
+ergani_balance,2022-08-18,2022-06,19113.0,2022_07_6.-ΕΡΓΑΝΗ-ΙΟΥΝΙΟΣ-2022.pdf,49 days
+conf_cons,2022-08-30,2021-09,-37.5,ec154,printed
+conf_constr,2022-08-30,2021-09,9.9,ec154,printed
+conf_ind,2022-08-30,2021-09,2.2,ec154,printed
+conf_retail,2022-08-30,2021-09,4.1,ec154,printed
+conf_serv,2022-08-30,2021-09,35.7,ec154,printed
+conf_cons,2022-08-30,2021-10,-39.8,ec154,printed
+conf_constr,2022-08-30,2021-10,1.6,ec154,printed
+conf_ind,2022-08-30,2021-10,8.5,ec154,printed
+conf_retail,2022-08-30,2021-10,21.0,ec154,printed
+conf_serv,2022-08-30,2021-10,40.8,ec154,printed
+conf_cons,2022-08-30,2021-11,-38.5,ec154,printed
+conf_constr,2022-08-30,2021-11,-2.8,ec154,printed
+conf_ind,2022-08-30,2021-11,8.9,ec154,printed
+conf_retail,2022-08-30,2021-11,13.4,ec154,printed
+conf_serv,2022-08-30,2021-11,45.5,ec154,printed
+conf_cons,2022-08-30,2021-12,-38.2,ec154,printed
+conf_constr,2022-08-30,2021-12,-7.0,ec154,printed
+conf_ind,2022-08-30,2021-12,8.6,ec154,printed
+conf_retail,2022-08-30,2021-12,21.3,ec154,printed
+conf_serv,2022-08-30,2021-12,34.4,ec154,printed
+conf_cons,2022-08-30,2022-01,-40.5,ec154,printed
+conf_constr,2022-08-30,2022-01,-10.4,ec154,printed
+conf_ind,2022-08-30,2022-01,13.1,ec154,printed
+conf_retail,2022-08-30,2022-01,15.0,ec154,printed
+conf_serv,2022-08-30,2022-01,33.2,ec154,printed
+conf_cons,2022-08-30,2022-02,-38.9,ec154,printed
+conf_constr,2022-08-30,2022-02,-3.4,ec154,printed
+conf_ind,2022-08-30,2022-02,9.7,ec154,printed
+conf_retail,2022-08-30,2022-02,9.2,ec154,printed
+conf_serv,2022-08-30,2022-02,42.4,ec154,printed
+conf_cons,2022-08-30,2022-03,-51.4,ec154,printed
+conf_constr,2022-08-30,2022-03,1.0,ec154,printed
+conf_ind,2022-08-30,2022-03,9.6,ec154,printed
+conf_retail,2022-08-30,2022-03,5.8,ec154,printed
+conf_serv,2022-08-30,2022-03,36.5,ec154,printed
+conf_cons,2022-08-30,2022-04,-55.3,ec154,printed
+conf_constr,2022-08-30,2022-04,-6.8,ec154,printed
+conf_ind,2022-08-30,2022-04,2.9,ec154,printed
+conf_retail,2022-08-30,2022-04,0.0,ec154,printed
+conf_serv,2022-08-30,2022-04,19.3,ec154,printed
+conf_cons,2022-08-30,2022-05,-51.3,ec154,printed
+conf_constr,2022-08-30,2022-05,-25.0,ec154,printed
+conf_ind,2022-08-30,2022-05,5.1,ec154,printed
+conf_retail,2022-08-30,2022-05,0.4,ec154,printed
+conf_serv,2022-08-30,2022-05,20.3,ec154,printed
+conf_cons,2022-08-30,2022-06,-52.5,ec154,printed
+conf_constr,2022-08-30,2022-06,-14.6,ec154,printed
+conf_ind,2022-08-30,2022-06,0.0,ec154,printed
+conf_retail,2022-08-30,2022-06,-1.9,ec154,printed
+conf_serv,2022-08-30,2022-06,16.9,ec154,printed
+conf_cons,2022-08-30,2022-07,-55.3,ec154,printed
+conf_constr,2022-08-30,2022-07,-34.8,ec154,printed
+conf_ind,2022-08-30,2022-07,-0.2,ec154,printed
+conf_retail,2022-08-30,2022-07,2.3,ec154,printed
+conf_serv,2022-08-30,2022-07,15.3,ec154,printed
+conf_cons,2022-08-30,2022-08,-54.2,ec154,printed
+conf_constr,2022-08-30,2022-08,-31.9,ec154,printed
+conf_ind,2022-08-30,2022-08,-1.5,ec154,printed
+conf_retail,2022-08-30,2022-08,-4.9,ec154,printed
+conf_serv,2022-08-30,2022-08,19.0,ec154,printed
+veh_pcars_new,2022-09-12,2020-08,6851.0,car2022-08,printed
+veh_pcars_new,2022-09-12,2021-08,6093.0,car2022-08,printed
+veh_pcars_new,2022-09-12,2022-08,8658.0,car2022-08,printed
+ergani_balance,2022-09-18,2021-07,24395.0,2022_08_7.-ΕΡΓΑΝΗ-ΙΟΥΛΙΟΣ-2022-.pdf,49 days
+ergani_balance,2022-09-18,2022-07,2999.0,2022_08_7.-ΕΡΓΑΝΗ-ΙΟΥΛΙΟΣ-2022-.pdf,49 days
+veh_pcars_new,2022-10-11,2020-09,7106.0,car2022-09,printed
+veh_pcars_new,2022-10-11,2021-09,6596.0,car2022-09,printed
+veh_pcars_new,2022-10-11,2022-09,8606.0,car2022-09,printed
+ergani_balance,2022-10-19,2021-08,-9875.0,2022_09_8.-ΕΡΓΑΝΗ-ΑΥΓΟΥΣΤΟΣ-2022.pdf,49 days
+ergani_balance,2022-10-19,2022-08,-32966.0,2022_09_8.-ΕΡΓΑΝΗ-ΑΥΓΟΥΣΤΟΣ-2022.pdf,49 days
+veh_pcars_new,2022-11-10,2020-10,6786.0,car2022-10,printed
+veh_pcars_new,2022-11-10,2021-10,6331.0,car2022-10,printed
+veh_pcars_new,2022-11-10,2022-10,7754.0,car2022-10,printed
+ergani_balance,2022-11-18,2021-09,19727.0,2022_10_9.-ΕΡΓΑΝΗ-ΣΕΠΤΕΜΒΡΙΟΣ-2022.pdf,49 days
+ergani_balance,2022-11-18,2022-09,26238.0,2022_10_9.-ΕΡΓΑΝΗ-ΣΕΠΤΕΜΒΡΙΟΣ-2022.pdf,49 days
+veh_pcars_new,2022-12-09,2020-11,7639.0,car2022-11,printed
+veh_pcars_new,2022-12-09,2021-11,7085.0,car2022-11,printed
+veh_pcars_new,2022-12-09,2022-11,8038.0,car2022-11,printed
+ergani_balance,2022-12-19,2021-10,-70048.0,2022_12_10.-ERGANH-ΟΚΤΩΒΡΙΟΣ-2022.pdf,49 days
+ergani_balance,2022-12-19,2022-10,-115856.0,2022_12_10.-ERGANH-ΟΚΤΩΒΡΙΟΣ-2022.pdf,49 days
+veh_pcars_new,2023-01-13,2020-12,5791.0,car2022-12,printed
+veh_pcars_new,2023-01-13,2021-12,5481.0,car2022-12,printed
+veh_pcars_new,2023-01-13,2022-12,6471.0,car2022-12,printed
+ergani_balance,2023-01-18,2021-11,-79129.0,2022_12_11.-ERGANH-ΝΟΕΜΒΡΙΟΣ-2022.pdf,49 days
+ergani_balance,2023-01-18,2022-11,-83627.0,2022_12_11.-ERGANH-ΝΟΕΜΒΡΙΟΣ-2022.pdf,49 days
+conf_cons,2023-01-30,2022-02,-38.9,ec139,printed
+conf_constr,2023-01-30,2022-02,-3.4,ec139,printed
+conf_ind,2023-01-30,2022-02,10.7,ec139,printed
+conf_retail,2023-01-30,2022-02,10.5,ec139,printed
+conf_serv,2023-01-30,2022-02,39.8,ec139,printed
+conf_cons,2023-01-30,2022-03,-51.4,ec139,printed
+conf_constr,2023-01-30,2022-03,1.0,ec139,printed
+conf_ind,2023-01-30,2022-03,10.3,ec139,printed
+conf_retail,2023-01-30,2022-03,3.9,ec139,printed
+conf_serv,2023-01-30,2022-03,32.2,ec139,printed
+conf_cons,2023-01-30,2022-04,-55.3,ec139,printed
+conf_constr,2023-01-30,2022-04,-6.8,ec139,printed
+conf_ind,2023-01-30,2022-04,3.5,ec139,printed
+conf_retail,2023-01-30,2022-04,-1.1,ec139,printed
+conf_serv,2023-01-30,2022-04,16.5,ec139,printed
+conf_cons,2023-01-30,2022-05,-51.3,ec139,printed
+conf_constr,2023-01-30,2022-05,-24.5,ec139,printed
+conf_ind,2023-01-30,2022-05,7.0,ec139,printed
+conf_retail,2023-01-30,2022-05,2.9,ec139,printed
+conf_serv,2023-01-30,2022-05,18.2,ec139,printed
+conf_cons,2023-01-30,2022-06,-52.5,ec139,printed
+conf_constr,2023-01-30,2022-06,-14.5,ec139,printed
+conf_ind,2023-01-30,2022-06,1.2,ec139,printed
+conf_retail,2023-01-30,2022-06,1.1,ec139,printed
+conf_serv,2023-01-30,2022-06,17.6,ec139,printed
+conf_cons,2023-01-30,2022-07,-55.3,ec139,printed
+conf_constr,2023-01-30,2022-07,-34.6,ec139,printed
+conf_ind,2023-01-30,2022-07,-1.5,ec139,printed
+conf_retail,2023-01-30,2022-07,1.5,ec139,printed
+conf_serv,2023-01-30,2022-07,18.8,ec139,printed
+conf_cons,2023-01-30,2022-08,-54.2,ec139,printed
+conf_constr,2023-01-30,2022-08,-31.5,ec139,printed
+conf_ind,2023-01-30,2022-08,-2.9,ec139,printed
+conf_retail,2023-01-30,2022-08,-6.7,ec139,printed
+conf_serv,2023-01-30,2022-08,22.9,ec139,printed
+conf_cons,2023-01-30,2022-09,-51.2,ec139,printed
+conf_constr,2023-01-30,2022-09,-29.5,ec139,printed
+conf_ind,2023-01-30,2022-09,-3.7,ec139,printed
+conf_retail,2023-01-30,2022-09,-0.1,ec139,printed
+conf_serv,2023-01-30,2022-09,42.3,ec139,printed
+conf_cons,2023-01-30,2022-10,-57.9,ec139,printed
+conf_constr,2023-01-30,2022-10,-25.7,ec139,printed
+conf_ind,2023-01-30,2022-10,-5.5,ec139,printed
+conf_retail,2023-01-30,2022-10,12.8,ec139,printed
+conf_serv,2023-01-30,2022-10,13.3,ec139,printed
+conf_cons,2023-01-30,2022-11,-51.9,ec139,printed
+conf_constr,2023-01-30,2022-11,-26.4,ec139,printed
+conf_ind,2023-01-30,2022-11,-4.1,ec139,printed
+conf_retail,2023-01-30,2022-11,18.3,ec139,printed
+conf_serv,2023-01-30,2022-11,19.4,ec139,printed
+conf_cons,2023-01-30,2022-12,-47.9,ec139,printed
+conf_constr,2023-01-30,2022-12,-23.3,ec139,printed
+conf_ind,2023-01-30,2022-12,-0.3,ec139,printed
+conf_retail,2023-01-30,2022-12,6.0,ec139,printed
+conf_serv,2023-01-30,2022-12,23.1,ec139,printed
+conf_cons,2023-01-30,2023-01,-47.9,ec139,printed
+conf_constr,2023-01-30,2023-01,-26.0,ec139,printed
+conf_ind,2023-01-30,2023-01,3.9,ec139,printed
+conf_retail,2023-01-30,2023-01,17.5,ec139,printed
+conf_serv,2023-01-30,2023-01,14.0,ec139,printed
+veh_pcars_new,2023-02-13,2021-01,7729.0,car2023-01,printed
+veh_pcars_new,2023-02-13,2022-01,5522.0,car2023-01,printed
+veh_pcars_new,2023-02-13,2023-01,10533.0,car2023-01,printed
+ergani_balance,2023-02-18,2021-12,-2598.0,2023_01_12.-ERGANH-ΔΕΚΕΜΒΡΙΟΣ-2022.pdf,49 days
+ergani_balance,2023-02-18,2022-12,8867.0,2023_01_12.-ERGANH-ΔΕΚΕΜΒΡΙΟΣ-2022.pdf,49 days
+conf_cons,2023-02-27,2022-03,-51.4,ec136,printed
+conf_constr,2023-02-27,2022-03,-0.5,ec136,printed
+conf_ind,2023-02-27,2022-03,10.3,ec136,printed
+conf_retail,2023-02-27,2022-03,3.7,ec136,printed
+conf_serv,2023-02-27,2022-03,32.0,ec136,printed
+conf_cons,2023-02-27,2022-04,-55.3,ec136,printed
+conf_constr,2023-02-27,2022-04,-8.3,ec136,printed
+conf_ind,2023-02-27,2022-04,3.5,ec136,printed
+conf_retail,2023-02-27,2022-04,-1.3,ec136,printed
+conf_serv,2023-02-27,2022-04,16.4,ec136,printed
+conf_cons,2023-02-27,2022-05,-51.3,ec136,printed
+conf_constr,2023-02-27,2022-05,-27.4,ec136,printed
+conf_ind,2023-02-27,2022-05,6.9,ec136,printed
+conf_retail,2023-02-27,2022-05,2.8,ec136,printed
+conf_serv,2023-02-27,2022-05,18.1,ec136,printed
+conf_cons,2023-02-27,2022-06,-52.5,ec136,printed
+conf_constr,2023-02-27,2022-06,-15.0,ec136,printed
+conf_ind,2023-02-27,2022-06,1.2,ec136,printed
+conf_retail,2023-02-27,2022-06,1.0,ec136,printed
+conf_serv,2023-02-27,2022-06,17.6,ec136,printed
+conf_cons,2023-02-27,2022-07,-55.3,ec136,printed
+conf_constr,2023-02-27,2022-07,-34.0,ec136,printed
+conf_ind,2023-02-27,2022-07,-1.5,ec136,printed
+conf_retail,2023-02-27,2022-07,1.4,ec136,printed
+conf_serv,2023-02-27,2022-07,18.9,ec136,printed
+conf_cons,2023-02-27,2022-08,-54.2,ec136,printed
+conf_constr,2023-02-27,2022-08,-31.7,ec136,printed
+conf_ind,2023-02-27,2022-08,-2.8,ec136,printed
+conf_retail,2023-02-27,2022-08,-6.7,ec136,printed
+conf_serv,2023-02-27,2022-08,23.2,ec136,printed
+conf_cons,2023-02-27,2022-09,-51.2,ec136,printed
+conf_constr,2023-02-27,2022-09,-27.9,ec136,printed
+conf_ind,2023-02-27,2022-09,-3.7,ec136,printed
+conf_retail,2023-02-27,2022-09,-0.1,ec136,printed
+conf_serv,2023-02-27,2022-09,42.7,ec136,printed
+conf_cons,2023-02-27,2022-10,-57.9,ec136,printed
+conf_constr,2023-02-27,2022-10,-24.3,ec136,printed
+conf_ind,2023-02-27,2022-10,-5.5,ec136,printed
+conf_retail,2023-02-27,2022-10,12.8,ec136,printed
+conf_serv,2023-02-27,2022-10,13.9,ec136,printed
+conf_cons,2023-02-27,2022-11,-51.9,ec136,printed
+conf_constr,2023-02-27,2022-11,-23.9,ec136,printed
+conf_ind,2023-02-27,2022-11,-4.0,ec136,printed
+conf_retail,2023-02-27,2022-11,18.4,ec136,printed
+conf_serv,2023-02-27,2022-11,20.2,ec136,printed
+conf_cons,2023-02-27,2022-12,-47.9,ec136,printed
+conf_constr,2023-02-27,2022-12,-22.5,ec136,printed
+conf_ind,2023-02-27,2022-12,-0.3,ec136,printed
+conf_retail,2023-02-27,2022-12,6.1,ec136,printed
+conf_serv,2023-02-27,2022-12,24.2,ec136,printed
+conf_cons,2023-02-27,2023-01,-41.4,ec136,printed
+conf_constr,2023-02-27,2023-01,-24.2,ec136,printed
+conf_ind,2023-02-27,2023-01,3.9,ec136,printed
+conf_retail,2023-02-27,2023-01,17.8,ec136,printed
+conf_serv,2023-02-27,2023-01,14.9,ec136,printed
+conf_cons,2023-02-27,2023-02,-47.4,ec136,printed
+conf_constr,2023-02-27,2023-02,7.7,ec136,printed
+conf_ind,2023-02-27,2023-02,5.3,ec136,printed
+conf_retail,2023-02-27,2023-02,23.8,ec136,printed
+conf_serv,2023-02-27,2023-02,14.7,ec136,printed
+veh_pcars_new,2023-03-13,2021-02,6652.0,car2023-02,printed
+veh_pcars_new,2023-03-13,2022-02,8502.0,car2023-02,printed
+veh_pcars_new,2023-03-13,2023-02,9955.0,car2023-02,printed
+ergani_balance,2023-03-21,2022-01,-25804.0,2023_02_1.-ERGANH-ΙΑΝΟΥΑΡΙΟΣ-2023.pdf,49 days
+ergani_balance,2023-03-21,2023-01,-27611.0,2023_02_1.-ERGANH-ΙΑΝΟΥΑΡΙΟΣ-2023.pdf,49 days
+veh_pcars_new,2023-04-11,2021-03,8983.0,car2023-03,printed
+veh_pcars_new,2023-04-11,2022-03,8413.0,car2023-03,printed
+veh_pcars_new,2023-04-11,2023-03,13284.0,car2023-03,printed
+ergani_balance,2023-04-18,2022-02,15189.0,2023_04_2.-ERGANH-ΦΕΒΡΟΥΑΡΙΟΣ-2023.pdf,49 days
+ergani_balance,2023-04-18,2023-02,23186.0,2023_04_2.-ERGANH-ΦΕΒΡΟΥΑΡΙΟΣ-2023.pdf,49 days
+veh_pcars_new,2023-05-12,2021-04,10043.0,car2023-04,printed
+veh_pcars_new,2023-05-12,2022-04,9294.0,car2023-04,printed
+veh_pcars_new,2023-05-12,2023-04,10228.0,car2023-04,printed
+ergani_balance,2023-05-19,2022-03,34373.0,2023_04_3.-ERGANH-ΜΑΡΤΙΟΣ-2023.pdf,49 days
+ergani_balance,2023-05-19,2023-03,61912.0,2023_04_3.-ERGANH-ΜΑΡΤΙΟΣ-2023.pdf,49 days
+veh_pcars_new,2023-06-13,2021-05,10845.0,car2023-05,printed
+veh_pcars_new,2023-06-13,2022-05,11994.0,car2023-05,printed
+veh_pcars_new,2023-06-13,2023-05,12955.0,car2023-05,printed
+ergani_balance,2023-06-18,2022-04,124365.0,2023_05_4.-ERGANH-ΑΠΡΙΛΙΟΣ-2023.pdf,49 days
+ergani_balance,2023-06-18,2023-04,123079.0,2023_05_4.-ERGANH-ΑΠΡΙΛΙΟΣ-2023.pdf,49 days
+conf_cons,2023-06-29,2022-07,-55.3,ec124,printed
+conf_constr,2023-06-29,2022-07,-33.4,ec124,printed
+conf_ind,2023-06-29,2022-07,-1.6,ec124,printed
+conf_retail,2023-06-29,2022-07,1.3,ec124,printed
+conf_serv,2023-06-29,2022-07,17.8,ec124,printed
+conf_cons,2023-06-29,2022-08,-54.2,ec124,printed
+conf_constr,2023-06-29,2022-08,-31.3,ec124,printed
+conf_ind,2023-06-29,2022-08,-2.9,ec124,printed
+conf_retail,2023-06-29,2022-08,-7.0,ec124,printed
+conf_serv,2023-06-29,2022-08,22.9,ec124,printed
+conf_cons,2023-06-29,2022-09,-51.2,ec124,printed
+conf_constr,2023-06-29,2022-09,-27.6,ec124,printed
+conf_ind,2023-06-29,2022-09,-3.8,ec124,printed
+conf_retail,2023-06-29,2022-09,-0.5,ec124,printed
+conf_serv,2023-06-29,2022-09,42.8,ec124,printed
+conf_cons,2023-06-29,2022-10,-57.9,ec124,printed
+conf_constr,2023-06-29,2022-10,-24.0,ec124,printed
+conf_ind,2023-06-29,2022-10,-5.6,ec124,printed
+conf_retail,2023-06-29,2022-10,12.4,ec124,printed
+conf_serv,2023-06-29,2022-10,14.4,ec124,printed
+conf_cons,2023-06-29,2022-11,-51.9,ec124,printed
+conf_constr,2023-06-29,2022-11,-23.7,ec124,printed
+conf_ind,2023-06-29,2022-11,-4.1,ec124,printed
+conf_retail,2023-06-29,2022-11,17.8,ec124,printed
+conf_serv,2023-06-29,2022-11,20.6,ec124,printed
+conf_cons,2023-06-29,2022-12,-47.9,ec124,printed
+conf_constr,2023-06-29,2022-12,-22.3,ec124,printed
+conf_ind,2023-06-29,2022-12,-0.3,ec124,printed
+conf_retail,2023-06-29,2022-12,5.3,ec124,printed
+conf_serv,2023-06-29,2022-12,25.3,ec124,printed
+conf_cons,2023-06-29,2023-01,-41.4,ec124,printed
+conf_constr,2023-06-29,2023-01,-24.1,ec124,printed
+conf_ind,2023-06-29,2023-01,3.9,ec124,printed
+conf_retail,2023-06-29,2023-01,16.7,ec124,printed
+conf_serv,2023-06-29,2023-01,16.0,ec124,printed
+conf_cons,2023-06-29,2023-02,-47.4,ec124,printed
+conf_constr,2023-06-29,2023-02,7.8,ec124,printed
+conf_ind,2023-06-29,2023-02,5.4,ec124,printed
+conf_retail,2023-06-29,2023-02,23.2,ec124,printed
+conf_serv,2023-06-29,2023-02,16.0,ec124,printed
+conf_cons,2023-06-29,2023-03,-41.1,ec124,printed
+conf_constr,2023-06-29,2023-03,18.1,ec124,printed
+conf_ind,2023-06-29,2023-03,2.7,ec124,printed
+conf_retail,2023-06-29,2023-03,23.2,ec124,printed
+conf_serv,2023-06-29,2023-03,17.1,ec124,printed
+conf_cons,2023-06-29,2023-04,-44.6,ec124,printed
+conf_constr,2023-06-29,2023-04,2.1,ec124,printed
+conf_ind,2023-06-29,2023-04,3.2,ec124,printed
+conf_retail,2023-06-29,2023-04,26.8,ec124,printed
+conf_serv,2023-06-29,2023-04,35.0,ec124,printed
+conf_cons,2023-06-29,2023-05,-34.5,ec124,printed
+conf_constr,2023-06-29,2023-05,8.7,ec124,printed
+conf_ind,2023-06-29,2023-05,1.0,ec124,printed
+conf_retail,2023-06-29,2023-05,14.6,ec124,printed
+conf_serv,2023-06-29,2023-05,34.3,ec124,printed
+conf_cons,2023-06-29,2023-06,-31.0,ec124,printed
+conf_constr,2023-06-29,2023-06,-7.3,ec124,printed
+conf_ind,2023-06-29,2023-06,4.3,ec124,printed
+conf_retail,2023-06-29,2023-06,20.5,ec124,printed
+conf_serv,2023-06-29,2023-06,36.6,ec124,printed
+veh_pcars_new,2023-07-12,2021-06,13849.0,car2023-06,printed
+veh_pcars_new,2023-07-12,2022-06,11092.0,car2023-06,printed
+veh_pcars_new,2023-07-12,2023-06,13391.0,car2023-06,printed
+ergani_balance,2023-07-19,2022-05,99956.0,2023_07_5.-ERGANH-ΜΑΙΟΣ-2023-2.doc,49 days
+ergani_balance,2023-07-19,2023-05,95591.0,2023_07_5.-ERGANH-ΜΑΙΟΣ-2023-2.doc,49 days
+conf_cons,2023-07-28,2022-08,-54.2,ec121,printed
+conf_constr,2023-07-28,2022-08,-31.7,ec121,printed
+conf_ind,2023-07-28,2022-08,-2.8,ec121,printed
+conf_retail,2023-07-28,2022-08,-6.9,ec121,printed
+conf_serv,2023-07-28,2022-08,22.7,ec121,printed
+conf_cons,2023-07-28,2022-09,-51.2,ec121,printed
+conf_constr,2023-07-28,2022-09,-27.7,ec121,printed
+conf_ind,2023-07-28,2022-09,-3.7,ec121,printed
+conf_retail,2023-07-28,2022-09,-0.4,ec121,printed
+conf_serv,2023-07-28,2022-09,42.6,ec121,printed
+conf_cons,2023-07-28,2022-10,-57.9,ec121,printed
+conf_constr,2023-07-28,2022-10,-24.1,ec121,printed
+conf_ind,2023-07-28,2022-10,-5.6,ec121,printed
+conf_retail,2023-07-28,2022-10,12.4,ec121,printed
+conf_serv,2023-07-28,2022-10,14.3,ec121,printed
+conf_cons,2023-07-28,2022-11,-51.9,ec121,printed
+conf_constr,2023-07-28,2022-11,-23.7,ec121,printed
+conf_ind,2023-07-28,2022-11,-4.1,ec121,printed
+conf_retail,2023-07-28,2022-11,17.9,ec121,printed
+conf_serv,2023-07-28,2022-11,20.6,ec121,printed
+conf_cons,2023-07-28,2022-12,-47.9,ec121,printed
+conf_constr,2023-07-28,2022-12,-22.3,ec121,printed
+conf_ind,2023-07-28,2022-12,-0.4,ec121,printed
+conf_retail,2023-07-28,2022-12,5.5,ec121,printed
+conf_serv,2023-07-28,2022-12,25.3,ec121,printed
+conf_cons,2023-07-28,2023-01,-41.4,ec121,printed
+conf_constr,2023-07-28,2023-01,-24.0,ec121,printed
+conf_ind,2023-07-28,2023-01,3.8,ec121,printed
+conf_retail,2023-07-28,2023-01,16.9,ec121,printed
+conf_serv,2023-07-28,2023-01,16.1,ec121,printed
+conf_cons,2023-07-28,2023-02,-47.4,ec121,printed
+conf_constr,2023-07-28,2023-02,7.9,ec121,printed
+conf_ind,2023-07-28,2023-02,5.3,ec121,printed
+conf_retail,2023-07-28,2023-02,23.5,ec121,printed
+conf_serv,2023-07-28,2023-02,16.1,ec121,printed
+conf_cons,2023-07-28,2023-03,-41.1,ec121,printed
+conf_constr,2023-07-28,2023-03,18.3,ec121,printed
+conf_ind,2023-07-28,2023-03,2.5,ec121,printed
+conf_retail,2023-07-28,2023-03,23.6,ec121,printed
+conf_serv,2023-07-28,2023-03,17.2,ec121,printed
+conf_cons,2023-07-28,2023-04,-44.6,ec121,printed
+conf_constr,2023-07-28,2023-04,2.4,ec121,printed
+conf_ind,2023-07-28,2023-04,2.9,ec121,printed
+conf_retail,2023-07-28,2023-04,27.3,ec121,printed
+conf_serv,2023-07-28,2023-04,35.3,ec121,printed
+conf_cons,2023-07-28,2023-05,-34.5,ec121,printed
+conf_constr,2023-07-28,2023-05,9.0,ec121,printed
+conf_ind,2023-07-28,2023-05,0.7,ec121,printed
+conf_retail,2023-07-28,2023-05,15.3,ec121,printed
+conf_serv,2023-07-28,2023-05,34.6,ec121,printed
+conf_cons,2023-07-28,2023-06,-31.0,ec121,printed
+conf_constr,2023-07-28,2023-06,-7.0,ec121,printed
+conf_ind,2023-07-28,2023-06,4.0,ec121,printed
+conf_retail,2023-07-28,2023-06,20.7,ec121,printed
+conf_serv,2023-07-28,2023-06,37.0,ec121,printed
+conf_cons,2023-07-28,2023-07,-28.6,ec121,printed
+conf_constr,2023-07-28,2023-07,-7.3,ec121,printed
+conf_ind,2023-07-28,2023-07,1.2,ec121,printed
+conf_retail,2023-07-28,2023-07,23.9,ec121,printed
+conf_serv,2023-07-28,2023-07,45.4,ec121,printed
+veh_pcars_new,2023-08-10,2021-07,10587.0,car2023-07,printed
+veh_pcars_new,2023-08-10,2022-07,10875.0,car2023-07,printed
+veh_pcars_new,2023-08-10,2023-07,12380.0,car2023-07,printed
+ergani_balance,2023-08-18,2022-06,19113.0,2023_07_6.-ERGANH-ΙΟΥΝΙΟΣ-2023.doc,49 days
+ergani_balance,2023-08-18,2023-06,28761.0,2023_07_6.-ERGANH-ΙΟΥΝΙΟΣ-2023.doc,49 days
+veh_pcars_new,2023-09-12,2021-08,6093.0,car2023-08,printed
+veh_pcars_new,2023-09-12,2022-08,8658.0,car2023-08,printed
+veh_pcars_new,2023-09-12,2023-08,10370.0,car2023-08,printed
+ergani_balance,2023-09-18,2022-07,2999.0,2023_09_7.-ERGANH-ΙΟΥΛΙΟΣ-2023.doc,49 days
+ergani_balance,2023-09-18,2023-07,-8294.0,2023_09_7.-ERGANH-ΙΟΥΛΙΟΣ-2023.doc,49 days
+veh_pcars_new,2023-10-11,2021-09,6596.0,car2023-09,printed
+veh_pcars_new,2023-10-11,2022-09,8606.0,car2023-09,printed
+veh_pcars_new,2023-10-11,2023-09,11402.0,car2023-09,printed
+ergani_balance,2023-10-19,2022-08,-32966.0,2023_09_8.-ERGANH-AYGOYSTOS-2023.doc,49 days
+ergani_balance,2023-10-19,2023-08,-15826.0,2023_09_8.-ERGANH-AYGOYSTOS-2023.doc,49 days
+veh_pcars_new,2023-11-10,2021-10,6331.0,car2023-10,printed
+veh_pcars_new,2023-11-10,2022-10,7754.0,car2023-10,printed
+veh_pcars_new,2023-11-10,2023-10,11287.0,car2023-10,printed
+ergani_balance,2023-11-18,2022-09,26238.0,2023_12_9.-ERGANH-ΣΕΠΤΕΜΒΡΙΟΣ_-2023.doc,49 days
+ergani_balance,2023-11-18,2023-09,31314.0,2023_12_9.-ERGANH-ΣΕΠΤΕΜΒΡΙΟΣ_-2023.doc,49 days
+veh_pcars_new,2023-12-11,2021-11,7085.0,car2023-11,printed
+veh_pcars_new,2023-12-11,2022-11,8038.0,car2023-11,printed
+veh_pcars_new,2023-12-11,2023-11,10450.0,car2023-11,printed
+ergani_balance,2023-12-19,2022-10,-115856.0,2023_12_10.-ERGANH-ΟΚΤΩΒΡΙΟΣ-2023.doc,49 days
+ergani_balance,2023-12-19,2023-10,-131496.0,2023_12_10.-ERGANH-ΟΚΤΩΒΡΙΟΣ-2023.doc,49 days
+veh_pcars_new,2024-01-12,2021-12,5481.0,car2023-12,printed
+veh_pcars_new,2024-01-12,2022-12,6471.0,car2023-12,printed
+veh_pcars_new,2024-01-12,2023-12,8230.0,car2023-12,printed
+ergani_balance,2024-01-18,2022-11,-83627.0,2024_01_11.-ERGANH-ΝΟΕΜΒΡΙΟΣ-2023.doc,49 days
+ergani_balance,2024-01-18,2023-11,-82463.0,2024_01_11.-ERGANH-ΝΟΕΜΒΡΙΟΣ-2023.doc,49 days
+nights,2024-01-23,2022-10,9858886.0,tour2023-10,printed
+nights,2024-01-23,2023-10,10675468.0,tour2023-10,printed
+nights,2024-01-26,2022-11,1967281.0,tour2023-11,printed
+nights,2024-01-26,2023-11,2173551.0,tour2023-11,printed
+conf_cons,2024-02-02,2023-02,-47.4,ec103,printed
+conf_constr,2024-02-02,2023-02,9.6,ec103,printed
+conf_ind,2024-02-02,2023-02,5.3,ec103,printed
+conf_retail,2024-02-02,2023-02,24.0,ec103,printed
+conf_serv,2024-02-02,2023-02,16.3,ec103,printed
+conf_cons,2024-02-02,2023-03,-41.1,ec103,printed
+conf_constr,2024-02-02,2023-03,19.7,ec103,printed
+conf_ind,2024-02-02,2023-03,2.7,ec103,printed
+conf_retail,2024-02-02,2023-03,23.1,ec103,printed
+conf_serv,2024-02-02,2023-03,18.5,ec103,printed
+conf_cons,2024-02-02,2023-04,-44.6,ec103,printed
+conf_constr,2024-02-02,2023-04,3.5,ec103,printed
+conf_ind,2024-02-02,2023-04,2.4,ec103,printed
+conf_retail,2024-02-02,2023-04,24.0,ec103,printed
+conf_serv,2024-02-02,2023-04,36.7,ec103,printed
+conf_cons,2024-02-02,2023-05,-34.5,ec103,printed
+conf_constr,2024-02-02,2023-05,9.9,ec103,printed
+conf_ind,2024-02-02,2023-05,-0.2,ec103,printed
+conf_retail,2024-02-02,2023-05,12.2,ec103,printed
+conf_serv,2024-02-02,2023-05,34.8,ec103,printed
+conf_cons,2024-02-02,2023-06,-31.0,ec103,printed
+conf_constr,2024-02-02,2023-06,-6.4,ec103,printed
+conf_ind,2024-02-02,2023-06,4.1,ec103,printed
+conf_retail,2024-02-02,2023-06,18.3,ec103,printed
+conf_serv,2024-02-02,2023-06,34.9,ec103,printed
+conf_cons,2024-02-02,2023-07,-28.6,ec103,printed
+conf_constr,2024-02-02,2023-07,-6.9,ec103,printed
+conf_ind,2024-02-02,2023-07,1.3,ec103,printed
+conf_retail,2024-02-02,2023-07,24.7,ec103,printed
+conf_serv,2024-02-02,2023-07,44.5,ec103,printed
+conf_cons,2024-02-02,2023-08,-35.4,ec103,printed
+conf_constr,2024-02-02,2023-08,-7.9,ec103,printed
+conf_ind,2024-02-02,2023-08,3.7,ec103,printed
+conf_retail,2024-02-02,2023-08,26.3,ec103,printed
+conf_serv,2024-02-02,2023-08,39.0,ec103,printed
+conf_cons,2024-02-02,2023-09,-45.0,ec103,printed
+conf_constr,2024-02-02,2023-09,-15.2,ec103,printed
+conf_ind,2024-02-02,2023-09,-1.3,ec103,printed
+conf_retail,2024-02-02,2023-09,30.3,ec103,printed
+conf_serv,2024-02-02,2023-09,36.2,ec103,printed
+conf_cons,2024-02-02,2023-10,-44.7,ec103,printed
+conf_constr,2024-02-02,2023-10,4.2,ec103,printed
+conf_ind,2024-02-02,2023-10,-5.1,ec103,printed
+conf_retail,2024-02-02,2023-10,13.0,ec103,printed
+conf_serv,2024-02-02,2023-10,34.4,ec103,printed
+conf_cons,2024-02-02,2023-11,-45.6,ec103,printed
+conf_constr,2024-02-02,2023-11,5.1,ec103,printed
+conf_ind,2024-02-02,2023-11,-4.9,ec103,printed
+conf_retail,2024-02-02,2023-11,17.1,ec103,printed
+conf_serv,2024-02-02,2023-11,39.9,ec103,printed
+conf_cons,2024-02-02,2023-12,-40.3,ec103,printed
+conf_constr,2024-02-02,2023-12,16.4,ec103,printed
+conf_ind,2024-02-02,2023-12,-5.7,ec103,printed
+conf_retail,2024-02-02,2023-12,22.1,ec103,printed
+conf_serv,2024-02-02,2023-12,43.3,ec103,printed
+conf_cons,2024-02-02,2024-01,-46.3,ec103,printed
+conf_constr,2024-02-02,2024-01,22.1,ec103,printed
+conf_ind,2024-02-02,2024-01,-1.7,ec103,printed
+conf_retail,2024-02-02,2024-01,10.6,ec103,printed
+conf_serv,2024-02-02,2024-01,37.7,ec103,printed
+veh_pcars_new,2024-02-14,2022-01,5522.0,car2024-01,printed
+veh_pcars_new,2024-02-14,2023-01,10533.0,car2024-01,printed
+veh_pcars_new,2024-02-14,2024-01,12762.0,car2024-01,printed
+ergani_balance,2024-02-18,2022-12,8867.0,2024_01_12.-ERGANH-ΔΕΚΕΜΒΡΙΟΣ-2023.pdf,49 days
+ergani_balance,2024-02-18,2023-12,18496.0,2024_01_12.-ERGANH-ΔΕΚΕΜΒΡΙΟΣ-2023.pdf,49 days
+nights,2024-02-22,2022-12,1937314.0,tour2023-12,printed
+nights,2024-02-22,2023-12,2033355.0,tour2023-12,printed
+veh_pcars_new,2024-03-13,2022-02,8502.0,car2024-02,printed
+veh_pcars_new,2024-03-13,2023-02,9955.0,car2024-02,printed
+veh_pcars_new,2024-03-13,2024-02,11450.0,car2024-02,printed
+ergani_balance,2024-03-20,2023-01,-27611.0,2024_02_1.-ERGANH-ΙΑΝΟΥΑΡΙΟΣ-2024.doc,49 days
+ergani_balance,2024-03-20,2024-01,-31997.0,2024_02_1.-ERGANH-ΙΑΝΟΥΑΡΙΟΣ-2024.doc,49 days
+nights,2024-03-21,2023-01,1635047.0,tour2024-01,printed
+nights,2024-03-21,2024-01,1613804.0,tour2024-01,printed
+veh_pcars_new,2024-04-11,2022-03,8413.0,car2024-03,printed
+veh_pcars_new,2024-04-11,2023-03,13284.0,car2024-03,printed
+veh_pcars_new,2024-04-11,2024-03,12476.0,car2024-03,printed
+ergani_balance,2024-04-18,2023-02,23186.0,2024_03_2.-ERGANH-ΦΕΒΡΟΥΑΡΙΟΣ-2024.doc,49 days
+ergani_balance,2024-04-18,2024-02,24543.0,2024_03_2.-ERGANH-ΦΕΒΡΟΥΑΡΙΟΣ-2024.doc,49 days
+nights,2024-04-23,2023-02,1651302.0,tour2024-02,printed
+nights,2024-04-23,2024-02,1677685.0,tour2024-02,printed
+conf_cons,2024-04-29,2023-05,-34.5,ec94,printed
+conf_constr,2024-04-29,2023-05,12.1,ec94,printed
+conf_ind,2024-04-29,2023-05,-0.3,ec94,printed
+conf_retail,2024-04-29,2023-05,11.2,ec94,printed
+conf_serv,2024-04-29,2023-05,34.4,ec94,printed
+conf_cons,2024-04-29,2023-06,-31.0,ec94,printed
+conf_constr,2024-04-29,2023-06,-5.6,ec94,printed
+conf_ind,2024-04-29,2023-06,4.0,ec94,printed
+conf_retail,2024-04-29,2023-06,17.1,ec94,printed
+conf_serv,2024-04-29,2023-06,34.7,ec94,printed
+conf_cons,2024-04-29,2023-07,-28.6,ec94,printed
+conf_constr,2024-04-29,2023-07,-6.8,ec94,printed
+conf_ind,2024-04-29,2023-07,1.3,ec94,printed
+conf_retail,2024-04-29,2023-07,24.8,ec94,printed
+conf_serv,2024-04-29,2023-07,44.3,ec94,printed
+conf_cons,2024-04-29,2023-08,-35.4,ec94,printed
+conf_constr,2024-04-29,2023-08,-6.8,ec94,printed
+conf_ind,2024-04-29,2023-08,3.8,ec94,printed
+conf_retail,2024-04-29,2023-08,26.4,ec94,printed
+conf_serv,2024-04-29,2023-08,39.0,ec94,printed
+conf_cons,2024-04-29,2023-09,-45.0,ec94,printed
+conf_constr,2024-04-29,2023-09,-15.1,ec94,printed
+conf_ind,2024-04-29,2023-09,-1.2,ec94,printed
+conf_retail,2024-04-29,2023-09,30.6,ec94,printed
+conf_serv,2024-04-29,2023-09,36.3,ec94,printed
+conf_cons,2024-04-29,2023-10,-44.7,ec94,printed
+conf_constr,2024-04-29,2023-10,2.8,ec94,printed
+conf_ind,2024-04-29,2023-10,-4.9,ec94,printed
+conf_retail,2024-04-29,2023-10,14.2,ec94,printed
+conf_serv,2024-04-29,2023-10,34.5,ec94,printed
+conf_cons,2024-04-29,2023-11,-45.6,ec94,printed
+conf_constr,2024-04-29,2023-11,3.8,ec94,printed
+conf_ind,2024-04-29,2023-11,-4.8,ec94,printed
+conf_retail,2024-04-29,2023-11,18.1,ec94,printed
+conf_serv,2024-04-29,2023-11,40.0,ec94,printed
+conf_cons,2024-04-29,2023-12,-40.3,ec94,printed
+conf_constr,2024-04-29,2023-12,15.1,ec94,printed
+conf_ind,2024-04-29,2023-12,-5.5,ec94,printed
+conf_retail,2024-04-29,2023-12,21.9,ec94,printed
+conf_serv,2024-04-29,2023-12,43.6,ec94,printed
+conf_cons,2024-04-29,2024-01,-46.3,ec94,printed
+conf_constr,2024-04-29,2024-01,20.6,ec94,printed
+conf_ind,2024-04-29,2024-01,-1.5,ec94,printed
+conf_retail,2024-04-29,2024-01,11.1,ec94,printed
+conf_serv,2024-04-29,2024-01,38.0,ec94,printed
+conf_cons,2024-04-29,2024-02,-47.2,ec94,printed
+conf_constr,2024-04-29,2024-02,7.9,ec94,printed
+conf_ind,2024-04-29,2024-02,-4.2,ec94,printed
+conf_retail,2024-04-29,2024-02,17.5,ec94,printed
+conf_serv,2024-04-29,2024-02,37.5,ec94,printed
+conf_cons,2024-04-29,2024-03,-44.7,ec94,printed
+conf_constr,2024-04-29,2024-03,8.3,ec94,printed
+conf_ind,2024-04-29,2024-03,4.8,ec94,printed
+conf_retail,2024-04-29,2024-03,3.0,ec94,printed
+conf_serv,2024-04-29,2024-03,39.5,ec94,printed
+conf_cons,2024-04-29,2024-04,-41.7,ec94,printed
+conf_constr,2024-04-29,2024-04,-2.2,ec94,printed
+conf_ind,2024-04-29,2024-04,1.9,ec94,printed
+conf_retail,2024-04-29,2024-04,-0.6,ec94,printed
+conf_serv,2024-04-29,2024-04,46.5,ec94,printed
+veh_pcars_new,2024-05-16,2022-04,9294.0,car2024-04,printed
+veh_pcars_new,2024-05-16,2023-04,10228.0,car2024-04,printed
+veh_pcars_new,2024-05-16,2024-04,13448.0,car2024-04,printed
+ergani_balance,2024-05-19,2023-03,61912.0,2024_04_3.-ERGANH-ΜΑΡΤΙΟΣ-2024.doc,49 days
+ergani_balance,2024-05-19,2024-03,63689.0,2024_04_3.-ERGANH-ΜΑΡΤΙΟΣ-2024.doc,49 days
+nights,2024-05-21,2023-03,2519369.0,tour2024-03,printed
+nights,2024-05-21,2024-03,2642364.0,tour2024-03,printed
+veh_pcars_new,2024-06-13,2022-05,11994.0,car2024-05,printed
+veh_pcars_new,2024-06-13,2023-05,12955.0,car2024-05,printed
+veh_pcars_new,2024-06-13,2024-05,13761.0,car2024-05,printed
+ergani_balance,2024-06-18,2023-04,123079.0,2024_05_4.-ERGANH-ΑΠΡΙΛΙΟΣ-2024-DRAFT.doc,49 days
+ergani_balance,2024-06-18,2024-04,132352.0,2024_05_4.-ERGANH-ΑΠΡΙΛΙΟΣ-2024-DRAFT.doc,49 days
+nights,2024-06-20,2023-04,6612820.0,tour2024-04,printed
+nights,2024-06-20,2024-04,6759350.0,tour2024-04,printed
+veh_pcars_new,2024-07-11,2022-06,11092.0,car2024-06,printed
+veh_pcars_new,2024-07-11,2023-06,13391.0,car2024-06,printed
+veh_pcars_new,2024-07-11,2024-06,14143.0,car2024-06,printed
+ergani_balance,2024-07-19,2023-05,95591.0,2024_09_5.-ERGANH-ΜΑΙΟΣ-2024-DRAFT.doc,49 days
+ergani_balance,2024-07-19,2024-05,126660.0,2024_09_5.-ERGANH-ΜΑΙΟΣ-2024-DRAFT.doc,49 days
+nights,2024-07-22,2023-05,14349293.0,tour2024-05,printed
+nights,2024-07-22,2024-05,15012287.0,tour2024-05,printed
+conf_cons,2024-07-30,2023-08,-35.4,ec85,printed
+conf_constr,2024-07-30,2023-08,-6.7,ec85,printed
+conf_ind,2024-07-30,2023-08,3.9,ec85,printed
+conf_retail,2024-07-30,2023-08,26.1,ec85,printed
+conf_serv,2024-07-30,2023-08,39.4,ec85,printed
+conf_cons,2024-07-30,2023-09,-45.0,ec85,printed
+conf_constr,2024-07-30,2023-09,-15.0,ec85,printed
+conf_ind,2024-07-30,2023-09,-1.2,ec85,printed
+conf_retail,2024-07-30,2023-09,30.1,ec85,printed
+conf_serv,2024-07-30,2023-09,36.6,ec85,printed
+conf_cons,2024-07-30,2023-10,-44.7,ec85,printed
+conf_constr,2024-07-30,2023-10,2.9,ec85,printed
+conf_ind,2024-07-30,2023-10,-4.9,ec85,printed
+conf_retail,2024-07-30,2023-10,12.8,ec85,printed
+conf_serv,2024-07-30,2023-10,34.7,ec85,printed
+conf_cons,2024-07-30,2023-11,-45.6,ec85,printed
+conf_constr,2024-07-30,2023-11,3.9,ec85,printed
+conf_ind,2024-07-30,2023-11,-4.8,ec85,printed
+conf_retail,2024-07-30,2023-11,17.0,ec85,printed
+conf_serv,2024-07-30,2023-11,40.1,ec85,printed
+conf_cons,2024-07-30,2023-12,-40.3,ec85,printed
+conf_constr,2024-07-30,2023-12,15.3,ec85,printed
+conf_ind,2024-07-30,2023-12,-5.6,ec85,printed
+conf_retail,2024-07-30,2023-12,22.0,ec85,printed
+conf_serv,2024-07-30,2023-12,43.6,ec85,printed
+conf_cons,2024-07-30,2024-01,-46.3,ec85,printed
+conf_constr,2024-07-30,2024-01,20.8,ec85,printed
+conf_ind,2024-07-30,2024-01,-1.5,ec85,printed
+conf_retail,2024-07-30,2024-01,10.5,ec85,printed
+conf_serv,2024-07-30,2024-01,38.0,ec85,printed
+conf_cons,2024-07-30,2024-02,-47.2,ec85,printed
+conf_constr,2024-07-30,2024-02,8.1,ec85,printed
+conf_ind,2024-07-30,2024-02,-4.2,ec85,printed
+conf_retail,2024-07-30,2024-02,17.2,ec85,printed
+conf_serv,2024-07-30,2024-02,37.4,ec85,printed
+conf_cons,2024-07-30,2024-03,-44.7,ec85,printed
+conf_constr,2024-07-30,2024-03,8.5,ec85,printed
+conf_ind,2024-07-30,2024-03,4.7,ec85,printed
+conf_retail,2024-07-30,2024-03,4.1,ec85,printed
+conf_serv,2024-07-30,2024-03,39.3,ec85,printed
+conf_cons,2024-07-30,2024-04,-41.7,ec85,printed
+conf_constr,2024-07-30,2024-04,-1.9,ec85,printed
+conf_ind,2024-07-30,2024-04,1.9,ec85,printed
+conf_retail,2024-07-30,2024-04,0.6,ec85,printed
+conf_serv,2024-07-30,2024-04,46.3,ec85,printed
+conf_cons,2024-07-30,2024-05,-43.8,ec85,printed
+conf_constr,2024-07-30,2024-05,6.0,ec85,printed
+conf_ind,2024-07-30,2024-05,3.5,ec85,printed
+conf_retail,2024-07-30,2024-05,17.9,ec85,printed
+conf_serv,2024-07-30,2024-05,52.1,ec85,printed
+conf_cons,2024-07-30,2024-06,-42.7,ec85,printed
+conf_constr,2024-07-30,2024-06,15.6,ec85,printed
+conf_ind,2024-07-30,2024-06,3.7,ec85,printed
+conf_retail,2024-07-30,2024-06,18.2,ec85,printed
+conf_serv,2024-07-30,2024-06,50.2,ec85,printed
+conf_cons,2024-07-30,2024-07,-43.9,ec85,printed
+conf_constr,2024-07-30,2024-07,7.6,ec85,printed
+conf_ind,2024-07-30,2024-07,-1.6,ec85,printed
+conf_retail,2024-07-30,2024-07,19.1,ec85,printed
+conf_serv,2024-07-30,2024-07,39.6,ec85,printed
+veh_pcars_new,2024-08-09,2022-07,10875.0,car2024-07,printed
+veh_pcars_new,2024-08-09,2023-07,12380.0,car2024-07,printed
+veh_pcars_new,2024-08-09,2024-07,12154.0,car2024-07,printed
+ergani_balance,2024-08-18,2023-06,28761.0,2024_07_6.-ERGANH-ΙΟΥΝΙΟΣ-2024.doc,49 days
+ergani_balance,2024-08-18,2024-06,23961.0,2024_07_6.-ERGANH-ΙΟΥΝΙΟΣ-2024.doc,49 days
+nights,2024-08-22,2023-06,22554193.0,tour2024-06,printed
+nights,2024-08-22,2024-06,23128841.0,tour2024-06,printed
+conf_cons,2024-08-29,2023-09,-45.0,ec82,printed
+conf_constr,2024-08-29,2023-09,-15.1,ec82,printed
+conf_ind,2024-08-29,2023-09,-1.2,ec82,printed
+conf_retail,2024-08-29,2023-09,30.0,ec82,printed
+conf_serv,2024-08-29,2023-09,36.6,ec82,printed
+conf_cons,2024-08-29,2023-10,-44.7,ec82,printed
+conf_constr,2024-08-29,2023-10,2.8,ec82,printed
+conf_ind,2024-08-29,2023-10,-4.9,ec82,printed
+conf_retail,2024-08-29,2023-10,12.7,ec82,printed
+conf_serv,2024-08-29,2023-10,34.7,ec82,printed
+conf_cons,2024-08-29,2023-11,-45.6,ec82,printed
+conf_constr,2024-08-29,2023-11,3.9,ec82,printed
+conf_ind,2024-08-29,2023-11,-4.8,ec82,printed
+conf_retail,2024-08-29,2023-11,16.9,ec82,printed
+conf_serv,2024-08-29,2023-11,40.2,ec82,printed
+conf_cons,2024-08-29,2023-12,-40.3,ec82,printed
+conf_constr,2024-08-29,2023-12,15.3,ec82,printed
+conf_ind,2024-08-29,2023-12,-5.6,ec82,printed
+conf_retail,2024-08-29,2023-12,21.9,ec82,printed
+conf_serv,2024-08-29,2023-12,43.6,ec82,printed
+conf_cons,2024-08-29,2024-01,-46.3,ec82,printed
+conf_constr,2024-08-29,2024-01,20.8,ec82,printed
+conf_ind,2024-08-29,2024-01,-1.5,ec82,printed
+conf_retail,2024-08-29,2024-01,10.5,ec82,printed
+conf_serv,2024-08-29,2024-01,38.0,ec82,printed
+conf_cons,2024-08-29,2024-02,-47.2,ec82,printed
+conf_constr,2024-08-29,2024-02,8.1,ec82,printed
+conf_ind,2024-08-29,2024-02,-4.2,ec82,printed
+conf_retail,2024-08-29,2024-02,17.3,ec82,printed
+conf_serv,2024-08-29,2024-02,37.4,ec82,printed
+conf_cons,2024-08-29,2024-03,-44.7,ec82,printed
+conf_constr,2024-08-29,2024-03,8.6,ec82,printed
+conf_ind,2024-08-29,2024-03,4.7,ec82,printed
+conf_retail,2024-08-29,2024-03,4.2,ec82,printed
+conf_serv,2024-08-29,2024-03,39.3,ec82,printed
+conf_cons,2024-08-29,2024-04,-41.7,ec82,printed
+conf_constr,2024-08-29,2024-04,-1.8,ec82,printed
+conf_ind,2024-08-29,2024-04,1.9,ec82,printed
+conf_retail,2024-08-29,2024-04,0.7,ec82,printed
+conf_serv,2024-08-29,2024-04,46.3,ec82,printed
+conf_cons,2024-08-29,2024-05,-43.8,ec82,printed
+conf_constr,2024-08-29,2024-05,6.1,ec82,printed
+conf_ind,2024-08-29,2024-05,3.5,ec82,printed
+conf_retail,2024-08-29,2024-05,18.0,ec82,printed
+conf_serv,2024-08-29,2024-05,52.1,ec82,printed
+conf_cons,2024-08-29,2024-06,-42.7,ec82,printed
+conf_constr,2024-08-29,2024-06,15.7,ec82,printed
+conf_ind,2024-08-29,2024-06,3.7,ec82,printed
+conf_retail,2024-08-29,2024-06,18.3,ec82,printed
+conf_serv,2024-08-29,2024-06,50.2,ec82,printed
+conf_cons,2024-08-29,2024-07,-43.9,ec82,printed
+conf_constr,2024-08-29,2024-07,7.7,ec82,printed
+conf_ind,2024-08-29,2024-07,-1.6,ec82,printed
+conf_retail,2024-08-29,2024-07,19.3,ec82,printed
+conf_serv,2024-08-29,2024-07,39.6,ec82,printed
+conf_cons,2024-08-29,2024-08,-48.1,ec82,printed
+conf_constr,2024-08-29,2024-08,9.9,ec82,printed
+conf_ind,2024-08-29,2024-08,-2.9,ec82,printed
+conf_retail,2024-08-29,2024-08,24.8,ec82,printed
+conf_serv,2024-08-29,2024-08,41.4,ec82,printed
+veh_pcars_new,2024-09-12,2022-08,8658.0,car2024-08,printed
+veh_pcars_new,2024-09-12,2023-08,10370.0,car2024-08,printed
+veh_pcars_new,2024-09-12,2024-08,8128.0,car2024-08,printed
+ergani_balance,2024-09-18,2023-07,-8294.0,2024_10_7.-ERGANH-ΙΟΥΛΙΟΣ-2024-1.doc,49 days
+ergani_balance,2024-09-18,2024-07,-34979.0,2024_10_7.-ERGANH-ΙΟΥΛΙΟΣ-2024-1.doc,49 days
+nights,2024-09-24,2023-07,29461403.0,tour2024-07,printed
+nights,2024-09-24,2024-07,30309545.0,tour2024-07,printed
+conf_cons,2024-09-27,2023-10,-44.7,ec79,printed
+conf_constr,2024-09-27,2023-10,2.9,ec79,printed
+conf_ind,2024-09-27,2023-10,-5.1,ec79,printed
+conf_retail,2024-09-27,2023-10,13.0,ec79,printed
+conf_serv,2024-09-27,2023-10,32.1,ec79,printed
+conf_cons,2024-09-27,2023-11,-45.6,ec79,printed
+conf_constr,2024-09-27,2023-11,4.0,ec79,printed
+conf_ind,2024-09-27,2023-11,-4.8,ec79,printed
+conf_retail,2024-09-27,2023-11,17.1,ec79,printed
+conf_serv,2024-09-27,2023-11,37.7,ec79,printed
+conf_cons,2024-09-27,2023-12,-40.3,ec79,printed
+conf_constr,2024-09-27,2023-12,15.3,ec79,printed
+conf_ind,2024-09-27,2023-12,-5.6,ec79,printed
+conf_retail,2024-09-27,2023-12,22.1,ec79,printed
+conf_serv,2024-09-27,2023-12,42.7,ec79,printed
+conf_cons,2024-09-27,2024-01,-46.3,ec79,printed
+conf_constr,2024-09-27,2024-01,20.8,ec79,printed
+conf_ind,2024-09-27,2024-01,-1.5,ec79,printed
+conf_retail,2024-09-27,2024-01,10.5,ec79,printed
+conf_serv,2024-09-27,2024-01,40.3,ec79,printed
+conf_cons,2024-09-27,2024-02,-47.2,ec79,printed
+conf_constr,2024-09-27,2024-02,8.1,ec79,printed
+conf_ind,2024-09-27,2024-02,-4.2,ec79,printed
+conf_retail,2024-09-27,2024-02,17.2,ec79,printed
+conf_serv,2024-09-27,2024-02,39.1,ec79,printed
+conf_cons,2024-09-27,2024-03,-44.7,ec79,printed
+conf_constr,2024-09-27,2024-03,8.5,ec79,printed
+conf_ind,2024-09-27,2024-03,4.8,ec79,printed
+conf_retail,2024-09-27,2024-03,4.1,ec79,printed
+conf_serv,2024-09-27,2024-03,42.3,ec79,printed
+conf_cons,2024-09-27,2024-04,-41.7,ec79,printed
+conf_constr,2024-09-27,2024-04,-1.9,ec79,printed
+conf_ind,2024-09-27,2024-04,1.9,ec79,printed
+conf_retail,2024-09-27,2024-04,0.5,ec79,printed
+conf_serv,2024-09-27,2024-04,50.5,ec79,printed
+conf_cons,2024-09-27,2024-05,-43.8,ec79,printed
+conf_constr,2024-09-27,2024-05,6.0,ec79,printed
+conf_ind,2024-09-27,2024-05,3.6,ec79,printed
+conf_retail,2024-09-27,2024-05,17.8,ec79,printed
+conf_serv,2024-09-27,2024-05,54.3,ec79,printed
+conf_cons,2024-09-27,2024-06,-42.7,ec79,printed
+conf_constr,2024-09-27,2024-06,15.7,ec79,printed
+conf_ind,2024-09-27,2024-06,3.8,ec79,printed
+conf_retail,2024-09-27,2024-06,18.0,ec79,printed
+conf_serv,2024-09-27,2024-06,50.8,ec79,printed
+conf_cons,2024-09-27,2024-07,-43.9,ec79,printed
+conf_constr,2024-09-27,2024-07,7.6,ec79,printed
+conf_ind,2024-09-27,2024-07,-1.4,ec79,printed
+conf_retail,2024-09-27,2024-07,19.0,ec79,printed
+conf_serv,2024-09-27,2024-07,38.2,ec79,printed
+conf_cons,2024-09-27,2024-08,-48.1,ec79,printed
+conf_constr,2024-09-27,2024-08,9.8,ec79,printed
+conf_ind,2024-09-27,2024-08,-2.7,ec79,printed
+conf_retail,2024-09-27,2024-08,24.6,ec79,printed
+conf_serv,2024-09-27,2024-08,39.6,ec79,printed
+conf_cons,2024-09-27,2024-09,-51.3,ec79,printed
+conf_constr,2024-09-27,2024-09,5.2,ec79,printed
+conf_ind,2024-09-27,2024-09,8.2,ec79,printed
+conf_retail,2024-09-27,2024-09,13.8,ec79,printed
+conf_serv,2024-09-27,2024-09,41.1,ec79,printed
+veh_pcars_new,2024-10-11,2022-09,8606.0,car2024-09,printed
+veh_pcars_new,2024-10-11,2023-09,11402.0,car2024-09,printed
+veh_pcars_new,2024-10-11,2024-09,9662.0,car2024-09,printed
+ergani_balance,2024-10-19,2023-08,-15826.0,2024_10_8.-ERGANH-AYGOYSTOS-2024-1.doc,49 days
+ergani_balance,2024-10-19,2024-08,-5081.0,2024_10_8.-ERGANH-AYGOYSTOS-2024-1.doc,49 days
+nights,2024-10-22,2023-08,31687354.0,tour2024-08,printed
+nights,2024-10-22,2024-08,32810019.0,tour2024-08,printed
+conf_cons,2024-10-30,2023-11,-45.6,ec76,printed
+conf_constr,2024-10-30,2023-11,4.2,ec76,printed
+conf_ind,2024-10-30,2023-11,-4.7,ec76,printed
+conf_retail,2024-10-30,2023-11,17.4,ec76,printed
+conf_serv,2024-10-30,2023-11,37.9,ec76,printed
+conf_cons,2024-10-30,2023-12,-40.3,ec76,printed
+conf_constr,2024-10-30,2023-12,15.4,ec76,printed
+conf_ind,2024-10-30,2023-12,-5.6,ec76,printed
+conf_retail,2024-10-30,2023-12,22.2,ec76,printed
+conf_serv,2024-10-30,2023-12,42.8,ec76,printed
+conf_cons,2024-10-30,2024-01,-46.3,ec76,printed
+conf_constr,2024-10-30,2024-01,20.8,ec76,printed
+conf_ind,2024-10-30,2024-01,-1.5,ec76,printed
+conf_retail,2024-10-30,2024-01,10.6,ec76,printed
+conf_serv,2024-10-30,2024-01,40.4,ec76,printed
+conf_cons,2024-10-30,2024-02,-47.2,ec76,printed
+conf_constr,2024-10-30,2024-02,8.1,ec76,printed
+conf_ind,2024-10-30,2024-02,-4.2,ec76,printed
+conf_retail,2024-10-30,2024-02,17.3,ec76,printed
+conf_serv,2024-10-30,2024-02,39.1,ec76,printed
+conf_cons,2024-10-30,2024-03,-44.7,ec76,printed
+conf_constr,2024-10-30,2024-03,8.5,ec76,printed
+conf_ind,2024-10-30,2024-03,4.8,ec76,printed
+conf_retail,2024-10-30,2024-03,4.1,ec76,printed
+conf_serv,2024-10-30,2024-03,42.3,ec76,printed
+conf_cons,2024-10-30,2024-04,-41.7,ec76,printed
+conf_constr,2024-10-30,2024-04,-1.9,ec76,printed
+conf_ind,2024-10-30,2024-04,1.9,ec76,printed
+conf_retail,2024-10-30,2024-04,0.5,ec76,printed
+conf_serv,2024-10-30,2024-04,50.4,ec76,printed
+conf_cons,2024-10-30,2024-05,-43.8,ec76,printed
+conf_constr,2024-10-30,2024-05,5.9,ec76,printed
+conf_ind,2024-10-30,2024-05,3.6,ec76,printed
+conf_retail,2024-10-30,2024-05,17.7,ec76,printed
+conf_serv,2024-10-30,2024-05,54.2,ec76,printed
+conf_cons,2024-10-30,2024-06,-42.7,ec76,printed
+conf_constr,2024-10-30,2024-06,15.6,ec76,printed
+conf_ind,2024-10-30,2024-06,3.8,ec76,printed
+conf_retail,2024-10-30,2024-06,17.9,ec76,printed
+conf_serv,2024-10-30,2024-06,50.6,ec76,printed
+conf_cons,2024-10-30,2024-07,-43.9,ec76,printed
+conf_constr,2024-10-30,2024-07,7.5,ec76,printed
+conf_ind,2024-10-30,2024-07,-1.5,ec76,printed
+conf_retail,2024-10-30,2024-07,18.8,ec76,printed
+conf_serv,2024-10-30,2024-07,38.0,ec76,printed
+conf_cons,2024-10-30,2024-08,-48.1,ec76,printed
+conf_constr,2024-10-30,2024-08,9.7,ec76,printed
+conf_ind,2024-10-30,2024-08,-2.8,ec76,printed
+conf_retail,2024-10-30,2024-08,24.3,ec76,printed
+conf_serv,2024-10-30,2024-08,39.4,ec76,printed
+conf_cons,2024-10-30,2024-09,-51.3,ec76,printed
+conf_constr,2024-10-30,2024-09,5.0,ec76,printed
+conf_ind,2024-10-30,2024-09,8.1,ec76,printed
+conf_retail,2024-10-30,2024-09,13.5,ec76,printed
+conf_serv,2024-10-30,2024-09,40.8,ec76,printed
+conf_cons,2024-10-30,2024-10,-50.3,ec76,printed
+conf_constr,2024-10-30,2024-10,-0.6,ec76,printed
+conf_ind,2024-10-30,2024-10,1.9,ec76,printed
+conf_retail,2024-10-30,2024-10,5.5,ec76,printed
+conf_serv,2024-10-30,2024-10,37.3,ec76,printed
+veh_pcars_new,2024-11-13,2022-10,7754.0,car2024-10,printed
+veh_pcars_new,2024-11-13,2023-10,11287.0,car2024-10,printed
+veh_pcars_new,2024-11-13,2024-10,9631.0,car2024-10,printed
+ergani_balance,2024-11-18,2023-09,31314.0,2024_11_9.-ERGANH-ΣΕΠΤΕΜΒΡΙΟΣ_-2024.doc,49 days
+ergani_balance,2024-11-18,2024-09,3596.0,2024_11_9.-ERGANH-ΣΕΠΤΕΜΒΡΙΟΣ_-2024.doc,49 days
+nights,2024-11-21,2023-09,22215646.0,tour2024-09,printed
+nights,2024-11-21,2024-09,22971551.0,tour2024-09,printed
+conf_cons,2024-11-28,2023-12,-40.3,ec73,printed
+conf_constr,2024-11-28,2023-12,15.9,ec73,printed
+conf_ind,2024-11-28,2023-12,-5.7,ec73,printed
+conf_retail,2024-11-28,2023-12,22.1,ec73,printed
+conf_serv,2024-11-28,2023-12,43.6,ec73,printed
+conf_cons,2024-11-28,2024-01,-46.3,ec73,printed
+conf_constr,2024-11-28,2024-01,21.1,ec73,printed
+conf_ind,2024-11-28,2024-01,-1.5,ec73,printed
+conf_retail,2024-11-28,2024-01,10.5,ec73,printed
+conf_serv,2024-11-28,2024-01,41.0,ec73,printed
+conf_cons,2024-11-28,2024-02,-47.2,ec73,printed
+conf_constr,2024-11-28,2024-02,8.2,ec73,printed
+conf_ind,2024-11-28,2024-02,-4.2,ec73,printed
+conf_retail,2024-11-28,2024-02,17.2,ec73,printed
+conf_serv,2024-11-28,2024-02,39.5,ec73,printed
+conf_cons,2024-11-28,2024-03,-44.7,ec73,printed
+conf_constr,2024-11-28,2024-03,8.5,ec73,printed
+conf_ind,2024-11-28,2024-03,4.8,ec73,printed
+conf_retail,2024-11-28,2024-03,4.1,ec73,printed
+conf_serv,2024-11-28,2024-03,42.5,ec73,printed
+conf_cons,2024-11-28,2024-04,-41.7,ec73,printed
+conf_constr,2024-11-28,2024-04,-2.0,ec73,printed
+conf_ind,2024-11-28,2024-04,1.9,ec73,printed
+conf_retail,2024-11-28,2024-04,0.5,ec73,printed
+conf_serv,2024-11-28,2024-04,50.5,ec73,printed
+conf_cons,2024-11-28,2024-05,-43.8,ec73,printed
+conf_constr,2024-11-28,2024-05,5.8,ec73,printed
+conf_ind,2024-11-28,2024-05,3.6,ec73,printed
+conf_retail,2024-11-28,2024-05,17.7,ec73,printed
+conf_serv,2024-11-28,2024-05,54.0,ec73,printed
+conf_cons,2024-11-28,2024-06,-42.7,ec73,printed
+conf_constr,2024-11-28,2024-06,15.3,ec73,printed
+conf_ind,2024-11-28,2024-06,3.8,ec73,printed
+conf_retail,2024-11-28,2024-06,17.9,ec73,printed
+conf_serv,2024-11-28,2024-06,50.3,ec73,printed
+conf_cons,2024-11-28,2024-07,-43.9,ec73,printed
+conf_constr,2024-11-28,2024-07,7.2,ec73,printed
+conf_ind,2024-11-28,2024-07,-1.4,ec73,printed
+conf_retail,2024-11-28,2024-07,18.9,ec73,printed
+conf_serv,2024-11-28,2024-07,37.5,ec73,printed
+conf_cons,2024-11-28,2024-08,-48.1,ec73,printed
+conf_constr,2024-11-28,2024-08,9.4,ec73,printed
+conf_ind,2024-11-28,2024-08,-2.7,ec73,printed
+conf_retail,2024-11-28,2024-08,24.4,ec73,printed
+conf_serv,2024-11-28,2024-08,38.8,ec73,printed
+conf_cons,2024-11-28,2024-09,-51.3,ec73,printed
+conf_constr,2024-11-28,2024-09,4.6,ec73,printed
+conf_ind,2024-11-28,2024-09,8.2,ec73,printed
+conf_retail,2024-11-28,2024-09,13.6,ec73,printed
+conf_serv,2024-11-28,2024-09,40.0,ec73,printed
+conf_cons,2024-11-28,2024-10,-50.3,ec73,printed
+conf_constr,2024-11-28,2024-10,-1.1,ec73,printed
+conf_ind,2024-11-28,2024-10,2.0,ec73,printed
+conf_retail,2024-11-28,2024-10,5.5,ec73,printed
+conf_serv,2024-11-28,2024-10,36.4,ec73,printed
+conf_cons,2024-11-28,2024-11,-47.3,ec73,printed
+conf_constr,2024-11-28,2024-11,-7.8,ec73,printed
+conf_ind,2024-11-28,2024-11,5.2,ec73,printed
+conf_retail,2024-11-28,2024-11,11.3,ec73,printed
+conf_serv,2024-11-28,2024-11,22.5,ec73,printed
+veh_pcars_new,2024-12-11,2022-11,8038.0,car2024-11,printed
+veh_pcars_new,2024-12-11,2023-11,10450.0,car2024-11,printed
+veh_pcars_new,2024-12-11,2024-11,10670.0,car2024-11,printed
+ergani_balance,2024-12-19,2023-10,-131496.0,2024_12_10.-ERGANH-ΟΚΤΩΒΡΙΟΣ-2024.docx,49 days
+nights,2024-12-19,2023-10,10467410.0,tour2024-10,printed
+ergani_balance,2024-12-19,2024-10,-131491.0,2024_12_10.-ERGANH-ΟΚΤΩΒΡΙΟΣ-2024.docx,49 days
+nights,2024-12-19,2024-10,10920665.0,tour2024-10,printed
+conf_cons,2025-01-08,2024-01,-46.3,ec70,printed
+conf_constr,2025-01-08,2024-01,20.2,ec70,printed
+conf_ind,2025-01-08,2024-01,-1.5,ec70,printed
+conf_retail,2025-01-08,2024-01,10.6,ec70,printed
+conf_serv,2025-01-08,2024-01,40.7,ec70,printed
+conf_cons,2025-01-08,2024-02,-47.2,ec70,printed
+conf_constr,2025-01-08,2024-02,7.7,ec70,printed
+conf_ind,2025-01-08,2024-02,-4.2,ec70,printed
+conf_retail,2025-01-08,2024-02,17.3,ec70,printed
+conf_serv,2025-01-08,2024-02,39.4,ec70,printed
+conf_cons,2025-01-08,2024-03,-44.7,ec70,printed
+conf_constr,2025-01-08,2024-03,8.4,ec70,printed
+conf_ind,2025-01-08,2024-03,4.8,ec70,printed
+conf_retail,2025-01-08,2024-03,4.1,ec70,printed
+conf_serv,2025-01-08,2024-03,42.4,ec70,printed
+conf_cons,2025-01-08,2024-04,-41.7,ec70,printed
+conf_constr,2025-01-08,2024-04,-2.0,ec70,printed
+conf_ind,2025-01-08,2024-04,1.9,ec70,printed
+conf_retail,2025-01-08,2024-04,0.5,ec70,printed
+conf_serv,2025-01-08,2024-04,50.4,ec70,printed
+conf_cons,2025-01-08,2024-05,-43.8,ec70,printed
+conf_constr,2025-01-08,2024-05,5.9,ec70,printed
+conf_ind,2025-01-08,2024-05,3.6,ec70,printed
+conf_retail,2025-01-08,2024-05,17.7,ec70,printed
+conf_serv,2025-01-08,2024-05,54.0,ec70,printed
+conf_cons,2025-01-08,2024-06,-42.7,ec70,printed
+conf_constr,2025-01-08,2024-06,15.6,ec70,printed
+conf_ind,2025-01-08,2024-06,3.8,ec70,printed
+conf_retail,2025-01-08,2024-06,17.9,ec70,printed
+conf_serv,2025-01-08,2024-06,50.4,ec70,printed
+conf_cons,2025-01-08,2024-07,-43.9,ec70,printed
+conf_constr,2025-01-08,2024-07,7.6,ec70,printed
+conf_ind,2025-01-08,2024-07,-1.5,ec70,printed
+conf_retail,2025-01-08,2024-07,18.9,ec70,printed
+conf_serv,2025-01-08,2024-07,37.6,ec70,printed
+conf_cons,2025-01-08,2024-08,-48.1,ec70,printed
+conf_constr,2025-01-08,2024-08,9.8,ec70,printed
+conf_ind,2025-01-08,2024-08,-2.7,ec70,printed
+conf_retail,2025-01-08,2024-08,24.3,ec70,printed
+conf_serv,2025-01-08,2024-08,38.9,ec70,printed
+conf_cons,2025-01-08,2024-09,-51.3,ec70,printed
+conf_constr,2025-01-08,2024-09,5.1,ec70,printed
+conf_ind,2025-01-08,2024-09,8.1,ec70,printed
+conf_retail,2025-01-08,2024-09,13.6,ec70,printed
+conf_serv,2025-01-08,2024-09,40.2,ec70,printed
+conf_cons,2025-01-08,2024-10,-50.3,ec70,printed
+conf_constr,2025-01-08,2024-10,-0.5,ec70,printed
+conf_ind,2025-01-08,2024-10,2.0,ec70,printed
+conf_retail,2025-01-08,2024-10,5.5,ec70,printed
+conf_serv,2025-01-08,2024-10,36.6,ec70,printed
+conf_cons,2025-01-08,2024-11,-47.3,ec70,printed
+conf_constr,2025-01-08,2024-11,-7.2,ec70,printed
+conf_ind,2025-01-08,2024-11,5.2,ec70,printed
+conf_retail,2025-01-08,2024-11,11.2,ec70,printed
+conf_serv,2025-01-08,2024-11,22.8,ec70,printed
+conf_cons,2025-01-08,2024-12,-44.5,ec70,printed
+conf_constr,2025-01-08,2024-12,13.1,ec70,printed
+conf_ind,2025-01-08,2024-12,1.7,ec70,printed
+conf_retail,2025-01-08,2024-12,9.4,ec70,printed
+conf_serv,2025-01-08,2024-12,30.1,ec70,printed
+veh_pcars_new,2025-01-15,2022-12,6471.0,car2024-12,printed
+veh_pcars_new,2025-01-15,2023-12,8230.0,car2024-12,printed
+veh_pcars_new,2025-01-15,2024-12,8699.0,car2024-12,printed
+ergani_balance,2025-01-18,2023-11,-82463.0,2025_02_11.-ERGANH-ΝΟΕΜΒΡΙΟΣ-2024.doc,49 days
+ergani_balance,2025-01-18,2024-11,-86686.0,2025_02_11.-ERGANH-ΝΟΕΜΒΡΙΟΣ-2024.doc,49 days
+nights,2025-01-21,2023-11,2201951.0,tour2024-11,printed
+nights,2025-01-21,2024-11,2279499.0,tour2024-11,printed
+veh_pcars_new,2025-02-13,2023-01,10533.0,car2025-01,printed
+veh_pcars_new,2025-02-13,2024-01,12762.0,car2025-01,printed
+veh_pcars_new,2025-02-13,2025-01,10662.0,car2025-01,printed
+ergani_balance,2025-02-18,2023-12,18496.0,2025_02_12.-ERGANH-ΔΕΚΕΜΒΡΙΟΣ-2024.doc,49 days
+ergani_balance,2025-02-18,2024-12,-14218.0,2025_02_12.-ERGANH-ΔΕΚΕΜΒΡΙΟΣ-2024.doc,49 days
+nights,2025-02-19,2023-12,2135574.0,tour2024-12,printed
+nights,2025-02-19,2024-12,2213065.0,tour2024-12,printed
+veh_pcars_new,2025-03-13,2023-02,9955.0,car2025-02,printed
+veh_pcars_new,2025-03-13,2024-02,11450.0,car2025-02,printed
+veh_pcars_new,2025-03-13,2025-02,9796.0,car2025-02,printed
+nights,2025-03-20,2024-01,1613804.0,tour2025-01,printed
+nights,2025-03-20,2025-01,1656673.0,tour2025-01,printed
+ergani_balance,2025-03-21,2024-01,-31997.0,2025_03_1.-ERGANH-ΙΑΝΟΥΑΡΙΟΣ-2025.doc,49 days
+ergani_balance,2025-03-21,2025-01,-15450.0,2025_03_1.-ERGANH-ΙΑΝΟΥΑΡΙΟΣ-2025.doc,49 days
+veh_pcars_new,2025-04-11,2023-03,13284.0,car2025-03,printed
+veh_pcars_new,2025-04-11,2024-03,12476.0,car2025-03,printed
+veh_pcars_new,2025-04-11,2025-03,12710.0,car2025-03,printed
+ergani_balance,2025-04-18,2024-02,24543.0,2025_03_2.-ERGANH-ΦΕΒΡΟΥΑΡΙΟΣ-2025.doc,49 days
+ergani_balance,2025-04-18,2025-02,23945.0,2025_03_2.-ERGANH-ΦΕΒΡΟΥΑΡΙΟΣ-2025.doc,49 days
+nights,2025-04-25,2024-02,1677685.0,tour2025-02,printed
+nights,2025-04-25,2025-02,1736159.0,tour2025-02,printed
+veh_pcars_new,2025-05-13,2023-04,10228.0,car2025-04,printed
+veh_pcars_new,2025-05-13,2024-04,13448.0,car2025-04,printed
+veh_pcars_new,2025-05-13,2025-04,14641.0,car2025-04,printed
+ergani_balance,2025-05-19,2024-03,63689.0,2025_04_3.-ERGANH-ΜΑΡΤΙΟΣ-2025.doc,49 days
+ergani_balance,2025-05-19,2025-03,44661.0,2025_04_3.-ERGANH-ΜΑΡΤΙΟΣ-2025.doc,49 days
+nights,2025-05-20,2024-03,2642364.0,tour2025-03,printed
+nights,2025-05-20,2025-03,2728326.0,tour2025-03,printed
+conf_cons,2025-05-27,2024-06,-42.7,ec55,printed
+conf_constr,2025-05-27,2024-06,14.5,ec55,printed
+conf_ind,2025-05-27,2024-06,3.6,ec55,printed
+conf_retail,2025-05-27,2024-06,17.9,ec55,printed
+conf_serv,2025-05-27,2024-06,47.0,ec55,printed
+conf_cons,2025-05-27,2024-07,-43.9,ec55,printed
+conf_constr,2025-05-27,2024-07,7.7,ec55,printed
+conf_ind,2025-05-27,2024-07,-1.3,ec55,printed
+conf_retail,2025-05-27,2024-07,16.9,ec55,printed
+conf_serv,2025-05-27,2024-07,36.4,ec55,printed
+conf_cons,2025-05-27,2024-08,-48.1,ec55,printed
+conf_constr,2025-05-27,2024-08,10.9,ec55,printed
+conf_ind,2025-05-27,2024-08,-2.6,ec55,printed
+conf_retail,2025-05-27,2024-08,22.8,ec55,printed
+conf_serv,2025-05-27,2024-08,40.2,ec55,printed
+conf_cons,2025-05-27,2024-09,-51.3,ec55,printed
+conf_constr,2025-05-27,2024-09,6.3,ec55,printed
+conf_ind,2025-05-27,2024-09,7.9,ec55,printed
+conf_retail,2025-05-27,2024-09,13.5,ec55,printed
+conf_serv,2025-05-27,2024-09,42.4,ec55,printed
+conf_cons,2025-05-27,2024-10,-50.3,ec55,printed
+conf_constr,2025-05-27,2024-10,2.3,ec55,printed
+conf_ind,2025-05-27,2024-10,2.0,ec55,printed
+conf_retail,2025-05-27,2024-10,6.8,ec55,printed
+conf_serv,2025-05-27,2024-10,42.1,ec55,printed
+conf_cons,2025-05-27,2024-11,-47.3,ec55,printed
+conf_constr,2025-05-27,2024-11,-5.0,ec55,printed
+conf_ind,2025-05-27,2024-11,5.2,ec55,printed
+conf_retail,2025-05-27,2024-11,11.7,ec55,printed
+conf_serv,2025-05-27,2024-11,27.7,ec55,printed
+conf_cons,2025-05-27,2024-12,-44.5,ec55,printed
+conf_constr,2025-05-27,2024-12,13.6,ec55,printed
+conf_ind,2025-05-27,2024-12,1.8,ec55,printed
+conf_retail,2025-05-27,2024-12,8.2,ec55,printed
+conf_serv,2025-05-27,2024-12,33.6,ec55,printed
+conf_cons,2025-05-27,2025-01,-43.4,ec55,printed
+conf_constr,2025-05-27,2025-01,13.6,ec55,printed
+conf_ind,2025-05-27,2025-01,6.0,ec55,printed
+conf_retail,2025-05-27,2025-01,0.1,ec55,printed
+conf_serv,2025-05-27,2025-01,32.2,ec55,printed
+conf_cons,2025-05-27,2025-02,-42.0,ec55,printed
+conf_constr,2025-05-27,2025-02,7.4,ec55,printed
+conf_ind,2025-05-27,2025-02,4.1,ec55,printed
+conf_retail,2025-05-27,2025-02,-0.2,ec55,printed
+conf_serv,2025-05-27,2025-02,28.5,ec55,printed
+conf_cons,2025-05-27,2025-03,-43.8,ec55,printed
+conf_constr,2025-05-27,2025-03,13.9,ec55,printed
+conf_ind,2025-05-27,2025-03,4.9,ec55,printed
+conf_retail,2025-05-27,2025-03,-4.9,ec55,printed
+conf_serv,2025-05-27,2025-03,28.7,ec55,printed
+conf_cons,2025-05-27,2025-04,-46.8,ec55,printed
+conf_constr,2025-05-27,2025-04,13.6,ec55,printed
+conf_ind,2025-05-27,2025-04,6.2,ec55,printed
+conf_retail,2025-05-27,2025-04,-3.6,ec55,printed
+conf_serv,2025-05-27,2025-04,30.7,ec55,printed
+conf_cons,2025-05-27,2025-05,-42.7,ec55,printed
+conf_constr,2025-05-27,2025-05,16.2,ec55,printed
+conf_ind,2025-05-27,2025-05,5.1,ec55,printed
+conf_retail,2025-05-27,2025-05,-2.0,ec55,printed
+conf_serv,2025-05-27,2025-05,29.3,ec55,printed
+veh_pcars_new,2025-06-16,2023-05,12955.0,car2025-05,printed
+veh_pcars_new,2025-06-16,2024-05,13761.0,car2025-05,printed
+veh_pcars_new,2025-06-16,2025-05,15671.0,car2025-05,printed
+ergani_balance,2025-06-18,2024-04,132352.0,2025_06_4-ERGANH-ΑΠΡΙΛΙΟΣ-2025.doc,49 days
+ergani_balance,2025-06-18,2025-04,133907.0,2025_06_4-ERGANH-ΑΠΡΙΛΙΟΣ-2025.doc,49 days
+nights,2025-06-19,2024-04,6759350.0,tour2025-04,printed
+nights,2025-06-19,2025-04,7007060.0,tour2025-04,printed
+veh_pcars_new,2025-07-11,2023-06,13391.0,car2025-06,printed
+veh_pcars_new,2025-07-11,2024-06,14143.0,car2025-06,printed
+veh_pcars_new,2025-07-11,2025-06,14646.0,car2025-06,printed
+nights,2025-07-17,2024-05,15061894.0,tour2025-05,printed
+nights,2025-07-17,2025-05,15344134.0,tour2025-05,printed
+ergani_balance,2025-07-19,2024-05,126660.0,2025_07_ERGANH-ΜΑΙΟΣ-2025.pdf,49 days
+ergani_balance,2025-07-19,2025-05,137841.0,2025_07_ERGANH-ΜΑΙΟΣ-2025.pdf,49 days
+conf_cons,2025-07-30,2024-08,-48.1,ec49,printed
+conf_constr,2025-07-30,2024-08,11.3,ec49,printed
+conf_ind,2025-07-30,2024-08,-2.6,ec49,printed
+conf_retail,2025-07-30,2024-08,22.9,ec49,printed
+conf_serv,2025-07-30,2024-08,40.3,ec49,printed
+conf_cons,2025-07-30,2024-09,-51.3,ec49,printed
+conf_constr,2025-07-30,2024-09,6.5,ec49,printed
+conf_ind,2025-07-30,2024-09,7.9,ec49,printed
+conf_retail,2025-07-30,2024-09,13.6,ec49,printed
+conf_serv,2025-07-30,2024-09,42.5,ec49,printed
+conf_cons,2025-07-30,2024-10,-50.3,ec49,printed
+conf_constr,2025-07-30,2024-10,2.2,ec49,printed
+conf_ind,2025-07-30,2024-10,2.0,ec49,printed
+conf_retail,2025-07-30,2024-10,6.9,ec49,printed
+conf_serv,2025-07-30,2024-10,42.2,ec49,printed
+conf_cons,2025-07-30,2024-11,-47.3,ec49,printed
+conf_constr,2025-07-30,2024-11,-4.9,ec49,printed
+conf_ind,2025-07-30,2024-11,5.2,ec49,printed
+conf_retail,2025-07-30,2024-11,11.8,ec49,printed
+conf_serv,2025-07-30,2024-11,27.9,ec49,printed
+conf_cons,2025-07-30,2024-12,-44.5,ec49,printed
+conf_constr,2025-07-30,2024-12,13.6,ec49,printed
+conf_ind,2025-07-30,2024-12,1.8,ec49,printed
+conf_retail,2025-07-30,2024-12,8.2,ec49,printed
+conf_serv,2025-07-30,2024-12,33.7,ec49,printed
+conf_cons,2025-07-30,2025-01,-43.4,ec49,printed
+conf_constr,2025-07-30,2025-01,13.7,ec49,printed
+conf_ind,2025-07-30,2025-01,6.0,ec49,printed
+conf_retail,2025-07-30,2025-01,0.0,ec49,printed
+conf_serv,2025-07-30,2025-01,32.4,ec49,printed
+conf_cons,2025-07-30,2025-02,-42.0,ec49,printed
+conf_constr,2025-07-30,2025-02,7.4,ec49,printed
+conf_ind,2025-07-30,2025-02,4.0,ec49,printed
+conf_retail,2025-07-30,2025-02,-0.4,ec49,printed
+conf_serv,2025-07-30,2025-02,28.7,ec49,printed
+conf_cons,2025-07-30,2025-03,-43.8,ec49,printed
+conf_constr,2025-07-30,2025-03,13.9,ec49,printed
+conf_ind,2025-07-30,2025-03,4.9,ec49,printed
+conf_retail,2025-07-30,2025-03,-5.3,ec49,printed
+conf_serv,2025-07-30,2025-03,28.9,ec49,printed
+conf_cons,2025-07-30,2025-04,-46.8,ec49,printed
+conf_constr,2025-07-30,2025-04,13.6,ec49,printed
+conf_ind,2025-07-30,2025-04,6.2,ec49,printed
+conf_retail,2025-07-30,2025-04,-4.0,ec49,printed
+conf_serv,2025-07-30,2025-04,30.9,ec49,printed
+conf_cons,2025-07-30,2025-05,-42.7,ec49,printed
+conf_constr,2025-07-30,2025-05,16.1,ec49,printed
+conf_ind,2025-07-30,2025-05,5.1,ec49,printed
+conf_retail,2025-07-30,2025-05,-2.5,ec49,printed
+conf_serv,2025-07-30,2025-05,29.5,ec49,printed
+conf_cons,2025-07-30,2025-06,-46.9,ec49,printed
+conf_constr,2025-07-30,2025-06,21.8,ec49,printed
+conf_ind,2025-07-30,2025-06,3.2,ec49,printed
+conf_retail,2025-07-30,2025-06,12.7,ec49,printed
+conf_serv,2025-07-30,2025-06,29.3,ec49,printed
+conf_cons,2025-07-30,2025-07,-47.6,ec49,printed
+conf_constr,2025-07-30,2025-07,18.0,ec49,printed
+conf_ind,2025-07-30,2025-07,9.6,ec49,printed
+conf_retail,2025-07-30,2025-07,-0.1,ec49,printed
+conf_serv,2025-07-30,2025-07,30.2,ec49,printed
+veh_pcars_new,2025-08-08,2023-07,12380.0,car2025-07,printed
+veh_pcars_new,2025-08-08,2024-07,12154.0,car2025-07,printed
+veh_pcars_new,2025-08-08,2025-07,13570.0,car2025-07,printed
+ergani_balance,2025-08-18,2024-06,23961.0,2025_07_6.-ERGANH-ΙΟΥΝΙΟΣ-2025.doc,49 days
+ergani_balance,2025-08-18,2025-06,15668.0,2025_07_6.-ERGANH-ΙΟΥΝΙΟΣ-2025.doc,49 days
+nights,2025-08-21,2024-06,23239692.0,tour2025-06,printed
+nights,2025-08-21,2025-06,23664485.0,tour2025-06,printed
+veh_pcars_new,2025-09-10,2023-08,10370.0,car2025-08,printed
+veh_pcars_new,2025-09-10,2024-08,8128.0,car2025-08,printed
+veh_pcars_new,2025-09-10,2025-08,8140.0,car2025-08,printed
+ergani_balance,2025-09-18,2024-07,-34979.0,2025_09_7.-ERGANH-ΙΟΥΛΙΟΣ-2025-1.docx,49 days
+nights,2025-09-18,2024-07,30500850.0,tour2025-07,printed
+ergani_balance,2025-09-18,2025-07,-20729.0,2025_09_7.-ERGANH-ΙΟΥΛΙΟΣ-2025-1.docx,49 days
+nights,2025-09-18,2025-07,31042269.0,tour2025-07,printed
+conf_cons,2025-09-29,2024-10,-50.3,ec43,printed
+conf_constr,2025-09-29,2024-10,1.9,ec43,printed
+conf_ind,2025-09-29,2024-10,2.1,ec43,printed
+conf_retail,2025-09-29,2024-10,6.7,ec43,printed
+conf_serv,2025-09-29,2024-10,41.8,ec43,printed
+conf_cons,2025-09-29,2024-11,-47.3,ec43,printed
+conf_constr,2025-09-29,2024-11,-5.0,ec43,printed
+conf_ind,2025-09-29,2024-11,5.2,ec43,printed
+conf_retail,2025-09-29,2024-11,11.7,ec43,printed
+conf_serv,2025-09-29,2024-11,27.4,ec43,printed
+conf_cons,2025-09-29,2024-12,-44.5,ec43,printed
+conf_constr,2025-09-29,2024-12,13.8,ec43,printed
+conf_ind,2025-09-29,2024-12,1.8,ec43,printed
+conf_retail,2025-09-29,2024-12,8.2,ec43,printed
+conf_serv,2025-09-29,2024-12,33.2,ec43,printed
+conf_cons,2025-09-29,2025-01,-43.4,ec43,printed
+conf_constr,2025-09-29,2025-01,13.7,ec43,printed
+conf_ind,2025-09-29,2025-01,6.0,ec43,printed
+conf_retail,2025-09-29,2025-01,0.0,ec43,printed
+conf_serv,2025-09-29,2025-01,31.8,ec43,printed
+conf_cons,2025-09-29,2025-02,-42.0,ec43,printed
+conf_constr,2025-09-29,2025-02,7.5,ec43,printed
+conf_ind,2025-09-29,2025-02,4.1,ec43,printed
+conf_retail,2025-09-29,2025-02,-0.4,ec43,printed
+conf_serv,2025-09-29,2025-02,28.1,ec43,printed
+conf_cons,2025-09-29,2025-03,-43.8,ec43,printed
+conf_constr,2025-09-29,2025-03,14.0,ec43,printed
+conf_ind,2025-09-29,2025-03,4.9,ec43,printed
+conf_retail,2025-09-29,2025-03,-5.1,ec43,printed
+conf_serv,2025-09-29,2025-03,28.2,ec43,printed
+conf_cons,2025-09-29,2025-04,-46.8,ec43,printed
+conf_constr,2025-09-29,2025-04,13.8,ec43,printed
+conf_ind,2025-09-29,2025-04,6.2,ec43,printed
+conf_retail,2025-09-29,2025-04,-3.7,ec43,printed
+conf_serv,2025-09-29,2025-04,30.2,ec43,printed
+conf_cons,2025-09-29,2025-05,-42.7,ec43,printed
+conf_constr,2025-09-29,2025-05,16.4,ec43,printed
+conf_ind,2025-09-29,2025-05,5.1,ec43,printed
+conf_retail,2025-09-29,2025-05,-2.1,ec43,printed
+conf_serv,2025-09-29,2025-05,28.6,ec43,printed
+conf_cons,2025-09-29,2025-06,-46.9,ec43,printed
+conf_constr,2025-09-29,2025-06,22.1,ec43,printed
+conf_ind,2025-09-29,2025-06,3.2,ec43,printed
+conf_retail,2025-09-29,2025-06,13.3,ec43,printed
+conf_serv,2025-09-29,2025-06,28.3,ec43,printed
+conf_cons,2025-09-29,2025-07,-47.6,ec43,printed
+conf_constr,2025-09-29,2025-07,18.4,ec43,printed
+conf_ind,2025-09-29,2025-07,9.6,ec43,printed
+conf_retail,2025-09-29,2025-07,0.6,ec43,printed
+conf_serv,2025-09-29,2025-07,29.1,ec43,printed
+conf_cons,2025-09-29,2025-08,-48.8,ec43,printed
+conf_constr,2025-09-29,2025-08,25.9,ec43,printed
+conf_ind,2025-09-29,2025-08,10.9,ec43,printed
+conf_retail,2025-09-29,2025-08,-2.5,ec43,printed
+conf_serv,2025-09-29,2025-08,29.9,ec43,printed
+conf_cons,2025-09-29,2025-09,-45.6,ec43,printed
+conf_constr,2025-09-29,2025-09,14.4,ec43,printed
+conf_ind,2025-09-29,2025-09,2.9,ec43,printed
+conf_retail,2025-09-29,2025-09,-0.1,ec43,printed
+conf_serv,2025-09-29,2025-09,29.7,ec43,printed
+veh_pcars_new,2025-10-10,2023-09,11402.0,car2025-09,printed
+veh_pcars_new,2025-10-10,2024-09,9662.0,car2025-09,printed
+veh_pcars_new,2025-10-10,2025-09,12273.0,car2025-09,printed
+ergani_balance,2025-10-19,2024-08,-5081.0,2025_10_8.-ERGANH-AYGOYSTOS-2025.pdf,49 days
+ergani_balance,2025-10-19,2025-08,-2542.0,2025_10_8.-ERGANH-AYGOYSTOS-2025.pdf,49 days
+nights,2025-10-21,2024-08,33001001.0,tour2025-08,printed
+nights,2025-10-21,2025-08,33942944.0,tour2025-08,printed
+conf_cons,2025-10-30,2024-11,-47.3,ec40,printed
+conf_constr,2025-10-30,2024-11,-4.5,ec40,printed
+conf_ind,2025-10-30,2024-11,5.2,ec40,printed
+conf_retail,2025-10-30,2024-11,11.6,ec40,printed
+conf_serv,2025-10-30,2024-11,27.0,ec40,printed
+conf_cons,2025-10-30,2024-12,-44.5,ec40,printed
+conf_constr,2025-10-30,2024-12,14.0,ec40,printed
+conf_ind,2025-10-30,2024-12,1.8,ec40,printed
+conf_retail,2025-10-30,2024-12,8.1,ec40,printed
+conf_serv,2025-10-30,2024-12,32.8,ec40,printed
+conf_cons,2025-10-30,2025-01,-43.4,ec40,printed
+conf_constr,2025-10-30,2025-01,13.7,ec40,printed
+conf_ind,2025-10-30,2025-01,6.0,ec40,printed
+conf_retail,2025-10-30,2025-01,0.0,ec40,printed
+conf_serv,2025-10-30,2025-01,31.5,ec40,printed
+conf_cons,2025-10-30,2025-02,-42.0,ec40,printed
+conf_constr,2025-10-30,2025-02,7.6,ec40,printed
+conf_ind,2025-10-30,2025-02,4.1,ec40,printed
+conf_retail,2025-10-30,2025-02,-0.3,ec40,printed
+conf_serv,2025-10-30,2025-02,27.7,ec40,printed
+conf_cons,2025-10-30,2025-03,-43.8,ec40,printed
+conf_constr,2025-10-30,2025-03,13.9,ec40,printed
+conf_ind,2025-10-30,2025-03,4.9,ec40,printed
+conf_retail,2025-10-30,2025-03,-5.0,ec40,printed
+conf_serv,2025-10-30,2025-03,27.9,ec40,printed
+conf_cons,2025-10-30,2025-04,-46.8,ec40,printed
+conf_constr,2025-10-30,2025-04,13.6,ec40,printed
+conf_ind,2025-10-30,2025-04,6.2,ec40,printed
+conf_retail,2025-10-30,2025-04,-3.6,ec40,printed
+conf_serv,2025-10-30,2025-04,29.9,ec40,printed
+conf_cons,2025-10-30,2025-05,-42.7,ec40,printed
+conf_constr,2025-10-30,2025-05,16.2,ec40,printed
+conf_ind,2025-10-30,2025-05,5.1,ec40,printed
+conf_retail,2025-10-30,2025-05,-1.8,ec40,printed
+conf_serv,2025-10-30,2025-05,28.4,ec40,printed
+conf_cons,2025-10-30,2025-06,-46.9,ec40,printed
+conf_constr,2025-10-30,2025-06,21.8,ec40,printed
+conf_ind,2025-10-30,2025-06,3.1,ec40,printed
+conf_retail,2025-10-30,2025-06,13.7,ec40,printed
+conf_serv,2025-10-30,2025-06,28.0,ec40,printed
+conf_cons,2025-10-30,2025-07,-47.6,ec40,printed
+conf_constr,2025-10-30,2025-07,18.0,ec40,printed
+conf_ind,2025-10-30,2025-07,9.6,ec40,printed
+conf_retail,2025-10-30,2025-07,1.2,ec40,printed
+conf_serv,2025-10-30,2025-07,28.8,ec40,printed
+conf_cons,2025-10-30,2025-08,-48.8,ec40,printed
+conf_constr,2025-10-30,2025-08,25.5,ec40,printed
+conf_ind,2025-10-30,2025-08,10.9,ec40,printed
+conf_retail,2025-10-30,2025-08,-1.7,ec40,printed
+conf_serv,2025-10-30,2025-08,29.6,ec40,printed
+conf_cons,2025-10-30,2025-09,-45.6,ec40,printed
+conf_constr,2025-10-30,2025-09,14.0,ec40,printed
+conf_ind,2025-10-30,2025-09,2.9,ec40,printed
+conf_retail,2025-10-30,2025-09,0.4,ec40,printed
+conf_serv,2025-10-30,2025-09,30.0,ec40,printed
+conf_cons,2025-10-30,2025-10,-47.6,ec40,printed
+conf_constr,2025-10-30,2025-10,9.9,ec40,printed
+conf_ind,2025-10-30,2025-10,3.5,ec40,printed
+conf_retail,2025-10-30,2025-10,5.3,ec40,printed
+conf_serv,2025-10-30,2025-10,34.6,ec40,printed
+veh_pcars_new,2025-11-13,2023-10,11287.0,car2025-10,printed
+veh_pcars_new,2025-11-13,2024-10,9631.0,car2025-10,printed
+veh_pcars_new,2025-11-13,2025-10,10750.0,car2025-10,printed
+ergani_balance,2025-11-18,2024-09,3596.0,2025_10_9.-ERGANH-ΣΕΠΤΕΜΒΡΙΟΣ-2025.doc,49 days
+ergani_balance,2025-11-18,2025-09,-9196.0,2025_10_9.-ERGANH-ΣΕΠΤΕΜΒΡΙΟΣ-2025.doc,49 days
+nights,2025-11-20,2024-09,23097441.0,tour2025-09,printed
+nights,2025-11-20,2025-09,23311959.0,tour2025-09,printed
+veh_pcars_new,2025-12-11,2023-11,10450.0,car2025-11,printed
+veh_pcars_new,2025-12-11,2024-11,10670.0,car2025-11,printed
+veh_pcars_new,2025-12-11,2025-11,10449.0,car2025-11,printed
+nights,2025-12-18,2024-10,10949434.0,tour2025-10,printed
+nights,2025-12-18,2025-10,11145425.0,tour2025-10,printed
+ergani_balance,2025-12-19,2024-10,-131491.0,2025_11_10.-ERGANH-ΟΚΤΩΒΡΙΟΣ-2025.doc,49 days
+ergani_balance,2025-12-19,2025-10,-120019.0,2025_11_10.-ERGANH-ΟΚΤΩΒΡΙΟΣ-2025.doc,49 days
+veh_pcars_new,2026-01-16,2023-12,8230.0,car2025-12,printed
+veh_pcars_new,2026-01-16,2024-12,8699.0,car2025-12,printed
+veh_pcars_new,2026-01-16,2025-12,10728.0,car2025-12,printed
+ergani_balance,2026-01-18,2024-11,-86686.0,2026_02_11.-ERGANH-ΝΟΕΜΒΡΙΟΣ-2025.doc,49 days
+ergani_balance,2026-01-18,2025-11,-96488.0,2026_02_11.-ERGANH-ΝΟΕΜΒΡΙΟΣ-2025.doc,49 days
+nights,2026-01-21,2024-11,2286095.0,tour2025-11,printed
+nights,2026-01-21,2025-11,2325074.0,tour2025-11,printed
+veh_pcars_new,2026-02-13,2024-01,12762.0,car2026-01,printed
+veh_pcars_new,2026-02-13,2025-01,10662.0,car2026-01,printed
+veh_pcars_new,2026-02-13,2026-01,9946.0,car2026-01,printed
+ergani_balance,2026-02-18,2024-12,-14218.0,2026_02_12.-ERGANH-ΔΕΚΕΜΒΡΙΟΣ-2025.doc,49 days
+ergani_balance,2026-02-18,2025-12,-14524.0,2026_02_12.-ERGANH-ΔΕΚΕΜΒΡΙΟΣ-2025.doc,49 days
+nights,2026-02-19,2024-12,2233823.0,tour2025-12,printed
+nights,2026-02-19,2025-12,2261248.0,tour2025-12,printed
+veh_pcars_new,2026-03-13,2024-02,11450.0,car2026-02,printed
+veh_pcars_new,2026-03-13,2025-02,9796.0,car2026-02,printed
+veh_pcars_new,2026-03-13,2026-02,10015.0,car2026-02,printed
+nights,2026-03-19,2025-01,1656673.0,tour2026-01,printed
+nights,2026-03-19,2026-01,1651343.0,tour2026-01,printed
+ergani_balance,2026-03-21,2025-01,-15450.0,2026_04_1.-ERGANH-ΙΑΝΟΥΑΡΙΟΣ-2026.doc,49 days
+ergani_balance,2026-03-21,2026-01,-18744.0,2026_04_1.-ERGANH-ΙΑΝΟΥΑΡΙΟΣ-2026.doc,49 days
+veh_pcars_new,2026-04-16,2024-03,12476.0,car2026-03,printed
+veh_pcars_new,2026-04-16,2025-03,12710.0,car2026-03,printed
+veh_pcars_new,2026-04-16,2026-03,14664.0,car2026-03,printed
+ergani_balance,2026-04-18,2025-02,23945.0,2026_06_2.-ERGANH-ΦΕΒΡΟΥΑΡΙΟΣ-2026.doc,49 days
+ergani_balance,2026-04-18,2026-02,17211.0,2026_06_2.-ERGANH-ΦΕΒΡΟΥΑΡΙΟΣ-2026.doc,49 days
+nights,2026-04-21,2025-02,1736159.0,tour2026-02,printed
+nights,2026-04-21,2026-02,1764853.0,tour2026-02,printed
+conf_cons,2026-04-29,2025-05,-42.7,ec22,printed
+conf_constr,2026-04-29,2025-05,16.9,ec22,printed
+conf_ind,2026-04-29,2025-05,5.2,ec22,printed
+conf_retail,2026-04-29,2025-05,-1.5,ec22,printed
+conf_serv,2026-04-29,2025-05,28.4,ec22,printed
+conf_cons,2026-04-29,2025-06,-46.9,ec22,printed
+conf_constr,2026-04-29,2025-06,22.9,ec22,printed
+conf_ind,2026-04-29,2025-06,3.3,ec22,printed
+conf_retail,2026-04-29,2025-06,13.9,ec22,printed
+conf_serv,2026-04-29,2025-06,27.9,ec22,printed
+conf_cons,2026-04-29,2025-07,-47.6,ec22,printed
+conf_constr,2026-04-29,2025-07,19.0,ec22,printed
+conf_ind,2026-04-29,2025-07,9.5,ec22,printed
+conf_retail,2026-04-29,2025-07,1.7,ec22,printed
+conf_serv,2026-04-29,2025-07,28.6,ec22,printed
+conf_cons,2026-04-29,2025-08,-48.8,ec22,printed
+conf_constr,2026-04-29,2025-08,26.1,ec22,printed
+conf_ind,2026-04-29,2025-08,11.0,ec22,printed
+conf_retail,2026-04-29,2025-08,-1.5,ec22,printed
+conf_serv,2026-04-29,2025-08,29.1,ec22,printed
+conf_cons,2026-04-29,2025-09,-45.6,ec22,printed
+conf_constr,2026-04-29,2025-09,12.6,ec22,printed
+conf_ind,2026-04-29,2025-09,3.2,ec22,printed
+conf_retail,2026-04-29,2025-09,-0.1,ec22,printed
+conf_serv,2026-04-29,2025-09,29.4,ec22,printed
+conf_cons,2026-04-29,2025-10,-47.6,ec22,printed
+conf_constr,2026-04-29,2025-10,7.6,ec22,printed
+conf_ind,2026-04-29,2025-10,3.7,ec22,printed
+conf_retail,2026-04-29,2025-10,4.0,ec22,printed
+conf_serv,2026-04-29,2025-10,34.3,ec22,printed
+conf_cons,2026-04-29,2025-11,-50.6,ec22,printed
+conf_constr,2026-04-29,2025-11,13.4,ec22,printed
+conf_ind,2026-04-29,2025-11,2.5,ec22,printed
+conf_retail,2026-04-29,2025-11,6.7,ec22,printed
+conf_serv,2026-04-29,2025-11,34.7,ec22,printed
+conf_cons,2026-04-29,2025-12,-47.0,ec22,printed
+conf_constr,2026-04-29,2025-12,15.8,ec22,printed
+conf_ind,2026-04-29,2025-12,5.6,ec22,printed
+conf_retail,2026-04-29,2025-12,-7.4,ec22,printed
+conf_serv,2026-04-29,2025-12,30.7,ec22,printed
+conf_cons,2026-04-29,2026-01,-50.3,ec22,printed
+conf_constr,2026-04-29,2026-01,20.9,ec22,printed
+conf_ind,2026-04-29,2026-01,2.7,ec22,printed
+conf_retail,2026-04-29,2026-01,10.4,ec22,printed
+conf_serv,2026-04-29,2026-01,30.3,ec22,printed
+conf_cons,2026-04-29,2026-02,-49.2,ec22,printed
+conf_constr,2026-04-29,2026-02,30.1,ec22,printed
+conf_ind,2026-04-29,2026-02,4.1,ec22,printed
+conf_retail,2026-04-29,2026-02,9.7,ec22,printed
+conf_serv,2026-04-29,2026-02,32.6,ec22,printed
+conf_cons,2026-04-29,2026-03,-52.5,ec22,printed
+conf_constr,2026-04-29,2026-03,21.5,ec22,printed
+conf_ind,2026-04-29,2026-03,3.2,ec22,printed
+conf_retail,2026-04-29,2026-03,3.3,ec22,printed
+conf_serv,2026-04-29,2026-03,27.0,ec22,printed
+conf_cons,2026-04-29,2026-04,-54.7,ec22,printed
+conf_constr,2026-04-29,2026-04,32.4,ec22,printed
+conf_ind,2026-04-29,2026-04,2.5,ec22,printed
+conf_retail,2026-04-29,2026-04,6.7,ec22,printed
+conf_serv,2026-04-29,2026-04,26.9,ec22,printed
+veh_pcars_new,2026-05-14,2024-04,13448.0,car2026-04,printed
+veh_pcars_new,2026-05-14,2025-04,14641.0,car2026-04,printed
+veh_pcars_new,2026-05-14,2026-04,14072.0,car2026-04,printed
+ergani_balance,2026-05-19,2025-03,44661.0,2026_06_3.-ERGANH-ΜΑΡΤΙΟΣ-2026.doc,49 days
+ergani_balance,2026-05-19,2026-03,56437.0,2026_06_3.-ERGANH-ΜΑΡΤΙΟΣ-2026.doc,49 days
+nights,2026-05-20,2025-03,2728327.0,tour2026-03,printed
+nights,2026-05-20,2026-03,2682258.0,tour2026-03,printed
+veh_pcars_new,2026-06-16,2024-05,13761.0,car2026-05,printed
+veh_pcars_new,2026-06-16,2025-05,15671.0,car2026-05,printed
+veh_pcars_new,2026-06-16,2026-05,16242.0,car2026-05,printed
+ergani_balance,2026-06-18,2025-04,133907.0,2026_06_4.-ERGANH-ΑΠΡΙΛΙΟΣ-2026.doc,49 days
+ergani_balance,2026-06-18,2026-04,145209.0,2026_06_4.-ERGANH-ΑΠΡΙΛΙΟΣ-2026.doc,49 days
+nights,2026-06-19,2025-04,7007060.0,tour2026-04,printed
+nights,2026-06-19,2026-04,6918432.0,tour2026-04,printed
+veh_pcars_new,2026-07-14,2024-06,14143.0,car2026-06,printed
+veh_pcars_new,2026-07-14,2025-06,14646.0,car2026-06,printed
+veh_pcars_new,2026-07-14,2026-06,18651.0,car2026-06,printed
+nights,2026-07-17,2025-05,15409192.0,tour2026-05,printed
+nights,2026-07-17,2026-05,15823095.0,tour2026-05,printed
+ergani_balance,2026-07-19,2025-05,137841.0,2026_07_5.-ERGANH-ΜΑΙΟΣ-2026.doc,49 days
+ergani_balance,2026-07-19,2026-05,132730.0,2026_07_5.-ERGANH-ΜΑΙΟΣ-2026.doc,49 days
+veh_pcars_new,2026-08-13,2024-07,12154.0,car2026-07,printed
+veh_pcars_new,2026-08-13,2025-07,13570.0,car2026-07,printed
+veh_pcars_new,2026-08-13,2026-07,12372.0,car2026-07,printed
+ergani_balance,2026-08-18,2025-06,15668.0,2026_09_6.-ERGANH-ΙΟΥΝΙΟΣ-2026.doc,49 days
+ergani_balance,2026-08-18,2026-06,4088.0,2026_09_6.-ERGANH-ΙΟΥΝΙΟΣ-2026.doc,49 days
+nights,2026-08-24,2025-06,23719868.0,tour2026-06,printed
+nights,2026-08-24,2026-06,24061112.0,tour2026-06,printed
+conf_cons,2026-08-31,2025-09,-45.6,ec10,month end
+conf_constr,2026-08-31,2025-09,12.6,ec10,month end
+conf_ind,2026-08-31,2025-09,3.1,ec10,month end
+conf_retail,2026-08-31,2025-09,0.0,ec10,month end
+conf_serv,2026-08-31,2025-09,29.8,ec10,month end
+conf_cons,2026-08-31,2025-10,-47.6,ec10,month end
+conf_constr,2026-08-31,2025-10,7.6,ec10,month end
+conf_ind,2026-08-31,2025-10,3.7,ec10,month end
+conf_retail,2026-08-31,2025-10,4.0,ec10,month end
+conf_serv,2026-08-31,2025-10,34.8,ec10,month end
+conf_cons,2026-08-31,2025-11,-50.6,ec10,month end
+conf_constr,2026-08-31,2025-11,13.4,ec10,month end
+conf_ind,2026-08-31,2025-11,2.6,ec10,month end
+conf_retail,2026-08-31,2025-11,6.7,ec10,month end
+conf_serv,2026-08-31,2025-11,35.3,ec10,month end
+conf_cons,2026-08-31,2025-12,-47.0,ec10,month end
+conf_constr,2026-08-31,2025-12,15.8,ec10,month end
+conf_ind,2026-08-31,2025-12,5.6,ec10,month end
+conf_retail,2026-08-31,2025-12,-7.5,ec10,month end
+conf_serv,2026-08-31,2025-12,31.3,ec10,month end
+conf_cons,2026-08-31,2026-01,-50.3,ec10,month end
+conf_constr,2026-08-31,2026-01,20.9,ec10,month end
+conf_ind,2026-08-31,2026-01,2.7,ec10,month end
+conf_retail,2026-08-31,2026-01,10.2,ec10,month end
+conf_serv,2026-08-31,2026-01,31.0,ec10,month end
+conf_cons,2026-08-31,2026-02,-49.2,ec10,month end
+conf_constr,2026-08-31,2026-02,30.1,ec10,month end
+conf_ind,2026-08-31,2026-02,4.2,ec10,month end
+conf_retail,2026-08-31,2026-02,9.4,ec10,month end
+conf_serv,2026-08-31,2026-02,33.3,ec10,month end
+conf_cons,2026-08-31,2026-03,-52.5,ec10,month end
+conf_constr,2026-08-31,2026-03,21.5,ec10,month end
+conf_ind,2026-08-31,2026-03,3.3,ec10,month end
+conf_retail,2026-08-31,2026-03,2.9,ec10,month end
+conf_serv,2026-08-31,2026-03,27.9,ec10,month end
+conf_cons,2026-08-31,2026-04,-54.7,ec10,month end
+conf_constr,2026-08-31,2026-04,32.4,ec10,month end
+conf_ind,2026-08-31,2026-04,2.7,ec10,month end
+conf_retail,2026-08-31,2026-04,6.3,ec10,month end
+conf_serv,2026-08-31,2026-04,27.9,ec10,month end
+conf_cons,2026-08-31,2026-05,-52.2,ec10,month end
+conf_constr,2026-08-31,2026-05,34.7,ec10,month end
+conf_ind,2026-08-31,2026-05,8.0,ec10,month end
+conf_retail,2026-08-31,2026-05,10.4,ec10,month end
+conf_serv,2026-08-31,2026-05,22.7,ec10,month end
+conf_cons,2026-08-31,2026-06,-52.8,ec10,month end
+conf_constr,2026-08-31,2026-06,24.7,ec10,month end
+conf_ind,2026-08-31,2026-06,4.6,ec10,month end
+conf_retail,2026-08-31,2026-06,6.6,ec10,month end
+conf_serv,2026-08-31,2026-06,38.0,ec10,month end
+conf_cons,2026-08-31,2026-07,-47.8,ec10,month end
+conf_constr,2026-08-31,2026-07,28.2,ec10,month end
+conf_ind,2026-08-31,2026-07,2.8,ec10,month end
+conf_retail,2026-08-31,2026-07,16.7,ec10,month end
+conf_serv,2026-08-31,2026-07,31.3,ec10,month end
+conf_cons,2026-08-31,2026-08,-43.6,ec10,month end
+conf_constr,2026-08-31,2026-08,29.7,ec10,month end
+conf_ind,2026-08-31,2026-08,3.7,ec10,month end
+conf_retail,2026-08-31,2026-08,15.4,ec10,month end
+conf_serv,2026-08-31,2026-08,25.7,ec10,month end
+veh_pcars_new,2026-09-11,2024-08,8128.0,car2026-08,printed
+veh_pcars_new,2026-09-11,2025-08,8140.0,car2026-08,printed
+veh_pcars_new,2026-09-11,2026-08,5159.0,car2026-08,printed
+ergani_balance,2026-09-18,2025-07,-20729.0,2026_09_7.-ERGANH-ΙΟΥΛΙΟΣ-2026.doc,49 days
+ergani_balance,2026-09-18,2026-07,-13795.0,2026_09_7.-ERGANH-ΙΟΥΛΙΟΣ-2026.doc,49 days
+nights,2026-09-22,2025-07,31077447.0,tour2026-07,printed
+nights,2026-09-22,2026-07,31701467.0,tour2026-07,printed
+conf_cons,2026-09-30,2025-10,-47.6,ec7,month end
+conf_constr,2026-09-30,2025-10,8.1,ec7,month end
+conf_ind,2026-09-30,2025-10,3.6,ec7,month end
+conf_retail,2026-09-30,2025-10,3.9,ec7,month end
+conf_serv,2026-09-30,2025-10,34.0,ec7,month end
+conf_cons,2026-09-30,2025-11,-50.6,ec7,month end
+conf_constr,2026-09-30,2025-11,13.7,ec7,month end
+conf_ind,2026-09-30,2025-11,2.6,ec7,month end
+conf_retail,2026-09-30,2025-11,6.6,ec7,month end
+conf_serv,2026-09-30,2025-11,34.5,ec7,month end
+conf_cons,2026-09-30,2025-12,-47.0,ec7,month end
+conf_constr,2026-09-30,2025-12,16.0,ec7,month end
+conf_ind,2026-09-30,2025-12,5.6,ec7,month end
+conf_retail,2026-09-30,2025-12,-7.5,ec7,month end
+conf_serv,2026-09-30,2025-12,30.5,ec7,month end
+conf_cons,2026-09-30,2026-01,-50.3,ec7,month end
+conf_constr,2026-09-30,2026-01,20.9,ec7,month end
+conf_ind,2026-09-30,2026-01,2.7,ec7,month end
+conf_retail,2026-09-30,2026-01,10.2,ec7,month end
+conf_serv,2026-09-30,2026-01,30.1,ec7,month end
+conf_cons,2026-09-30,2026-02,-49.2,ec7,month end
+conf_constr,2026-09-30,2026-02,30.0,ec7,month end
+conf_ind,2026-09-30,2026-02,4.2,ec7,month end
+conf_retail,2026-09-30,2026-02,9.4,ec7,month end
+conf_serv,2026-09-30,2026-02,32.4,ec7,month end
+conf_cons,2026-09-30,2026-03,-52.5,ec7,month end
+conf_constr,2026-09-30,2026-03,21.4,ec7,month end
+conf_ind,2026-09-30,2026-03,3.3,ec7,month end
+conf_retail,2026-09-30,2026-03,3.0,ec7,month end
+conf_serv,2026-09-30,2026-03,26.9,ec7,month end
+conf_cons,2026-09-30,2026-04,-54.7,ec7,month end
+conf_constr,2026-09-30,2026-04,32.2,ec7,month end
+conf_ind,2026-09-30,2026-04,2.7,ec7,month end
+conf_retail,2026-09-30,2026-04,6.4,ec7,month end
+conf_serv,2026-09-30,2026-04,26.7,ec7,month end
+conf_cons,2026-09-30,2026-05,-52.2,ec7,month end
+conf_constr,2026-09-30,2026-05,34.4,ec7,month end
+conf_ind,2026-09-30,2026-05,8.0,ec7,month end
+conf_retail,2026-09-30,2026-05,10.6,ec7,month end
+conf_serv,2026-09-30,2026-05,21.5,ec7,month end
+conf_cons,2026-09-30,2026-06,-52.8,ec7,month end
+conf_constr,2026-09-30,2026-06,24.4,ec7,month end
+conf_ind,2026-09-30,2026-06,4.6,ec7,month end
+conf_retail,2026-09-30,2026-06,6.8,ec7,month end
+conf_serv,2026-09-30,2026-06,36.5,ec7,month end
+conf_cons,2026-09-30,2026-07,-47.8,ec7,month end
+conf_constr,2026-09-30,2026-07,27.8,ec7,month end
+conf_ind,2026-09-30,2026-07,2.8,ec7,month end
+conf_retail,2026-09-30,2026-07,17.0,ec7,month end
+conf_serv,2026-09-30,2026-07,29.5,ec7,month end
+conf_cons,2026-09-30,2026-08,-43.6,ec7,month end
+conf_constr,2026-09-30,2026-08,29.2,ec7,month end
+conf_ind,2026-09-30,2026-08,3.7,ec7,month end
+conf_retail,2026-09-30,2026-08,15.5,ec7,month end
+conf_serv,2026-09-30,2026-08,25.9,ec7,month end
+conf_cons,2026-09-30,2026-09,-41.6,ec7,month end
+conf_constr,2026-09-30,2026-09,18.1,ec7,month end
+conf_ind,2026-09-30,2026-09,4.7,ec7,month end
+conf_retail,2026-09-30,2026-09,20.0,ec7,month end
+conf_serv,2026-09-30,2026-09,29.3,ec7,month end
+veh_pcars_new,2026-10-14,2024-09,9662.0,car2026-09,printed
+veh_pcars_new,2026-10-14,2025-09,12273.0,car2026-09,printed
+veh_pcars_new,2026-10-14,2026-09,12803.0,car2026-09,printed
+ergani_balance,2026-10-19,2025-08,-2542.0,2026_10_8.-ERGANH-AYGOYSTOS-2026.doc,49 days
+ergani_balance,2026-10-19,2026-08,-18982.0,2026_10_8.-ERGANH-AYGOYSTOS-2026.doc,49 days
+nights,2026-10-20,2025-08,33962689.0,tour2026-08,printed
+nights,2026-10-20,2026-08,34685695.0,tour2026-08,printed
+conf_cons,2026-10-29,2025-11,-50.6,ec4,printed
+conf_constr,2026-10-29,2025-11,13.8,ec4,printed
+conf_ind,2026-10-29,2025-11,2.6,ec4,printed
+conf_retail,2026-10-29,2025-11,6.6,ec4,printed
+conf_serv,2026-10-29,2025-11,34.5,ec4,printed
+conf_cons,2026-10-29,2025-12,-47.0,ec4,printed
+conf_constr,2026-10-29,2025-12,16.1,ec4,printed
+conf_ind,2026-10-29,2025-12,5.6,ec4,printed
+conf_retail,2026-10-29,2025-12,-7.5,ec4,printed
+conf_serv,2026-10-29,2025-12,30.5,ec4,printed
+conf_cons,2026-10-29,2026-01,-50.3,ec4,printed
+conf_constr,2026-10-29,2026-01,20.9,ec4,printed
+conf_ind,2026-10-29,2026-01,2.8,ec4,printed
+conf_retail,2026-10-29,2026-01,10.2,ec4,printed
+conf_serv,2026-10-29,2026-01,30.1,ec4,printed
+conf_cons,2026-10-29,2026-02,-49.2,ec4,printed
+conf_constr,2026-10-29,2026-02,30.0,ec4,printed
+conf_ind,2026-10-29,2026-02,4.2,ec4,printed
+conf_retail,2026-10-29,2026-02,9.4,ec4,printed
+conf_serv,2026-10-29,2026-02,32.3,ec4,printed
+conf_cons,2026-10-29,2026-03,-52.5,ec4,printed
+conf_constr,2026-10-29,2026-03,21.3,ec4,printed
+conf_ind,2026-10-29,2026-03,3.3,ec4,printed
+conf_retail,2026-10-29,2026-03,3.0,ec4,printed
+conf_serv,2026-10-29,2026-03,26.7,ec4,printed
+conf_cons,2026-10-29,2026-04,-54.7,ec4,printed
+conf_constr,2026-10-29,2026-04,32.2,ec4,printed
+conf_ind,2026-10-29,2026-04,2.7,ec4,printed
+conf_retail,2026-10-29,2026-04,6.5,ec4,printed
+conf_serv,2026-10-29,2026-04,26.5,ec4,printed
+conf_cons,2026-10-29,2026-05,-52.2,ec4,printed
+conf_constr,2026-10-29,2026-05,34.4,ec4,printed
+conf_ind,2026-10-29,2026-05,7.9,ec4,printed
+conf_retail,2026-10-29,2026-05,10.7,ec4,printed
+conf_serv,2026-10-29,2026-05,21.2,ec4,printed
+conf_cons,2026-10-29,2026-06,-52.8,ec4,printed
+conf_constr,2026-10-29,2026-06,24.3,ec4,printed
+conf_ind,2026-10-29,2026-06,4.6,ec4,printed
+conf_retail,2026-10-29,2026-06,6.8,ec4,printed
+conf_serv,2026-10-29,2026-06,36.1,ec4,printed
+conf_cons,2026-10-29,2026-07,-47.8,ec4,printed
+conf_constr,2026-10-29,2026-07,27.7,ec4,printed
+conf_ind,2026-10-29,2026-07,2.8,ec4,printed
+conf_retail,2026-10-29,2026-07,17.1,ec4,printed
+conf_serv,2026-10-29,2026-07,29.1,ec4,printed
+conf_cons,2026-10-29,2026-08,-43.6,ec4,printed
+conf_constr,2026-10-29,2026-08,29.1,ec4,printed
+conf_ind,2026-10-29,2026-08,3.6,ec4,printed
+conf_retail,2026-10-29,2026-08,15.6,ec4,printed
+conf_serv,2026-10-29,2026-08,25.3,ec4,printed
+conf_cons,2026-10-29,2026-09,-41.6,ec4,printed
+conf_constr,2026-10-29,2026-09,17.9,ec4,printed
+conf_ind,2026-10-29,2026-09,4.6,ec4,printed
+conf_retail,2026-10-29,2026-09,20.0,ec4,printed
+conf_serv,2026-10-29,2026-09,29.0,ec4,printed
+conf_cons,2026-10-29,2026-10,-48.9,ec4,printed
+conf_constr,2026-10-29,2026-10,19.6,ec4,printed
+conf_ind,2026-10-29,2026-10,1.7,ec4,printed
+conf_retail,2026-10-29,2026-10,17.7,ec4,printed
+conf_serv,2026-10-29,2026-10,27.6,ec4,printed
+veh_pcars_new,2026-11-13,2024-10,9631.0,car2026-10,printed
+veh_pcars_new,2026-11-13,2025-10,10750.0,car2026-10,printed
+veh_pcars_new,2026-11-13,2026-10,13948.0,car2026-10,printed
+ergani_balance,2026-11-18,2025-09,-9196.0,2026_10_9.-ERGANH-ΣΕΠΤΕΜΒΡΙΟΣ-2026.doc,49 days
+ergani_balance,2026-11-18,2026-09,5681.0,2026_10_9.-ERGANH-ΣΕΠΤΕΜΒΡΙΟΣ-2026.doc,49 days
+nights,2026-11-19,2025-09,23318358.0,tour2026-09,printed
+nights,2026-11-19,2026-09,23549439.0,tour2026-09,printed
+conf_cons,2026-11-27,2025-12,-47.0,ec1,printed
+conf_constr,2026-11-27,2025-12,16.7,ec1,printed
+conf_ind,2026-11-27,2025-12,5.8,ec1,printed
+conf_retail,2026-11-27,2025-12,-7.5,ec1,printed
+conf_serv,2026-11-27,2025-12,30.6,ec1,printed
+conf_cons,2026-11-27,2026-01,-50.3,ec1,printed
+conf_constr,2026-11-27,2026-01,21.3,ec1,printed
+conf_ind,2026-11-27,2026-01,2.8,ec1,printed
+conf_retail,2026-11-27,2026-01,10.2,ec1,printed
+conf_serv,2026-11-27,2026-01,30.1,ec1,printed
+conf_cons,2026-11-27,2026-02,-49.2,ec1,printed
+conf_constr,2026-11-27,2026-02,30.2,ec1,printed
+conf_ind,2026-11-27,2026-02,4.3,ec1,printed
+conf_retail,2026-11-27,2026-02,9.5,ec1,printed
+conf_serv,2026-11-27,2026-02,32.1,ec1,printed
+conf_cons,2026-11-27,2026-03,-52.5,ec1,printed
+conf_constr,2026-11-27,2026-03,21.3,ec1,printed
+conf_ind,2026-11-27,2026-03,3.3,ec1,printed
+conf_retail,2026-11-27,2026-03,3.0,ec1,printed
+conf_serv,2026-11-27,2026-03,26.4,ec1,printed
+conf_cons,2026-11-27,2026-04,-54.7,ec1,printed
+conf_constr,2026-11-27,2026-04,32.1,ec1,printed
+conf_ind,2026-11-27,2026-04,2.6,ec1,printed
+conf_retail,2026-11-27,2026-04,6.5,ec1,printed
+conf_serv,2026-11-27,2026-04,26.1,ec1,printed
+conf_cons,2026-11-27,2026-05,-52.2,ec1,printed
+conf_constr,2026-11-27,2026-05,34.2,ec1,printed
+conf_ind,2026-11-27,2026-05,7.9,ec1,printed
+conf_retail,2026-11-27,2026-05,10.7,ec1,printed
+conf_serv,2026-11-27,2026-05,20.6,ec1,printed
+conf_cons,2026-11-27,2026-06,-52.8,ec1,printed
+conf_constr,2026-11-27,2026-06,24.0,ec1,printed
+conf_ind,2026-11-27,2026-06,4.5,ec1,printed
+conf_retail,2026-11-27,2026-06,6.9,ec1,printed
+conf_serv,2026-11-27,2026-06,35.3,ec1,printed
+conf_cons,2026-11-27,2026-07,-47.8,ec1,printed
+conf_constr,2026-11-27,2026-07,27.3,ec1,printed
+conf_ind,2026-11-27,2026-07,2.6,ec1,printed
+conf_retail,2026-11-27,2026-07,17.2,ec1,printed
+conf_serv,2026-11-27,2026-07,28.0,ec1,printed
+conf_cons,2026-11-27,2026-08,-43.6,ec1,printed
+conf_constr,2026-11-27,2026-08,28.6,ec1,printed
+conf_ind,2026-11-27,2026-08,3.5,ec1,printed
+conf_retail,2026-11-27,2026-08,15.8,ec1,printed
+conf_serv,2026-11-27,2026-08,24.0,ec1,printed
+conf_cons,2026-11-27,2026-09,-41.6,ec1,printed
+conf_constr,2026-11-27,2026-09,17.4,ec1,printed
+conf_ind,2026-11-27,2026-09,4.5,ec1,printed
+conf_retail,2026-11-27,2026-09,20.3,ec1,printed
+conf_serv,2026-11-27,2026-09,27.4,ec1,printed
+conf_cons,2026-11-27,2026-10,-48.9,ec1,printed
+conf_constr,2026-11-27,2026-10,19.1,ec1,printed
+conf_ind,2026-11-27,2026-10,1.5,ec1,printed
+conf_retail,2026-11-27,2026-10,17.8,ec1,printed
+conf_serv,2026-11-27,2026-10,26.9,ec1,printed
+conf_cons,2026-11-27,2026-11,-50.5,ec1,printed
+conf_constr,2026-11-27,2026-11,4.1,ec1,printed
+conf_ind,2026-11-27,2026-11,0.5,ec1,printed
+conf_retail,2026-11-27,2026-11,14.1,ec1,printed
+conf_serv,2026-11-27,2026-11,17.5,ec1,printed
+veh_pcars_new,2026-12-11,2024-11,10670.0,car2026-11,printed
+veh_pcars_new,2026-12-11,2025-11,10449.0,car2026-11,printed
+veh_pcars_new,2026-12-11,2026-11,11530.0,car2026-11,printed
+nights,2026-12-18,2025-10,11165196.0,tour2026-10,printed
+nights,2026-12-18,2026-10,11056016.0,tour2026-10,printed

@@ -1,0 +1,156 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,booktabs,xcolor,fancyhdr,microtype,hyperref}
+\definecolor{navy}{HTML}{143350}
+\definecolor{sea}{HTML}{006C69}
+\hypersetup{colorlinks=true,urlcolor=sea}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{navy}\textbf{GREECE}\quad ECONOMIC RESEARCH}
+\fancyhead[R]{\small\color{sea}GDP NOWCASTING\quad / \quad DFM-14}
+\fancyfoot[L]{\small Information cutoff \quad 18 December 2026}
+\fancyfoot[R]{\small\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\newcommand{\topic}[1]{\par\medskip{\large\bfseries\color{sea}#1}\par}
+\newcommand{\titleline}[1]{{\LARGE\bfseries\color{navy}#1}\par\medskip}
+\renewcommand{\arraystretch}{1.13}
+\begin{document}
+\titleline{Nowcasting quarterly real GDP in Greece}
+\textbf{Research question.} How accurately could a forecaster have estimated Greek growth using the information available at each historical forecast date? We use the GDP estimate published twelve months after the first OECD observation as a consistent proxy for underlying growth. We also evaluate the first announcement and the December 2026 estimate. Even the one-year estimate can be revised again.
+
+\topic{A mixed-frequency dynamic factor model}
+The target is the percentage change in seasonally and calendar adjusted real GDP from one quarter to the next, $g_q=100(Y_q/Y_{q-1}-1)$. Two latent monthly factors capture common movements across fourteen indicators. For indicator $i$ and month $t$,
+\[
+ x_{it}=\lambda_{i1} f_{1t}+\lambda_{i2} f_{2t}+\epsilon_{it},
+ \qquad f_{jt}=\phi_j f_{j,t-1}+u_{jt}.
+\]
+The loadings describe how each series responds to the two common factors. Each series also has a persistent, first-order autoregressive disturbance. The data determine the composition of both factors. Quarterly GDP loads on both through the Mariano--Murasawa approximation. If $m_t$ denotes latent monthly growth and $t$ ends quarter $q$,
+\[
+ g_q\simeq (m_t+2m_{t-1}+3m_{t-2}+2m_{t-3}+m_{t-4})/3.
+\]
+This triangular weighting reflects the change between two quarterly averages. It lets the model use information from individual months before the entire quarter is observed.
+
+\topic{Estimation and updates}
+We estimate the state-space model by maximum likelihood using the expectation--maximisation algorithm and the Kalman filter and smoother. These accommodate series with different reporting delays. The filter produces forecasts before and during the quarter. After quarter-end the smoother can update that quarter using later observations already available on the forecast date.
+
+The specification is frozen. Parameters are re-estimated on an expanding window beginning in January 2001. We limit extreme observations and standardise using the estimation sample. At least 36 usable monthly observations are required per indicator. We mask March 2020 through June 2021 for monthly estimation and 2020Q1 through 2021Q2 for quarterly GDP.
+
+\topic{What we hold fixed}
+The archived raw and bias-corrected DFM-14 forecasts remain the two benchmarks. A separate replay changes the information set while keeping the model structure and estimation procedure fixed. The following pages distinguish historical releases from approximations based on publication delays.
+\newpage
+\titleline{The information set}
+\topic{Monthly inputs and assumed delays}
+The original replay uses the following release delays in days after month-end. Surveys are assumed available two days before month-end. Log changes are multiplied by 100. The model uses nominal goods imports and a volume index for exports.
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llr@{}}
+\toprule Indicator & Transformation & Days\\\midrule
+Industrial production & Monthly log change &40\\
+Retail volume excluding fuel & Monthly log change &58\\
+Goods export volume & Monthly log change &49\\
+Goods imports in euros & Monthly log change &45\\
+Unemployment rate & Monthly difference &35\\
+Overnight stays & Annual log change &60\\
+Electricity consumption & Annual log change &45\\
+ERGANI net employment flows & Annual difference &49\\
+New passenger car registrations & Annual log change &13\\
+Industrial confidence & Survey balance & $-2$\\
+Services confidence & Survey balance & $-2$\\
+Retail confidence & Survey balance & $-2$\\
+Consumer confidence & Survey balance & $-2$\\
+Construction confidence & Survey balance & $-2$\\\bottomrule
+\end{tabular*}
+\end{center}
+\topic{Reconstructing a forecast date}
+For each series, a vintage is the history as published at a particular date. A live database mixes revised older data, partly revised recent history and preliminary new observations. At each forecast date we seek the latest version then available for each period. We compute growth rates within that history. Unpublished observations stay missing.
+
+The frozen backtest masked the latest monthly series by release delays. Its GDP history used OECD editions, with a fallback to later GDP values on ten historical dates. The research replay removes that fallback. GDP must pass a 65-day release rule and be in the available OECD edition. We assume monthly OECD editions arrive on the 15th. This can delay observations relative to Greek publications.
+
+\topic{Limits of historical coverage}
+The OECD archive provides unemployment and close proxies for industrial production and retail. Its coverage differs from the original industrial and fuel-excluding retail definitions. The first OECD observation may follow the first national release. Where archives are incomplete, a lagged latest value can still include subsequent revisions. We identify those cases separately in the results.
+\newpage
+\titleline{Recursive evaluation}
+\topic{Eight forecasts for each quarter}
+We repeat the following schedule on the 15th of each month. At each date we rebuild the available history, transform the inputs, estimate the model, forecast GDP and save the prediction. Later revisions only change the outcome used for scoring or the inputs to a subsequent forecast.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule Stage & Relative months & Example for 2025Q1\\\midrule
+Forecast & $-3,-2,-1$ & October--December 2024\\
+Nowcast & $0,1,2$ & January--March 2025\\
+Backcast & $3,4$ & April--May 2025\\\bottomrule
+\end{tabular*}
+\end{center}
+\topic{Recursive bias correction}
+For each released target, first average its eight signed errors against the first OECD GDP estimate. The correction at date $d$ subtracts the mean of these quarterly errors over the last eight eligible targets from 2022 onwards. It starts once four targets are available. Both GDP publication checks must pass. With $\mathcal R_d$ denoting that set,
+\[
+\widehat g^{\,c}_{q|d}=\widehat g_{q|d}-
+\frac{1}{|\mathcal R_d|}\sum_{s\in\mathcal R_d}
+\frac{1}{8}\sum_{h=-3}^{4}(\widehat g_{s,h}-g^{\,first}_s).
+\]
+Using first releases for calibration allows timely updates. We can still judge the resulting forecasts against one-year GDP.
+
+\topic{Accuracy and uncertainty}
+For a chosen GDP vintage $v$, define $e_{qh}=\widehat g_{qh}-g_q^{v}$. Across $N$ individual forecasts, in percentage points,
+\[
+ \mathrm{RMSE}=\sqrt{\textstyle\sum e_{qh}^2/N},\quad
+ \mathrm{MAE}=\textstyle\sum |e_{qh}|/N,\quad
+ \mathrm{Bias}=\textstyle\sum e_{qh}/N.
+\]
+Positive bias means overprediction. RMSE penalises large errors. MAE measures the typical absolute miss. We also compare forecasts separately at each horizon.
+
+The first-release sample covers 2015--19 and 2022Q1--2026Q3 (39 quarters, 312 observations). The one-year comparison ends in 2025Q3 (35 quarters, 280 observations). We exclude 2020--21 from scoring. The eight predictions for a quarter share one outcome. Paired comparisons therefore resample whole quarters in blocks within each era. Historical model selection makes this a retrospective test, and prospective forecast logs remain essential.
+
+\newpage
+\titleline{What changes with historical releases?}
+\textbf{Keep DFM-14 frozen.} Using more historical releases changes the estimated accuracy very little over the full sample. The bias correction matters more in recent quarters. In the expanded replay, it reduces average overprediction from 0.249 points to a slight underprediction of 0.017 points in 2024Q1--2025Q3.
+
+\topic{GDP measured one year after first release}
+All entries are percentage points. The full sample contains 35 quarters. The recent sample contains only seven, so a few outcomes can move the results materially.
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule &\multicolumn{3}{c}{Full sample}&\multicolumn{2}{c}{Recent}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-6}
+Model & RMSE & MAE & Bias & RMSE & Bias\\\midrule
+Frozen DFM-14 & .694 & .526 & $-.005$ & .340 & $+.216$\\
+Frozen, corrected & .694 & .510 & $-.036$ & .260 & $+.025$\\
+Expanded replay & .700 & .533 & $+.030$ & .362 & $+.249$\\
+Expanded, corrected & .695 & .509 & $-.020$ & .269 & $-.017$\\\bottomrule
+\end{tabular*}
+\end{center}
+The corrected replay's RMSE exceeds the corrected benchmark by 0.0018 points. A 95\% interval from 5,000 paired, four-quarter circular block resamples runs from $-0.011$ to $+0.013$. It has lower mean squared error in 18 of 35 quarters. There is no clear winner.
+
+Over the longer 2022Q1--2025Q3 window, the correction reduces the replay's RMSE from 0.505 to 0.491 and bias from $+0.202$ to $+0.085$. The recent near-zero bias does not establish that the upward bias has disappeared.
+
+\topic{Does the choice of GDP estimate matter?}
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule &\multicolumn{2}{c}{Frozen RMSE}&\multicolumn{2}{c}{Replay RMSE}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+GDP outcome (39 quarters)& Raw & Corrected & Raw & Corrected\\\midrule
+First OECD observation & .607 & .607 & .619 & .613\\
+December 2026 estimate & .796 & .795 & .804 & .797\\\bottomrule
+\end{tabular*}
+\end{center}
+The latest GDP history is harder to predict on the same 39 quarters. Both estimates give a small advantage to the frozen benchmarks. Comparing these rows with the one-year results also changes the sample.
+
+\topic{Forecasts on 18 December 2026}
+The frozen model gives 0.74\% for 2026Q4 and 0.62\% for 2027Q1, or 0.53\% and 0.41\% after correction. The expanded replay gives 0.75\% and 0.63\%, or 0.51\% and 0.38\% after correction. These quarters have no observed outcome yet.
+\newpage
+\titleline{How much history could we recover?}
+\textbf{The replay remains partly reconstructed.} Eleven indicators have at least some historical release evidence, including two OECD substitutes. Three series still use the latest data throughout, with publication delays. A vintage can change both the newest observation and the older observations used to estimate the factors.
+
+\topic{New archive of 3,657 published values}
+\textbf{\href{https://www.statistics.gr/en/statistics/-/publication/SME24/2024-M06}{ELSTAT passenger cars}.} We used 155 monthly reports from January 2014 through November 2026, including two prior years of comparisons. We recovered 58 missing new-car entries from PDFs and checked them against total and used registrations. Reports enter on their printed dates.
+
+\textbf{ERGANI employment flows.} We used 149 monthly reports from May 2013, taking the current and prior-year net flows from Table I. We assume publication 49 days after month-end. Earlier observations retain the original lagged history.
+
+\textbf{\href{https://www.statistics.gr/en/statistics/-/publication/STO12/2024-M10}{ELSTAT overnight stays}.} We used 37 monthly releases for October 2023 through October 2026 and their year-earlier comparisons. We used printed publication dates. Older growth rates still rely on the lagged latest history.
+
+\textbf{\href{https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/download-business-and-consumer-survey-data/press-releases_en}{European Commission confidence surveys}.} Each of 47 statistical annexes provides 12 months of observations for five balances. We used printed dates for 28 annexes and assumed month-end for 19. Missing bulletins leave gaps. We use the last published value available in the archive for each month, falling back to lagged latest data where no such value exists.
+
+\topic{What remains uncertain}
+Exact monthly vintages of export volume, seasonally adjusted goods imports and electricity consumption remain unavailable in this archive. We prioritise those three series, then missing survey bulletins, earlier tourism history and verified ERGANI dates. Saving every future input file on receipt will make later evaluations more reliable.
+
+\topic{Sensitivity to missing observations}
+Removing all monthly observations without archive support leaves 3--11 eligible indicators. Corrected one-year RMSE is 0.690 overall but 0.599 from 2022, against 0.491 for the expanded corrected replay. This changes the model's information set substantially. In 33 of 128 fits the reduced model reached 200 iterations, versus one expanded fit. Excluding that expanded date leaves corrected RMSE at 0.686 versus 0.684 for the frozen corrected benchmark on matching dates. The reduced model is a diagnostic only.
+\end{document}
