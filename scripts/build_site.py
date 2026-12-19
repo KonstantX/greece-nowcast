@@ -472,27 +472,13 @@ def build_nowcast(cal: list[dict], data: dict[str, pd.Series], today: date) -> d
         q -= 1
     quarters.reverse()
 
-    # accuracy of the bias-corrected nowcast at the headline's horizon, against the first release
-    errs = []
-    sub = hist[(hist["horizon"] == int(head["horizon"]))]
-    for t, g in sub.groupby("target"):
-        tq = pd.Period(t, "Q")
-        if tq.year < 2022 or tq >= hq:
-            continue
-        fr = first_release(tq)[0]
-        g = g[g["as_of"] < released_on(tq)].sort_values(["as_of", "live"])
-        if fr is not None and len(g):
-            errs.append(float(g.iloc[-1]["qoq"]) - fr)
-    rmse = round(math.sqrt(sum(e * e for e in errs) / len(errs)), 3) if len(errs) >= 4 else None
-
     return dict(
         model="DFM-14, bias-corrected",
         as_of=head["as_of"],
         target=dict(q=period_key(hq), label=period_label(hq), qoq=round(float(head["adj_qoq"]), 3),
                     yoy=round(float(head["adj_yoy"]), 3), raw_qoq=round(float(head["raw_qoq"]), 3),
                     bias_adj=round(float(head["bias_adj"]), 3), horizon=int(head["horizon"]),
-                    release=released_on(hq), release_scheduled=period_key(hq) in rel_dates,
-                    rmse=rmse, rmse_n=len(errs)),
+                    release=released_on(hq), release_scheduled=period_key(hq) in rel_dates),
         next=None if nxt is None else dict(q=period_key(nxt["q"]), label=period_label(nxt["q"]),
                                            qoq=round(float(nxt["adj_qoq"]), 3), yoy=round(float(nxt["adj_yoy"]), 3)),
         quarters=quarters,

@@ -257,7 +257,6 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .mk-nc { border: 2.5px solid var(--series-1); background: var(--surface-1); }
 .mk-fr { border: 2px dashed var(--series-2); width: 14px; height: 14px; }
 .mk-rv { background: var(--text-primary); width: 8px; height: 8px; margin: 0 2px; }
-.mk-band { background: var(--brand-soft); border-radius: 3px; width: 12px; height: 14px; border: 1px solid var(--border); }
 .nc-chart { height: 340px; margin-top: 8px; }
 .nc-chart-card .table-view { max-height: none; }
 @media (max-width: 640px) {

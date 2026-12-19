@@ -286,7 +286,6 @@
     const stats = [
       nc.next ? [`${esc(nc.next.label)} forecast`, `${pct(nc.next.qoq)} <span class="vs">q/q</span>`] : null,
       last ? [`${esc(last.label)} first release`, `${pct(last.first)} <span class="vs">q/q</span>`] : null,
-      t.rmse != null ? ["Typical error", `±${nf(2).format(t.rmse)} pp`] : null,
       ["Updated", fmtDate(nc.as_of)],
     ].filter(Boolean);
     return `<article class="card nc-hero">
@@ -309,7 +308,6 @@
         <span><i class="mk mk-nc"></i>Nowcast</span>
         <span><i class="mk mk-fr"></i>First release</span>
         <span><i class="mk mk-rv"></i>Revised (+12 months)</span>
-        ${t.rmse != null ? `<span><i class="mk mk-band"></i>±1 typical error</span>` : ""}
       </div>
       <div class="chart nc-chart" role="img" aria-label="Nowcast, first release and revised real GDP growth by quarter"></div>
       <div class="card-actions"><button type="button" data-act="table">Show data</button><button type="button" data-act="csv">Download CSV</button></div>
@@ -325,13 +323,11 @@
 
   function nowcastOption(nc) {
     const text2 = css("--text-secondary"), text3 = css("--text-tertiary"), grid = css("--grid"), surface = css("--surface-1");
-    const cNc = css("--series-1"), cFr = css("--series-2"), cRv = css("--text-primary"), cBand = css("--brand-soft");
+    const cNc = css("--series-1"), cFr = css("--series-2"), cRv = css("--text-primary");
     const rows = ncRows(nc);
     const keys = rows.map((r) => r.q);
     const lastIdx = rows.length - 1;
-    const rmse = nc.target.rmse;
     const vals = rows.flatMap((r) => [r.nowcast, r.first, r.revised]).filter((v) => v != null);
-    if (rmse != null) vals.push(nc.target.qoq + rmse, nc.target.qoq - rmse);
     const lo = Math.min(0, ...vals), hi = Math.max(...vals);
     const pad = (hi - lo) * 0.12;
     const span = (r) => {
@@ -342,13 +338,6 @@
       type: "custom", name: "range", silent: true, z: 1, tooltip: { show: false },
       renderItem: (params, api) => {
         const r = rows[params.dataIndex], s = span(r);
-        if (r.open && rmse != null) {
-          const x = api.coord([params.dataIndex, 0])[0];
-          const y1 = api.coord([params.dataIndex, r.nowcast + rmse])[1], y2 = api.coord([params.dataIndex, r.nowcast - rmse])[1];
-          return { type: "group", children: [
-            { type: "rect", shape: { x: x - 14, y: y1, width: 28, height: y2 - y1, r: 5 }, style: { fill: cBand } },
-          ] };
-        }
         if (!s) return null;
         const x = api.coord([params.dataIndex, 0])[0];
         const a = api.coord([params.dataIndex, s[0]])[1], b = api.coord([params.dataIndex, s[1]])[1];
@@ -373,7 +362,6 @@
           const mk = (cls) => `<i class="mk ${cls}" style="margin-right:6px"></i>`;
           let h = `<div style="color:${text2};margin-bottom:4px">${esc(r.label)}${r.open ? " · open" : ""}</div>`;
           h += line("Nowcast", r.nowcast, mk("mk-nc")) + line("First release", r.first, mk("mk-fr")) + line("Revised (+12m)", r.revised, mk("mk-rv"));
-          if (r.open && rmse != null) h += `<div style="color:${text3};margin-top:4px">Range ${pct(r.nowcast - rmse)} to ${pct(r.nowcast + rmse)}</div>`;
           if (!r.open && r.nowcast != null && r.first != null)
             h += `<div style="color:${text3};margin-top:4px">Error vs first release ${pp(r.nowcast - r.first)} pp</div>`;
           return h;
