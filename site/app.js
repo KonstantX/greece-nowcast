@@ -2,7 +2,7 @@
 (function () {
   "use strict";
 
-  const state = { page: null, range: 5, when: "upcoming", filter: "tracked", q: "", data: null, cal: null, meta: null, charts: [] };
+  const state = { nc: null, ncChart: null, page: null, range: 5, when: "upcoming", filter: "tracked", q: "", data: null, cal: null, meta: null, charts: [] };
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
   const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
@@ -56,16 +56,18 @@
       document.documentElement.dataset.theme = next;
       localStorage.setItem("theme", next);
       renderIndicators();
+      renderNowcast();
     });
     matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => {
-      if (!document.documentElement.dataset.theme) renderIndicators();
+      if (!document.documentElement.dataset.theme) { renderIndicators(); renderNowcast(); }
     });
   }
 
   // ---------- tabs ----------
   function route() {
-    const [tab, sub] = (location.hash || "#economy/headline").slice(1).split("/");
+    const [tab, sub] = (location.hash || "#nowcast").slice(1).split("/");
     if (tab === "calendar") return { tab: "calendar" };
+    if (tab !== "economy") return { tab: "nowcast" };
     const pages = state.data ? state.data.pages.map((p) => p.id) : ["headline"];
     return { tab: "economy", page: pages.includes(sub) ? sub : pages[0] };
   }
@@ -79,6 +81,7 @@
       if (state.page !== r.page) { state.page = r.page; renderIndicators(); }
       else state.charts.forEach((c) => c.resize());
     }
+    if (r.tab === "nowcast" && state.ncChart) state.ncChart.resize();
   }
 
   // ---------- indicators ----------
@@ -269,6 +272,171 @@
     });
   }
 
+
+  // ---------- nowcast ----------
+  const pct = (v, d = 2) => (v == null ? "–" : (v > 0 ? "+" : v < 0 ? "−" : "") + nf(d).format(Math.abs(v)) + "%");
+  const pp = (v, d = 2) => (v == null ? "–" : (v > 0 ? "+" : v < 0 ? "−" : "±") + nf(d).format(Math.abs(v)));
+  const qLabel = (k) => periodLabel(k);
+
+  function nowcastHtml(nc) {
+    const t = nc.target, today = athensToday();
+    const days = daysBetween(today, t.release);
+    const when = days > 1 ? `in ${days} days` : days === 1 ? "tomorrow" : days === 0 ? "today" : "";
+    const last = nc.quarters[nc.quarters.length - 1];
+    const stats = [
+      nc.next ? [`${esc(nc.next.label)} forecast`, `${pct(nc.next.qoq)} <span class="vs">q/q</span>`] : null,
+      last ? [`${esc(last.label)} first release`, `${pct(last.first)} <span class="vs">q/q</span>`] : null,
+      ["Updated", fmtDate(nc.as_of)],
+    ].filter(Boolean);
+    return `<article class="card nc-hero">
+      <div class="nc-main">
+        <div class="nc-kicker">Real GDP growth · ${esc(t.label)}</div>
+        <div class="nc-figure"><span class="nc-value">${pct(t.qoq)}</span><span class="nc-unit">q/q</span></div>
+        <div class="nc-sub"><span>${pct(t.yoy, 1)} y/y</span><span class="dot" aria-hidden="true">·</span><span>${esc(nc.model)}</span></div>
+      </div>
+      <div class="nc-release">
+        <div class="nc-rel-k">First release</div>
+        <div class="nc-rel-v">${t.release_scheduled ? "" : "≈ "}${fmtDate(t.release)}</div>
+        ${when ? `<span class="rel">${when}</span>` : ""}
+        <div class="nc-rel-src">ELSTAT quarterly national accounts</div>
+      </div>
+      <dl class="nc-stats">${stats.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>
+    </article>
+    <article class="card nc-chart-card">
+      <div class="card-head"><h3 class="card-title">Nowcast and outturn, real GDP q/q</h3><span class="card-period">Last ${nc.quarters.length} quarters</span></div>
+      <div class="nc-legend">
+        <span><i class="mk mk-nc"></i>Nowcast</span>
+        <span><i class="mk mk-fr"></i>First release</span>
+        <span><i class="mk mk-rv"></i>Revised (+12 months)</span>
+      </div>
+      <div class="chart nc-chart" role="img" aria-label="Nowcast, first release and revised real GDP growth by quarter"></div>
+      <div class="card-actions"><button type="button" data-act="table">Show data</button><button type="button" data-act="csv">Download CSV</button></div>
+      <div class="table-view" hidden></div>
+    </article>`;
+  }
+
+  function ncRows(nc) {
+    const rows = nc.quarters.map((q) => ({ ...q }));
+    rows.push({ q: nc.target.q, label: nc.target.label, nowcast: nc.target.qoq, first: null, revised: null, open: true });
+    return rows;
+  }
+
+  function nowcastOption(nc) {
+    const text2 = css("--text-secondary"), text3 = css("--text-tertiary"), grid = css("--grid"), surface = css("--surface-1");
+    const cNc = css("--series-1"), cFr = css("--series-2"), cRv = css("--text-primary");
+    const rows = ncRows(nc);
+    const keys = rows.map((r) => r.q);
+    const lastIdx = rows.length - 1;
+    const vals = rows.flatMap((r) => [r.nowcast, r.first, r.revised]).filter((v) => v != null);
+    const lo = Math.min(0, ...vals), hi = Math.max(...vals);
+    const pad = (hi - lo) * 0.12;
+    const span = (r) => {
+      const v = [r.nowcast, r.first, r.revised].filter((x) => x != null);
+      return v.length > 1 ? [Math.min(...v), Math.max(...v)] : null;
+    };
+    const connector = {
+      type: "custom", name: "range", silent: true, z: 1, tooltip: { show: false },
+      renderItem: (params, api) => {
+        const r = rows[params.dataIndex], s = span(r);
+        if (!s) return null;
+        const x = api.coord([params.dataIndex, 0])[0];
+        const a = api.coord([params.dataIndex, s[0]])[1], b = api.coord([params.dataIndex, s[1]])[1];
+        return { type: "line", shape: { x1: x, y1: a, x2: x, y2: b }, style: { stroke: text3, lineWidth: 1, opacity: 0.55 } };
+      },
+      data: rows.map((_, i) => i),
+    };
+    const sc = (name, field, size, item, z, extra = {}) => ({
+      type: "scatter", name, z, symbol: "circle", symbolSize: size,
+      data: rows.map((r) => r[field] ?? null), itemStyle: item, emphasis: { scale: 1.15 }, ...extra,
+    });
+    return {
+      animation: false,
+      grid: { left: 8, right: 22, top: 28, bottom: 6, containLabel: true },
+      tooltip: {
+        trigger: "axis", confine: true, backgroundColor: surface, borderColor: css("--border"),
+        textStyle: { color: css("--text-primary"), fontSize: 12 },
+        axisPointer: { type: "shadow", shadowStyle: { color: grid, opacity: 0.35 } },
+        formatter: (ps) => {
+          const r = rows[ps[0].dataIndex];
+          const line = (lab, v, mk) => v == null ? "" : `<div style="display:flex;justify-content:space-between;gap:16px"><span>${mk}${lab}</span><b>${pct(v)}</b></div>`;
+          const mk = (cls) => `<i class="mk ${cls}" style="margin-right:6px"></i>`;
+          let h = `<div style="color:${text2};margin-bottom:4px">${esc(r.label)}${r.open ? " · open" : ""}</div>`;
+          h += line("Nowcast", r.nowcast, mk("mk-nc")) + line("First release", r.first, mk("mk-fr")) + line("Revised (+12m)", r.revised, mk("mk-rv"));
+          if (!r.open && r.nowcast != null && r.first != null)
+            h += `<div style="color:${text3};margin-top:4px">Error vs first release ${pp(r.nowcast - r.first)} pp</div>`;
+          return h;
+        },
+      },
+      xAxis: {
+        type: "category", data: keys, boundaryGap: true,
+        axisLine: { lineStyle: { color: grid } }, axisTick: { show: false },
+        axisLabel: {
+          color: text3, fontSize: 11, interval: 0,
+          formatter: (v, i) => {
+            const [y, q] = v.split("-");
+            return i === lastIdx ? `{cur|${q}}\n{cur|${y}}` : `${q}\n${y}`;
+          },
+          lineHeight: 14,
+          rich: { cur: { color: css("--brand"), fontWeight: 700, fontSize: 11 } },
+        },
+      },
+      yAxis: {
+        type: "value", min: Math.floor((lo - pad) * 2) / 2, max: Math.ceil((hi + pad) * 2) / 2, interval: 0.5,
+        axisLabel: { color: text3, fontSize: 11, formatter: (v) => `${nf(1).format(v)}%` },
+        splitLine: { lineStyle: { color: grid } },
+      },
+      series: [
+        connector,
+        sc("First release", "first", 17, { color: "transparent", borderColor: cFr, borderWidth: 2, borderType: [3, 2.5] }, 3),
+        sc("Nowcast", "nowcast", 11, { color: surface, borderColor: cNc, borderWidth: 2.5 }, 4, {
+          label: { show: true, position: "top", distance: 8, color: cNc, fontWeight: 700, fontSize: 12,
+            formatter: (p) => (p.dataIndex === lastIdx ? pct(p.value) : "") },
+          markLine: { silent: true, symbol: "none", label: { show: false }, lineStyle: { color: css("--ref"), width: 1, type: "solid" }, data: [{ yAxis: 0 }] },
+        }),
+        sc("Revised", "revised", 7, { color: cRv }, 5),
+      ],
+    };
+  }
+
+  function ncTableHtml(nc) {
+    const rows = ncRows(nc).reverse();
+    return `<table><thead><tr><th>Quarter</th><th>Nowcast</th><th>First release</th><th>Revised (+12m)</th><th>Latest</th><th>Error vs first (pp)</th></tr></thead><tbody>` +
+      rows.map((r) => `<tr><td>${esc(r.label)}</td><td>${pct(r.nowcast)}</td><td>${pct(r.first)}</td><td>${pct(r.revised)}</td><td>${pct(r.latest)}</td>` +
+        `<td>${r.nowcast != null && r.first != null ? pp(r.nowcast - r.first) : "–"}</td></tr>`).join("") + `</tbody></table>`;
+  }
+
+  function ncCsv(nc) {
+    const rows = ncRows(nc);
+    const f = (v) => (v == null ? "" : v);
+    const lines = ["quarter,nowcast_qoq,nowcast_date,first_release_qoq,revised_12m_qoq,latest_qoq",
+      ...rows.map((r) => [r.q, f(r.nowcast), r.open ? nc.as_of : f(r.nowcast_date), f(r.first), f(r.revised), f(r.latest)].join(","))];
+    const blob = new Blob([lines.join("\n") + "\n"], { type: "text/csv" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "greece_gdp_nowcast.csv";
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  }
+
+  function renderNowcast() {
+    const nc = state.nc;
+    if (state.ncChart) { state.ncChart.dispose(); state.ncChart = null; }
+    if (!nc) return;
+    const root = $("#nowcast");
+    root.innerHTML = nowcastHtml(nc);
+    if (window.echarts) {
+      state.ncChart = echarts.init($(".nc-chart", root), null, { renderer: "svg" });
+      state.ncChart.setOption(nowcastOption(nc));
+    }
+    $('[data-act="table"]', root).addEventListener("click", (e) => {
+      const tv = $(".table-view", root);
+      if (tv.hidden && !tv.innerHTML) tv.innerHTML = ncTableHtml(nc);
+      tv.hidden = !tv.hidden;
+      e.target.textContent = tv.hidden ? "Show data" : "Hide data";
+    });
+    $('[data-act="csv"]', root).addEventListener("click", () => ncCsv(nc));
+  }
+
   // ---------- calendar ----------
   function renderCalendar() {
     if (!state.cal) return;
@@ -321,24 +489,29 @@
     }));
     $("#cal-search").addEventListener("input", (e) => { state.q = e.target.value; renderCalendar(); });
     let t;
-    window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => state.charts.forEach((c) => c.resize()), 120); });
+    window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => { state.charts.forEach((c) => c.resize()); if (state.ncChart) state.ncChart.resize(); }, 120); });
   }
 
   async function load() {
     const get = (f) => fetch(`data/${f}`, { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(f); return r.json(); });
     $("#indicators").innerHTML = `<p class="loading">Loading data…</p>`;
+    $("#nowcast").innerHTML = `<p class="loading">Loading data…</p>`;
     try {
-      [state.data, state.cal, state.meta] = await Promise.all([get("indicators.json"), get("calendar.json"), get("meta.json")]);
+      [state.data, state.cal, state.meta, state.nc] = await Promise.all([get("indicators.json"), get("calendar.json"), get("meta.json"),
+        get("nowcast.json").catch(() => null)]);
     } catch (e) {
-      $("#indicators").innerHTML = `<p class="empty">Could not load the data (${esc(e.message)}).</p>`;
+      $("#indicators").innerHTML = $("#nowcast").innerHTML = `<p class="empty">Could not load the data (${esc(e.message)}).</p>`;
       return;
     }
+
     const built = state.meta.built.replace("T", " ").replace("Z", " UTC");
     $("#meta").textContent = `Updated ${built}. Data vintage ${state.meta.vintage || "–"}.`;
     $("#subtabs").innerHTML = state.data.pages.map((p) =>
       `<a href="#economy/${esc(p.id)}" data-page="${esc(p.id)}">${esc(p.title)}</a>`).join("");
     renderCalendar();
     showTab();
+    if (state.nc) renderNowcast();
+    else $("#nowcast").innerHTML = `<p class="empty">Nowcast not available.</p>`;
   }
 
   window.addEventListener("hashchange", showTab);

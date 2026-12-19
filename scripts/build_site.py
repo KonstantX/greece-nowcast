@@ -8,6 +8,8 @@ site data files:
 
     data/indicators.json   headline indicators: latest value, change, release dates, history
     data/calendar.json     release calendar with the datasets each release feeds
+    data/nowcast.json      GDP nowcast: current headline, next GDP release, recent quarters
+                           (nowcast before the first release, first release, estimate a year later)
     data/meta.json         build time, data vintage, sources
 
 To add a headline indicator, add an entry to INDICATORS below. A series whose row in
@@ -30,6 +32,11 @@ PROCESSED = ROOT / "data" / "processed"
 CALENDAR = ROOT / "calendar" / "releases.csv"
 ERGANI_INDEX = ROOT / "data" / "raw" / "ergani" / "reports.csv"
 SITE_SRC = ROOT / "site"
+LIVE = ROOT / "results" / "live" / "dfm14"
+REPLAY = ROOT / "results" / "dfm14_vintages" / "forecasts.csv"
+GDP_FIRST = PROCESSED / "oecd_gdp_first_release.csv"
+NOWCAST_QUARTERS = 8          # released quarters shown in the nowcast chart
+GDP_LAG_DAYS = 65             # fallback release lag when a quarter is not in the calendar
 
 HISTORY_START = "2010"   # first year kept for charts
 
@@ -376,6 +383,108 @@ def build_calendar(cal: list[dict], indicators: list[dict]) -> dict:
                                   note=erg.get("next", {}).get("note", ""), last=erg.get("last"))])
 
 
+# --- GDP nowcast ------------------------------------------------------------------------
+QNA_CFG = dict(dataset="namq_10_gdp", match="quarterly national accounts")
+
+
+def gdp_release_dates(cal: list[dict]) -> dict[str, str]:
+    """Quarter key ('2026-Q4') -> date of the first quarterly national accounts release."""
+    out: dict[str, str] = {}
+    for r in cal:
+        k = ref_key(r["reference_period"])
+        if feeds(r, QNA_CFG) and k and "Q" in k and k not in out:
+            out[k] = r["date"]
+    return out
+
+
+def build_nowcast(cal: list[dict], data: dict[str, pd.Series], today: date) -> dict | None:
+    """Headline: the earliest target quarter in the live log's latest run (bias-corrected DFM-14).
+    History: for each of the last NOWCAST_QUARTERS released quarters, the last bias-corrected
+    nowcast made before its first release (live log, else the historical replay), the first
+    release (OECD real-time editions, else ELSTAT via Eurostat) and the estimate one year after
+    the first release where it exists."""
+    latest_p, log_p = LIVE / "latest.csv", LIVE / "log.csv"
+    if not latest_p.exists():
+        print("skip nowcast: no live log")
+        return None
+    latest = pd.read_csv(latest_p, dtype={"target": str})
+    rel_dates = gdp_release_dates(cal)
+
+    def key(q: str) -> str:
+        return q.replace("Q", "-Q")
+
+    def released_on(q: pd.Period) -> str:
+        return rel_dates.get(period_key(q)) or (q.end_time.normalize() + pd.Timedelta(days=GDP_LAG_DAYS)).date().isoformat()
+
+    first = pd.read_csv(GDP_FIRST, dtype={"period": str}).set_index("period") if GDP_FIRST.exists() else pd.DataFrame()
+    gdp = data.get("gdp")
+    gdp_qoq = ((gdp / gdp.shift(1) - 1) * 100).dropna() if gdp is not None else pd.Series(dtype=float)
+
+    def first_release(q: pd.Period):
+        k = period_key(q)
+        if k in first.index and pd.notna(first.at[k, "growth_first"]):
+            row = first.loc[k]
+            rev = row["growth_after_12m"] if pd.notna(row["growth_after_12m"]) else None
+            return float(row["growth_first"]), (float(rev) if rev is not None else None), float(row["growth_latest"])
+        if released_on(q) <= today.isoformat() and q in gdp_qoq.index:
+            v = float(gdp_qoq[q])
+            return v, None, v
+        return None, None, None
+
+    # every bias-corrected nowcast on record: replay first, live log on top
+    hist = []
+    if REPLAY.exists():
+        r = pd.read_csv(REPLAY, dtype={"target": str})
+        hist.append(r[["as_of", "target", "horizon", "confirmed"]].rename(columns={"confirmed": "qoq"}))
+    if log_p.exists():
+        lg = pd.read_csv(log_p, dtype={"target": str})
+        hist.append(lg[["as_of", "target", "horizon", "adj_qoq"]].rename(columns={"adj_qoq": "qoq"}).assign(live=True))
+    hist = pd.concat(hist, ignore_index=True)
+    hist["live"] = hist.get("live", False)
+    hist["live"] = hist["live"].fillna(False).astype(bool)
+
+    # headline: earliest target not yet released
+    latest["q"] = latest["target"].map(lambda t: pd.Period(t, "Q"))
+    open_ = latest[latest["q"].map(lambda q: first_release(q)[0] is None)].sort_values("q")
+    if open_.empty:
+        print("skip nowcast: no open target")
+        return None
+    head = open_.iloc[0]
+    hq = head["q"]
+    nxt = open_.iloc[1] if len(open_) > 1 else None
+
+    # released quarters, newest last
+    quarters = []
+    q = hq - 1
+    while len(quarters) < NOWCAST_QUARTERS and q.year >= 2015:
+        fr, rev, lat = first_release(q)
+        if fr is not None:
+            rd = released_on(q)
+            h = hist[(hist["target"] == str(q)) & (hist["as_of"] < rd)]
+            h = h.sort_values(["as_of", "live"])
+            nc = h.iloc[-1] if len(h) else None
+            quarters.append(dict(q=period_key(q), label=period_label(q), released=rd,
+                                 nowcast=None if nc is None else round(float(nc["qoq"]), 3),
+                                 nowcast_date=None if nc is None else nc["as_of"],
+                                 nowcast_live=bool(nc["live"]) if nc is not None else False,
+                                 first=round(fr, 3), revised=None if rev is None else round(rev, 3),
+                                 latest=round(lat, 3)))
+        q -= 1
+    quarters.reverse()
+
+    return dict(
+        model="DFM-14, bias-corrected",
+        as_of=head["as_of"],
+        target=dict(q=period_key(hq), label=period_label(hq), qoq=round(float(head["adj_qoq"]), 3),
+                    yoy=round(float(head["adj_yoy"]), 3), raw_qoq=round(float(head["raw_qoq"]), 3),
+                    bias_adj=round(float(head["bias_adj"]), 3), horizon=int(head["horizon"]),
+                    release=released_on(hq), release_scheduled=period_key(hq) in rel_dates),
+        next=None if nxt is None else dict(q=period_key(nxt["q"]), label=period_label(nxt["q"]),
+                                           qoq=round(float(nxt["adj_qoq"]), 3), yoy=round(float(nxt["adj_yoy"]), 3)),
+        quarters=quarters,
+    )
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(ROOT / "_site"))
@@ -405,6 +514,9 @@ def main():
 
     dump("indicators.json", dict(pages=PAGES, indicators=inds))
     dump("calendar.json", build_calendar(cal, inds))
+    nowcast = build_nowcast(cal, data, today)
+    if nowcast:
+        dump("nowcast.json", nowcast)
     dump("meta.json", dict(built=datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
                            today=today.isoformat(), vintage=vintage))
     (out / ".nojekyll").write_text("")
