@@ -12,6 +12,8 @@ on:
       - "data/processed/**"
       - "data/raw/ergani/reports.csv"
       - "calendar/**"
+      - "results/live/dfm14/latest.csv"
+      - "results/dfm14_vintages/forecasts.csv"
       - ".github/workflows/site.yml"
   workflow_run:
     workflows: ["Update data", "Update release calendar"]

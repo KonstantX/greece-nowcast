@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Greece Economy Monitor</title>
-  <meta name="description" content="Greek economy: headline indicators, labour market and release calendar.">
+  <meta name="description" content="Greek real GDP nowcast, headline indicators, labour market and release calendar.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d5eaf'/%3E%3Cpath d='M7 21l6-6 4 4 8-9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js" defer></script>
@@ -13,13 +13,14 @@
 <body>
   <header class="top">
     <div class="wrap top-inner">
-      <a class="brand" href="#economy/headline">
+      <a class="brand" href="#nowcast">
         <span class="logo" aria-hidden="true">
           <svg viewBox="0 0 32 32"><rect width="32" height="32" rx="7"/><path d="M7 21l6-6 4 4 8-9"/></svg>
         </span>
         <span class="brand-name">Greece Economy Monitor</span>
       </a>
       <nav class="tabs" role="tablist" aria-label="Sections">
+        <a role="tab" href="#nowcast" data-tab="nowcast">Nowcasting</a>
         <a role="tab" href="#economy/headline" data-tab="economy">Greek Economy</a>
         <a role="tab" href="#calendar" data-tab="calendar">Release calendar</a>
       </nav>
@@ -30,6 +31,11 @@
   </header>
 
   <main class="wrap">
+    <section id="tab-nowcast" class="tab" hidden>
+      <div class="subbar"><h1 class="page-title">GDP nowcast</h1></div>
+      <div id="nowcast"></div>
+    </section>
+
     <section id="tab-economy" class="tab" hidden>
       <div class="subbar">
         <nav class="subtabs" id="subtabs" aria-label="Greek Economy"></nav>
