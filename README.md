@@ -7,6 +7,15 @@ and builds tidy panels for the model. First nowcast models and their pseudo-real
 
 **Website: https://konstantx.github.io/greece-nowcast/** (headline indicators and release calendar).
 
+## DFM-14 historical release study
+
+The [December 2026 report](docs/dfm14_report/main.pdf) compares the frozen benchmark
+with a replay using 3,657 additional historical observations. Against GDP measured a year
+after first release, corrected RMSE was 0.694 percentage points for the benchmark and
+0.695 for the replay. Some indicators still rely on publication lags.
+See the [archive and its limitations](data/processed/vintages/) and
+[results and reproduction instructions](results/dfm14_vintages/).
+
 ## What is collected
 
 | Source | What | How often |
