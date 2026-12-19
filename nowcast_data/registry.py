@@ -76,6 +76,21 @@ def other_rows() -> list[dict]:
         description="Private-sector hires, exits, net balance, hires by contract type",
         available="yes", publishable="yes", lag_days=45,
         release="no fixed date; reports page checked Mondays and Thursdays", access="PDF/Word reports")
+    # Unemployment research candidates (docs/unemployment.md)
+    add(id="dypa_registered", source="DYPA (public employment service) monthly registered unemployed",
+        block="labour", freq="M", description="Registered unemployed and benefit recipients",
+        available="planned", publishable="yes", lag_days=25,
+        release="DYPA monthly statistics, around the 20th of the following month",
+        access="dypa.gov.gr (not reachable from the cloud environment; fetch from a PC)",
+        notes="Candidate predictor for the unemployment rate")
+    add(id="lfs_quarterly", source="Eurostat lfsq_urgan / ELSTAT quarterly LFS", block="labour",
+        freq="Q", description="Quarterly LFS unemployment rate (NSA), larger sample than monthly",
+        available="planned", publishable="yes", lag_days=75, release=ELSTAT_REL,
+        access="Eurostat API", notes="Alternative or benchmark target for the unemployment work")
+    add(id="jvs", source="Eurostat jvs_q_nace2", block="labour", freq="Q",
+        description="Job vacancy rate and vacancies", available="planned", publishable="yes",
+        lag_days=75, release="Eurostat, about 75 days after the quarter", access="Eurostat API",
+        notes="Candidate predictor for the unemployment rate")
     # ECB (Bank of Greece data)
     for sid, (ds, key, desc, _) in ecb.SERIES.items():
         block = ("payments" if ds in ("PCP", "PAY", "PMC") else "financial" if ds == "IRS"
