@@ -71,21 +71,31 @@ difference from DFM-14 is significant at 10%. Full tables, bias and horizons are
 
 ## Live record
 
-`scripts/live_dfm14.py` runs in the *Update data* workflow after each data commit. Whenever
-DFM-14's inputs change, it appends the following to `results/live/dfm14/`:
+`scripts/live_dfm14.py` runs in the *Update data* workflow after each data commit. It writes
+to `results/live/dfm14/`:
 
-* `log.csv`: the date, the data commit, a hash of the exact model inputs, the last observation
-  of each series and of GDP, and the raw and bias-adjusted q/q and y/y for each target.
-* `news.csv`: the change since the previous run, split into parameter re-estimation, revisions to
-  data already seen, and the news in each new observation (expected value, observed value,
-  impact in GDP pp). These parts add up exactly to the change in the raw forecast.
-* `inputs/DATE.csv.gz`: the inputs themselves, so any run can be re-created or compared.
+* `latest.csv`: the current nowcast for each target, bias-corrected q/q and y/y first (the
+  headline), then the correction and the raw forecast.
+* `log.csv`: one row per run and target whenever DFM-14's inputs change: the date, the data
+  commit, a hash of the exact model inputs, the last observation of each series and of GDP, the
+  bias-corrected and raw q/q and y/y.
+* `news.csv`: the change in the raw forecast since the previous run, split into parameter
+  re-estimation, revisions to data already seen, and the news in each new observation (expected
+  value, observed value, impact in GDP pp). These parts add up exactly.
+* `inputs/DATE.csv.gz`: the transformed model inputs, so any run can be re-created or compared.
+* `releases.csv`: every input value as received, on every run: series, date first seen,
+  period, level (GDP in levels). A row is added only when a value is new or revised, so the
+  file is a real-time archive of all fourteen indicators and GDP, in the same layout as
+  `data/processed/vintages/releases.csv`. Rows from the first run are marked `seeded` (history
+  as it stood then, not release dates).
 
-The headline is the raw forecast. The bias-adjusted figure subtracts the mean error of the last
-eight post-2021 released quarters. It is logged so that both can be scored.
+The headline is the bias-corrected forecast (decided 19 December 2026): the raw forecast minus
+the mean first-release error of the last eight released quarters from 2022 onwards
+(`dfm14.bias_adjustment`, at least four quarters). The raw forecast is kept next to it so both
+can be scored.
 
-First entry, 18 December 2026: **2026Q4 +0.74% q/q (+2.24% y/y)**, bias-adjusted +0.53%
-(+2.04% y/y). 2027Q1: +0.62% q/q, bias-adjusted +0.41%.
+First entry, 18 December 2026: **2026Q4 +0.53% q/q (+2.04% y/y)** bias-corrected, raw +0.74%
+(+2.24% y/y). 2027Q1: +0.41% q/q bias-corrected, raw +0.62%.
 
 ## Caveats
 
