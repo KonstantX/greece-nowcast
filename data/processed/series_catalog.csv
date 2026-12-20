@@ -14,6 +14,8 @@ gva_trade,namq_10_a10,Q,"GVA trade, transport, accommodation, real",unit=CLV20_M
 hours_na,namq_10_a10_e,Q,"Hours worked, national accounts (EL reports hours, not persons, here)",unit=THS_HW;s_adj=SCA;na_item=EMP_DC;nace_r2=TOTAL,dlog,65,1995-Q1,2026-Q3,127,2026-12-18T0843
 emp_lfs,lfsi_emp_q,Q,LFS employment 15-74,s_adj=SA;sex=T;age=Y15-74;indic_em=EMP_LFS;unit=THS_PER,dlog,75,2009-Q1,2026-Q3,71,2026-12-18T0843
 wages_lci,lc_lci_r2_q,Q,"Labour cost index, wages and salaries per hour, B-S, NSA (2020=100)",unit=I20;s_adj=NSA;lcstruct=D11;nace_r2=B-S,dlog_yoy,75,2000-Q1,2026-Q3,107,2026-12-18T1158
+unemp_q,une_rt_q,Q,"Quarterly LFS unemployment rate 15-74, SA",unit=PC_ACT;s_adj=SA;sex=T;age=Y15-74,diff,75,2009-Q1,2026-Q3,71,2026-12-20T1603
+unemp_q_nsa,une_rt_q,Q,"Quarterly LFS unemployment rate 15-74, NSA",unit=PC_ACT;s_adj=NSA;sex=T;age=Y15-74,diff,75,2009-Q1,2026-Q3,71,2026-12-20T1603
 vacancy_rate,jvs_q_r21,Q,"Job vacancy rate, B-T, SA (%)",indic_em=JVR;sizeclas=TOTAL;s_adj=SA;nace_r2_1=B-T,diff,75,2014-Q1,2026-Q3,51,2026-12-18T1158
 gov_exp,gov_10q_ggnfa,Q,"General government total expenditure, NSA",unit=MIO_EUR;s_adj=NSA;sector=S13;na_item=TE,dlog,110,1999-Q1,2026-Q2,110,2026-12-18T0843
 turn_transport,sts_setu_q,Q,"Turnover, transport and storage (value)",unit=I21;s_adj=SCA;indic_bt=NETTUR;nace_r2=H,dlog,75,2000-Q1,2026-Q3,107,2026-12-18T0843

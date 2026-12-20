@@ -108,6 +108,8 @@ def _aligned(c: Context, cols: list[str]) -> pd.DataFrame:
     """Indicators shifted so that row t holds the value at t + d_k."""
     out = {}
     for k in cols:
+        if k not in c.x:
+            continue
         s = c.x[k].dropna()
         if s.empty:
             continue
@@ -117,8 +119,13 @@ def _aligned(c: Context, cols: list[str]) -> pd.DataFrame:
 
 
 def _direct(c: Context, cols: list[str], ridge: float = 0.0, ar_terms: bool = True,
-            level: bool = False) -> pd.Series:
-    idx = pd.period_range(FIT_START, c.L, freq="M")
+            level: bool = False, const: bool = True, window: int | None = None) -> pd.Series:
+    """const=False: no intercept and no centring, so predicted change is zero when every
+    regressor is at zero (y/y growth of hires and exits, recent changes in the rate): the
+    forecast no longer inherits the sample's average fall in unemployment.
+    window: estimate on the last `window` months only."""
+    start = FIT_START if window is None else max(FIT_START, c.L - window)
+    idx = pd.period_range(start, c.L, freq="M")
     X = _aligned(c, cols).reindex(idx)
     if ar_terms:
         X = pd.concat([_ar_terms(c.u, level).reindex(idx), X], axis=1)
@@ -138,13 +145,15 @@ def _direct(c: Context, cols: list[str], ridge: float = 0.0, ar_terms: bool = Tr
             out.append(np.nan)
             continue
         Z, Y = df.drop(columns="y"), df["y"].to_numpy()
-        mu, sd = Z.mean(), Z.std().replace(0, 1)
+        mu, sd = (Z.mean() if const else Z.mean() * 0), Z.std().replace(0, 1)
         Zs = ((Z - mu) / sd).to_numpy()
-        Zs = np.c_[np.ones(len(Zs)), Zs]
+        z = ((x_now - mu) / sd).to_numpy()
+        if const:
+            Zs, z = np.c_[np.ones(len(Zs)), Zs], np.r_[1.0, z]
         pen = ridge * len(Y) * np.eye(Zs.shape[1])
-        pen[0, 0] = 0
+        if const:
+            pen[0, 0] = 0
         beta = np.linalg.solve(Zs.T @ Zs + pen, Zs.T @ Y)
-        z = np.r_[1.0, ((x_now - mu) / sd).to_numpy()]
         out.append(c.u[c.L] + float(z @ beta))
     return pd.Series(out, index=_months(c.L))
 
@@ -159,8 +168,67 @@ def dar_ec(c: Context) -> pd.Series:
     return _direct(c, [], level=True)
 
 
+# ---------------------------------------------------------------------------- long-run anchors
+
+
+def dar_nc(c: Context) -> pd.Series:
+    return _direct(c, [], const=False)
+
+
+def grp_ergani_nc(c: Context) -> pd.Series:
+    """ERGANI hires/exits y/y and recent changes, no intercept (no built-in trend)."""
+    return _direct(c, ["erg_hires_yoy", "erg_exits_yoy"], ridge=0.05, const=False)
+
+
+def grp_ergani_w96(c: Context) -> pd.Series:
+    """ERGANI block estimated on the last 8 years only."""
+    return _direct(c, data.GROUPS["ergani"], ridge=0.05, window=96)
+
+
+def damp(f, phi: float):
+    """Damp the monthly increments of a forecast path by phi**h."""
+    def g(c: Context) -> pd.Series:
+        p = f(c)
+        inc = p.diff()
+        inc.iloc[0] = p.iloc[0] - c.u[c.L]
+        w = phi ** np.arange(1, len(p) + 1)
+        return c.u[c.L] + (inc * w).cumsum()
+    g.__name__ = f"{f.__name__}_d{int(phi * 100)}"
+    return g
+
+
+# ---------------------------------------------------------------------------- denoising
+
+
+def _uc_level(c: Context) -> float:
+    """Filtered level of a local-level model (signal plus noise) on the last 10 years of the
+    vintage; COVID months treated as missing."""
+    if "_uc" in c.__dict__:
+        return c.__dict__["_uc"]
+    from statsmodels.tsa.statespace.structural import UnobservedComponents
+    y = c.u[c.u.index >= c.L - 120].copy()
+    y[y.index.isin(data.COVID_FIT)] = np.nan
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore")
+        res = UnobservedComponents(y.to_numpy(), level="llevel").fit(disp=False)
+    c.__dict__["_uc"] = float(res.filtered_state[0, -1])
+    return c.__dict__["_uc"]
+
+
+def uc(c: Context) -> pd.Series:
+    """No change from the denoised current level."""
+    return pd.Series(_uc_level(c), index=_months(c.L))
+
+
+def erg_uc(c: Context) -> pd.Series:
+    """ERGANI no-intercept changes added to the denoised level."""
+    return grp_ergani_nc(c) - c.u[c.L] + _uc_level(c)
+
+
 def arx(k: str):
     def f(c: Context) -> pd.Series:
+        if k not in c.x or c.x[k].notna().sum() < 36:
+            return pd.Series(np.nan, index=_months(c.L))
         return _direct(c, [k])
     f.__name__ = f"arx_{k}"
     return f
@@ -218,6 +286,16 @@ for _g in data.GROUPS:
 MODELS["grp_ergani_ec"] = group("ergani", level=True)
 MODELS["grp_surveys_ec"] = group("surveys", level=True)
 MODELS["ridge_all"] = ridge_all
+MODELS["arx_dypa_reg_yoy"] = arx("dypa_reg_yoy")
+MODELS["arx_dypa_benefit_yoy"] = arx("dypa_benefit_yoy")
+MODELS["dar_nc"] = dar_nc
+MODELS["grp_ergani_nc"] = grp_ergani_nc
+MODELS["grp_ergani_w96"] = grp_ergani_w96
+MODELS["grp_ergani_d97"] = damp(group("ergani"), 0.97)
+MODELS["grp_ergani_d94"] = damp(group("ergani"), 0.94)
+MODELS["grp_erg_vac_d97"] = damp(lambda c: _direct(c, data.GROUPS["ergani"] + ["vacancy_rate"], ridge=0.05), 0.97)
+MODELS["uc"] = uc
+MODELS["erg_uc"] = erg_uc
 MODELS["dfm"] = dfm
 
 ARX_POOL = [f"arx_{k}" for g, ks in data.GROUPS.items() if g != "trends" for k in ks]
@@ -226,9 +304,12 @@ COMBOS = {
     "pool_lab": ["arx_erg_bal12", "arx_eei", "arx_cons_unemp_exp", "arx_emp_exp_serv"],
     "combo": ["dar", "grp_ergani", "grp_surveys", "dfm"],
     "combo_erg": ["grp_ergani", "arx_erg_hires_yoy", "arx_erg_exits_yoy", "ar0"],
+    "combo_anchor": ["grp_ergani_d97", "grp_ergani_d94", "combo_erg", "uc"],
 }
 # exploratory: too short a history for a fair comparison (Google Trends terms from 2012/2017)
 EXPLORATORY = ["arx_gt_unemployment", "arx_gt_unemp_benefit", "arx_gt_jobs", "grp_trends",
-               "ridge_all"]
+               "ridge_all", "arx_dypa_reg_yoy", "arx_dypa_benefit_yoy", "arx_vacancy_rate",
+               "grp_vacancies"]
 # models that also get a first-release bias-corrected version (suffix _bc)
-BIAS_CORRECTED = ["rw", "rw3", "ar0", "dar", "grp_ergani", "combo_erg", "combo"]
+BIAS_CORRECTED = ["rw", "rw3", "ar0", "dar", "grp_ergani", "combo_erg", "combo", "uc",
+                  "grp_ergani_nc", "erg_uc", "grp_ergani_d97", "grp_ergani_d94", "combo_anchor", "grp_erg_vac_d97"]

@@ -82,3 +82,17 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "DFM-14 live nowcast $(TZ=Europe/Athens date +%Y-%m-%d)"
           git push
+
+      # Real-time record of the unemployment-rate forecast (results/live/unemployment): logged
+      # only when the published rate or the ERGANI inputs changed
+      - name: Live unemployment forecast
+        if: steps.plan.outputs.run == 'true'
+        run: |
+          git pull --rebase --quiet || true
+          python scripts/live_unemp.py
+          git add results/live
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Unemployment live forecast $(TZ=Europe/Athens date +%Y-%m-%d)"
+          git push

@@ -120,32 +120,101 @@ What this says:
    two-year path (below) inherits this; it needs an anchor before it is credible.
 4. COVID months: every model is worse than no-change at short horizons (no-change RMSE 1.6-1.9 pp).
 
-## 3. Forecast on 18 December 2026 (last published month: October 2026, 7.7%)
+## 3. Round 2: anchor, denoising, new data, bands, live log
 
-| | Nov 2026 | Dec 2026 | Apr 2027 | Oct 2027 | Apr 2028 | Dec 2028 |
-|---|---|---|---|---|---|---|
-| `combo_erg_bc` | 8.1 | 8.0 | 7.7 | 7.2 | 6.6 | 5.6 |
-| `combo_erg` | 7.6 | 7.6 | 7.3 | 6.8 | 6.1 | 5.1 |
-| no-change | 7.7 | 7.7 | 7.7 | 7.7 | 7.7 | 7.7 |
+### New data
 
-Read the near months as "about 8% once revised" (the bias-corrected line). The 2028 values are
-too low for the reason in point 3.
+- **Quarterly LFS rate** (Eurostat `une_rt_q`, SA and NSA, from 2003): `unemp_q`, `unemp_q_nsa`
+  in the panel. Shown in the fan chart.
+- **Job vacancy rate** (`vacancy_rate`, already in the panel) as a quarterly indicator
+  (`arx_vacancy_rate`, and with ERGANI in `grp_erg_vac_d97`).
+- **DYPA registered unemployment**: `nowcast_data/dypa.py` reads the monthly press release
+  (registered total, 12+ months, benefit recipients, of which seasonal tourism workers, and the
+  release date, so it is used in true real time). dypa.gov.gr refuses cloud machines, so
+  `scripts/update_dypa.cmd` (double-click on the PC, like the Bank of Greece and AADE files)
+  downloads the PDFs and pushes their text to `data/raw/dypa/`. The parser is tested on two
+  releases; the models (`arx_dypa_*`) switch on once the history is in the repository.
 
-## 4. Next steps
+### Models added
 
-1. **Anchor the long horizon**: damped trend, a time-varying equilibrium rate, or direct
-   regressions on a rolling window, so the forecast stops extrapolating the post-2013 decline.
-2. **Revision model**: predict the revision of the latest months (seasonal re-estimation, the
-   three-month pattern), and denoise the monthly series (state-space model of signal plus
-   revision noise, or use the quarterly LFS).
-3. **New data**: DYPA registered unemployment (needs a PC fetch), quarterly LFS, job vacancies.
-4. **ERGANI details**: seasonally adjusted monthly balance, contract types, sector breakdown.
-5. Density forecasts (fan chart) and a live log like the GDP one, then a page on the site.
+| name | idea |
+|---|---|
+| `grp_ergani_d97`, `_d94` | ERGANI block with its monthly increments damped by 0.97^h (0.94^h): the forecast slows down instead of extending the post-2013 fall |
+| `grp_ergani_nc`, `dar_nc` | no intercept and no centring: zero predicted change when hires and exits growth are zero |
+| `grp_ergani_w96` | ERGANI block estimated on the last 8 years only |
+| `uc`, `erg_uc` | local-level (signal plus noise) model: no change from the denoised level; ERGANI changes added to it |
+| `rt_weighted` | per horizon, weights 1/MSE of past errors, scored against the vintage known at the time |
+| `*_bc` | as before, plus the real-time first-release bias (0.47 pp today) |
+
+### Results (truth = latest vintage, RMSE relative to no-change)
+
+| model | targets | k=0 | 3 | 6 | 12 | 18 | 24 |
+|---|---|---|---|---|---|---|---|
+| **`grp_ergani_d97_bc`** (headline) | 2017-26 ex COVID | 1.01 | 0.85 | 0.79 | 0.46 | 0.44 | 0.37 |
+| | 2022-26 | 0.93 | 0.91 | 0.92 | 0.50 | 0.44 | 0.37 |
+| `grp_ergani_bc` (round 1 best block) | 2022-26 | 0.94 | 0.92 | 0.97 | 0.65 | 0.68 | 0.68 |
+| `combo_erg_bc` (round 1 headline) | 2022-26 | 1.00 | 1.06 | 0.96 | 0.64 | 0.57 | 0.53 |
+| `rt_weighted` | 2022-26 | 0.96 | 0.94 | 0.89 | 0.63 | 0.74 | 0.67 |
+| `uc` | 2017-26 ex COVID | 0.98* | 0.99 | 1.04 | 0.97 | 0.94 | 0.95 |
+| `grp_ergani_nc_bc` | 2022-26 | 1.05 | 1.21 | 1.15 | 1.60 | 1.77 | 1.57 |
+
+\* DM p<0.05 (few results are significant: 2022-26 has 58 forecast dates and long-horizon errors overlap). Common sample across all models. Quarterly averages, 2022-26: the headline is 0.74 of no-change 3 quarters ahead
+and 0.39-0.51 at 4-8 quarters.
+
+1. **Damping is the anchor that works.** It removes most of the long-horizon bias (mean error at
+   24 months −0.07 pp against −1.65 pp undamped) and roughly halves the no-change error at
+   1-2 years. 0.97 and 0.94 give similar results, so the choice is not fragile, but the factor
+   was picked after looking at the backtest.
+2. **Dropping the intercept does not work**: the regressors' "neutral" values are not neutral
+   enough, and forecasts get worse at every horizon.
+3. **Denoising helps only a little.** The local-level model beats no-change significantly in the
+   current month, but only by 2%. The first-release bias correction does more (5-10% in
+   2022-26). Revisions remain the main source of error in the first 3 months.
+4. **Vacancies** help at 18-24 months (0.35-0.42 with ERGANI) and hurt below a year: not in the
+   headline for now.
+5. **Real-time weighting** is steadier than any single model but not better than the damped
+   block.
+
+### Forecast bands
+
+Bands come from the headline model's own past errors (last 60 months of forecasts, scored
+against the vintage known at the time), pooled across horizons after scaling by h^b, with b
+fitted on the same errors (`unemp_model/realtime.py`). Coverage in the backtest, truth =
+latest, 2017-26 ex COVID: 80% bands hold 77-78% of outcomes at 1-12 months, 70% at 13-24
+months and 59% for backcasts/current month (revisions are larger than the young vintages
+suggest). Full table in `results/unemployment/tables.md`; chart `results/unemployment/fan_chart.png`.
+
+### Live log
+
+`scripts/live_unemp.py` runs in the "Update data" workflow after DFM-14. It logs today's path
+(headline with 50/80/90% bands, uncorrected forecast, no-change) to
+`results/live/unemployment/log.csv` whenever the published rate or the ERGANI inputs change;
+`latest.csv` holds the current path.
+
+## 4. Forecast on 20 December 2026 (last published month: October 2026, 7.7%)
+
+| | Dec 2026 | Apr 2027 | Oct 2027 | Dec 2028 |
+|---|---|---|---|---|
+| headline (`grp_ergani_d97_bc`) | 8.1 | 7.9 | 7.4 | 6.1 |
+| 80% band | 7.5-9.1 | 7.2-9.0 | 6.6-8.7 | 5.3-7.5 |
+| uncorrected | 7.6 | 7.4 | 6.9 | 5.6 |
+| no-change | 7.7 | 7.7 | 7.7 | 7.7 |
+
+## 5. Next steps
+
+1. Run `scripts/update_dypa.cmd` on the PC, then test DYPA (y/y registered and benefit
+   recipients) in the backtest.
+2. Model the revisions directly: monthly figures are revised when the quarterly LFS comes out;
+   use `unemp_q` and the position of the month in the quarter.
+3. Score the damping factor in real time (choose it each month from past errors) to remove the
+   look-ahead in point 1.
+4. A page for the site: fan chart and the live path.
 
 ## Reproduce
 
 ```
-python scripts/unemp_backtest.py run      # about 4 minutes on 4 cores
-python scripts/unemp_backtest.py report
+python scripts/unemp_backtest.py run      # about 5 minutes on 4 cores; also real-time combination and bands
+python scripts/unemp_backtest.py report   # tables, RMSE chart, fan chart
+python scripts/live_unemp.py              # live log entry (only if inputs changed)
 python scripts/unemp_backtest.py now      # today's forecasts -> results/unemployment/latest_forecast.csv
 ```

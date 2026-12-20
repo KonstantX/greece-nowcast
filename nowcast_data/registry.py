@@ -76,21 +76,15 @@ def other_rows() -> list[dict]:
         description="Private-sector hires, exits, net balance, hires by contract type",
         available="yes", publishable="yes", lag_days=45,
         release="no fixed date; reports page checked Mondays and Thursdays", access="PDF/Word reports")
-    # Unemployment research candidates (docs/unemployment.md)
-    add(id="dypa_registered", source="DYPA (public employment service) monthly registered unemployed",
-        block="labour", freq="M", description="Registered unemployed and benefit recipients",
-        available="planned", publishable="yes", lag_days=25,
-        release="DYPA monthly statistics, around the 20th of the following month",
-        access="dypa.gov.gr (not reachable from the cloud environment; fetch from a PC)",
-        notes="Candidate predictor for the unemployment rate")
-    add(id="lfs_quarterly", source="Eurostat lfsq_urgan / ELSTAT quarterly LFS", block="labour",
-        freq="Q", description="Quarterly LFS unemployment rate (NSA), larger sample than monthly",
-        available="planned", publishable="yes", lag_days=75, release=ELSTAT_REL,
-        access="Eurostat API", notes="Alternative or benchmark target for the unemployment work")
-    add(id="jvs", source="Eurostat jvs_q_nace2", block="labour", freq="Q",
-        description="Job vacancy rate and vacancies", available="planned", publishable="yes",
-        lag_days=75, release="Eurostat, about 75 days after the quarter", access="Eurostat API",
-        notes="Candidate predictor for the unemployment rate")
+    # DYPA registered unemployment (unemployment research, docs/unemployment.md)
+    add(id="dypa_*", source="DYPA (public employment service) monthly press releases", block="labour",
+        freq="M", description="Registered unemployed (total, 12+ months), benefit recipients "
+                              "(total, seasonal tourism workers)",
+        available="manual", publishable="yes", lag_days=22,
+        release="press release around the 20th of the following month",
+        access="dypa.gov.gr (refuses cloud machines): scripts/update_dypa.cmd (double-click on a PC) "
+               "downloads and pushes; text in data/raw/dypa/text, parsed by nowcast_data/dypa.py",
+        notes="NSA, strong tourism seasonality: use y/y. Registered total is about twice LFS unemployment")
     # ECB (Bank of Greece data)
     for sid, (ds, key, desc, _) in ecb.SERIES.items():
         block = ("payments" if ds in ("PCP", "PAY", "PMC") else "financial" if ds == "IRS"
