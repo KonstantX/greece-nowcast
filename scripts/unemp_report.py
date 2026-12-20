@@ -123,12 +123,18 @@ def report(fc: pd.DataFrame, out: Path) -> None:
         lines += [f"## Quarterly average rate, quarters ahead (0 = current), truth = latest, {lab}", "",
                   "Relative RMSE vs no-change (last published month carried forward).", "",
                   rq.sort_values(by=4).to_markdown(), ""]
+    bpath = out / "bands.csv.gz"
+    if bpath.exists():
+        b = pd.read_csv(bpath)
+        lines += density_tables(b)
+        fan_chart(b, out)
     (out / "tables.md").write_text("\n".join(lines), encoding="utf-8")
     chart(fc, out)
 
 
 def chart(fc, out):
-    show = ["rw", "rw3", "ar0", "dar", "grp_surveys", "dfm", "grp_ergani", "combo_erg", "combo_erg_bc"]
+    show = ["rw", "uc", "ar0", "grp_surveys", "dfm", "grp_ergani", "combo_erg_bc", "rt_weighted",
+            "grp_ergani_d97_bc"]
     fig, axes = plt.subplots(1, 2, figsize=(11, 4), sharey=True)
     for ax, (lab, win) in zip(axes, [("2017-19", WINDOWS["2017-19"]), ("2022-26", WINDOWS["2022-26"])]):
         s = backtest.scores(fc[fc["model"].isin(show)], truth="latest", first=win[0], last=win[1],
@@ -136,7 +142,7 @@ def chart(fc, out):
         s = s[(s["k"] <= 24) & (s["n"] >= 12)]
         for m in show:
             g = s[s["model"] == m].sort_values("k")
-            ax.plot(g["k"], g["rmse"], label=m, lw=2 if m in ("rw", "combo_erg", "combo_erg_bc") else 1)
+            ax.plot(g["k"], g["rmse"], label=m, lw=2.2 if m in ("rw", "grp_ergani_d97_bc") else 1)
         ax.set_title(f"Targets {lab}, truth = latest")
         ax.set_xlabel("months ahead of forecast date")
         ax.grid(alpha=0.3)
@@ -144,4 +150,61 @@ def chart(fc, out):
     axes[1].legend(fontsize=8)
     fig.tight_layout()
     fig.savefig(out / "rmse_by_horizon.png", dpi=110)
+    plt.close(fig)
+
+
+KGROUPS = {"backcast/now (k<=0)": range(-4, 1), "1-6 months": range(1, 7), "7-12 months": range(7, 13),
+           "13-24 months": range(13, 25)}
+
+
+def density_tables(b: pd.DataFrame) -> list[str]:
+    """Coverage of the real-time error bands of the headline model."""
+    f = backtest.attach(b.rename(columns={}))
+    f = f[~f["covid"]]
+    t = pd.PeriodIndex(f["target"], freq="M")
+    lines = [f"## Forecast bands of the headline model ({b['model'].iloc[0]}): coverage", "",
+             "Bands = point forecast minus quantiles of the model's own past errors at the same horizon "
+             "(last 60 months of forecasts, scored against the vintage known at the time). Share of "
+             "outturns inside each band; nominal 50%, 80%, 90%.", ""]
+    rows = []
+    for truth in ("first", "latest"):
+        for lab, (a, z) in [("2017-26 ex COVID", ("2017-01", "2026-10")), ("2022-26", ("2022-01", "2026-10"))]:
+            g0 = f[(t >= pd.Period(a, "M")) & (t <= pd.Period(z, "M")) & f[truth].notna()]
+            for kl, ks in KGROUPS.items():
+                g = g0[g0["k"].isin(list(ks))]
+                if len(g) < 20:
+                    continue
+                y = g[truth]
+                rows.append({"truth": truth, "targets": lab, "horizon": kl, "n": len(g),
+                             "50%": ((y >= g["q25"]) & (y <= g["q75"])).mean(),
+                             "80%": ((y >= g["q10"]) & (y <= g["q90"])).mean(),
+                             "90%": ((y >= g["q05"]) & (y <= g["q95"])).mean(),
+                             "80% width (pp)": (g["q90"] - g["q10"]).mean()})
+    lines += [pd.DataFrame(rows).round(2).to_markdown(index=False), ""]
+    return lines
+
+
+def fan_chart(b: pd.DataFrame, out: Path) -> None:
+    last = b["as_of"].max()
+    g = b[b["as_of"] == last].copy()
+    g["t"] = pd.PeriodIndex(g["target"], freq="M").to_timestamp()
+    u = data.u_vintage(pd.Timestamp(last))
+    u = u[u.index >= pd.Period("2019-01", "M")]
+    q = pd.read_csv(Path(data.paths.PROCESSED) / "panel_quarterly.csv", parse_dates=["date"], index_col="date")
+    lfs = q["unemp_q"].dropna() if "unemp_q" in q else None
+    fig, ax = plt.subplots(figsize=(9, 4))
+    ax.plot(u.index.to_timestamp(), u.values, color="0.3", lw=1.2, label="monthly rate (published)")
+    if lfs is not None:
+        lfs = lfs[lfs.index >= "2019-01-01"]
+        ax.step(lfs.index, lfs.values, where="post", color="0.6", lw=1,
+                label="quarterly LFS")
+    ax.fill_between(g["t"], g["q05"], g["q95"], color="#9ecae1", alpha=0.5, label="90% band")
+    ax.fill_between(g["t"], g["q25"], g["q75"], color="#3182bd", alpha=0.5, label="50% band")
+    ax.plot(g["t"], g["forecast"], color="#08519c", lw=2, label="forecast")
+    ax.set_ylabel("% of labour force")
+    ax.set_title(f"Unemployment rate forecast, {last}")
+    ax.grid(alpha=0.3)
+    ax.legend(fontsize=8, loc="upper right")
+    fig.tight_layout()
+    fig.savefig(out / "fan_chart.png", dpi=110)
     plt.close(fig)

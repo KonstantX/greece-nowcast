@@ -37,6 +37,8 @@ DATASETS = {
     "sts_cobp_m": {"unit": ["I21"], "cpa2_1": ["CPA_F41001_41002", "CPA_F41001", "CPA_F41002"]},
     # --- Labour -----------------------------------------------------------------------
     "une_rt_m": {"unit": ["PC_ACT", "THS_PER"], "sex": ["T"], "age": ["TOTAL", "Y_LT25"]},
+    # Quarterly LFS unemployment rate (larger sample than the monthly estimate)
+    "une_rt_q": {"unit": ["PC_ACT"], "sex": ["T"], "age": ["Y15-74"], "s_adj": ["SA", "NSA"]},
     # Labour cost index: wages and salaries (D11), business economy B-S
     "lc_lci_r2_q": {"unit": ["I20"], "s_adj": ["NSA", "SCA"], "lcstruct": ["D11"], "nace_r2": ["B-S"]},
     # Job vacancy rate, NACE Rev. 2.1 (jvs_q_nace2 stopped at 2025-Q4)
@@ -94,6 +96,8 @@ SERIES = [
     dict(id="hours_na", ds="namq_10_a10_e", sel=dict(unit="THS_HW", s_adj="SCA", na_item="EMP_DC", nace_r2="TOTAL"), freq="Q", lag=65, tf="dlog", desc="Hours worked, national accounts (EL reports hours, not persons, here)"),
     dict(id="emp_lfs", ds="lfsi_emp_q", sel=dict(s_adj="SA", sex="T", age="Y15-74", indic_em="EMP_LFS", unit="THS_PER"), freq="Q", lag=75, tf="dlog", desc="LFS employment 15-74"),
     dict(id="wages_lci", ds="lc_lci_r2_q", sel=dict(unit="I20", s_adj="NSA", lcstruct="D11", nace_r2="B-S"), freq="Q", lag=75, tf="dlog_yoy", desc="Labour cost index, wages and salaries per hour, B-S, NSA (2020=100)"),
+    dict(id="unemp_q", ds="une_rt_q", sel=dict(unit="PC_ACT", s_adj="SA", sex="T", age="Y15-74"), freq="Q", lag=75, tf="diff", desc="Quarterly LFS unemployment rate 15-74, SA"),
+    dict(id="unemp_q_nsa", ds="une_rt_q", sel=dict(unit="PC_ACT", s_adj="NSA", sex="T", age="Y15-74"), freq="Q", lag=75, tf="diff", desc="Quarterly LFS unemployment rate 15-74, NSA"),
     dict(id="vacancy_rate", ds="jvs_q_r21", sel=dict(indic_em="JVR", sizeclas="TOTAL", s_adj="SA", nace_r2_1="B-T"), freq="Q", lag=75, tf="diff", desc="Job vacancy rate, B-T, SA (%)"),
     dict(id="gov_exp", ds="gov_10q_ggnfa", sel=dict(unit="MIO_EUR", s_adj="NSA", sector="S13", na_item="TE"), freq="Q", lag=110, tf="dlog", desc="General government total expenditure, NSA"),
     dict(id="turn_transport", ds="sts_setu_q", sel=dict(unit="I21", s_adj="SCA", indic_bt="NETTUR", nace_r2="H"), freq="Q", lag=75, tf="dlog", desc="Turnover, transport and storage (value)"),

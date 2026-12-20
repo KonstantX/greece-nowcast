@@ -84,6 +84,7 @@ and release rule in `data/processed/series_registry.csv` (built by `nowcast_data
 | Ministry of Migration legal migration annex (`golden_visa.py`) | Golden visa: initial applications by month of filing (`gv_applications`), initial permits issued by month of decision (`gv_issued`) | M | 2021-03 | ~35 | Monthly PDF annex, no fixed date |
 | Ember wholesale electricity prices (`ember.py`) | Day-ahead price for Greece (HEnEx via ENTSO-E), EUR/MWh; monthly mean `elec_price` | D | 2015 | 1 | Daily CSV |
 | Bank of Greece monthly BoP (`bog_bop.py`) | Travel, transport, other services receipts and payments; goods excl. oil and ships; EU transfers to government (current and capital); FDI liabilities | M | 2002 | ~52 | Manual: `scripts/update_bog.cmd` |
+| DYPA registered unemployment (`dypa.py`) | Registered unemployed (total, 12+ months), benefit recipients (total, seasonal tourism workers) | M | as published on dypa.gov.gr | ~22 | Manual: `scripts/update_dypa.cmd` |
 | Eurostat `tour_ce_omn12` (`derived.py`) | Nights at short-stay accommodation booked via platforms, all and foreign guests | M | 2018 | ~150 | Eurostat batches |
 | Derived real series (`derived.py`) | Deflated services exports, VAT, taxes, public investment, manufacturing turnover, goods exports; quarterly accommodation/food and transport turnover | M/Q | as inputs | as inputs | With inputs |
 | BIS selected property prices, Bank of Greece index (`bis.py`) | Residential property prices (flats), nominal and real, 2010=100 (`house_prices`, `house_prices_real`) | Q | 1997 | ~90 (BoG ~55) | BIS quarterly update; Monday sweep |
@@ -121,6 +122,7 @@ Caveats:
 | Series | Why | What we do |
 |---|---|---|
 | Bank of Greece monthly balance of payments (travel, transport, other services, EU transfers, FDI) | bankofgreece.gr refuses cloud machines (HTTP 403) | `scripts/update_bog.cmd` (double-click on a PC) saves the Excel to `data/manual/bog_bop_monthly.xlsx`; `bog_bop.py` reads 11 series from 2002 |
+| DYPA monthly registered unemployment | dypa.gov.gr refuses cloud machines | `scripts/update_dypa.cmd` (double-click on a PC) pushes the text of each press release to `data/raw/dypa/text`; `dypa.py` reads it |
 | Monthly card spending | No official monthly series for Greece (only half-yearly ECB payment statistics) | Would need an agreement with banks, DIAS or AADE (e-receipts) |
 | PMI (HCOB/S&P Global Greece Manufacturing) | Licensed | Put it in `data/external/pmi_manuf.csv` on the machine that runs the model; never committed; the site shows only outputs. No services PMI exists for Greece. Optional: the Commission/IOBE surveys cover the same ground |
 | Greek news sentiment | To be built | Scoped in [news_sentiment.md](news_sentiment.md) |

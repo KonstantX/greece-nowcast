@@ -53,12 +53,24 @@ PANEL = {
     "nights_yoy": ("nights", "yoy3"),
 }
 
+# quarterly series from panel_quarterly: id -> (column, lag days after quarter end)
+QUARTERLY = {
+    "vacancy_rate": ("vacancy_rate", 75),
+}
+
+# DYPA registered unemployment (monthly press releases; true release dates when known)
+DYPA = {
+    "dypa_reg_yoy": "dypa_registered",
+    "dypa_benefit_yoy": "dypa_benefit",
+}
+
 GROUPS = {
     "ergani": ["erg_bal12", "erg_hires_yoy", "erg_exits_yoy"],
     "surveys": ["eei", "cons_unemp_exp", "emp_exp_ind", "emp_exp_serv", "emp_exp_ret",
                 "emp_exp_constr"],
     "trends": ["gt_unemployment", "gt_unemp_benefit", "gt_jobs"],
     "activity": ["ip_yoy", "retail_yoy", "nights_yoy"],
+    "vacancies": ["vacancy_rate"],
 }
 
 
@@ -127,7 +139,45 @@ def indicator_levels() -> pd.DataFrame:
     b.index = b.index.to_period("M")
     for k, col in ECFIN.items():
         out[k] = b[col].astype(float).reindex(lv.index)
+    q = quarterly_levels()
+    for k, (col, _) in QUARTERLY.items():
+        if col in q:
+            out[k] = _q_to_m(q[col], lv.index)
+    d = dypa_table()
+    for k, col in DYPA.items():
+        if d is not None and col in d:
+            x = d[col].astype(float).reindex(lv.index)
+            out[k] = 100 * np.log(x).diff(12)
     return pd.DataFrame(out).replace([np.inf, -np.inf], np.nan)
+
+
+def _q_to_m(s: pd.Series, idx: pd.PeriodIndex) -> pd.Series:
+    """Quarterly value placed in the quarter's last month (so a lag counted from the month's end
+    is a lag from the quarter's end), forward-filled for the two months that follow."""
+    out = pd.Series(np.nan, index=idx)
+    for q, v in s.dropna().items():
+        m = q.asfreq("M", how="end")
+        if m in out.index:
+            out[m] = v
+    return out
+
+
+@lru_cache(maxsize=1)
+def quarterly_levels() -> pd.DataFrame:
+    q = pd.read_csv(paths.PROCESSED / "panel_quarterly.csv", parse_dates=["date"], index_col="date")
+    q.index = q.index.to_period("Q")
+    return q
+
+
+@lru_cache(maxsize=1)
+def dypa_table() -> pd.DataFrame | None:
+    """DYPA releases parsed from data/raw/dypa/text (None until the PC fetch has run)."""
+    from nowcast_data import dypa
+    d = dypa.parse_all()
+    if d.empty:
+        return None
+    d.index = d.index.to_period("M")
+    return d
 
 
 @lru_cache(maxsize=1)
@@ -135,6 +185,8 @@ def indicator_lags() -> pd.Series:
     lg = gdp_data.lags()
     out = {k: lg.get(col, 30.0) for k, (col, _) in PANEL.items()}
     out.update({k: -2.0 for k in ECFIN})
+    out.update({k: float(lag) for k, (_, lag) in QUARTERLY.items()})
+    out.update({k: 22.0 for k in DYPA})
     return pd.Series(out)
 
 
@@ -146,6 +198,18 @@ def indicators_at(as_of) -> pd.DataFrame:
     ends = x.index.end_time.normalize()
     avail = np.add.outer(ends.values, pd.to_timedelta(lag.values, unit="D").values) <= as_of.to_datetime64()
     x = x.where(avail)
+    # DYPA: the press-release date where we have it
+    d = dypa_table()
+    if d is not None and "release_date" in d:
+        rel = pd.to_datetime(d["release_date"]).reindex(x.index)
+        known = rel.notna()
+        for k in DYPA:
+            if k in x:
+                ok = (rel <= as_of) | (~known & pd.Series(avail[:, list(x.columns).index(k)], index=x.index))
+                x[k] = indicator_levels()[k].where(ok)
+    q = [k for k in QUARTERLY if k in x]
+    if q:
+        x[q] = x[q].ffill(limit=2)
     return x.loc[: as_of.to_period("M")]
 
 
