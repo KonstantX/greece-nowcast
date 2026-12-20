@@ -8,8 +8,7 @@ It uses only the standard library plus pypdf, so it runs with -I from a temporar
 
 Three sets of files, each listed on an aade.gr page:
 
-  budget    Στοιχεία Εκτέλεσης Προϋπολογισμού ΑΑΔΕ: monthly revenue collected by AADE by tax
-            (VAT, excise, income tax...), PDF, from 2017, about two to three weeks after the month
+  budget    Στοιχεία Εκτέλεσης Προϋπολογισμού ΑΑΔΕ: AADE operating budget and spending, PDF, from 2017
   revenue   Εκθέσεις για την εξέλιξη και διακύμανση των φορολογικών εσόδων: monthly revenue
             reports vs targets, PDF, from 2015, published months late
   kpis      Παρακολούθηση Φορολογικής και Τελωνειακής Διοίκησης: monthly KPI workbook (collection,
@@ -44,7 +43,7 @@ BASE = "https://www.aade.gr"
 PAGES = {
     "budget": "/shediasmos-apologismos/statistika/stoiheia-ektelesis-proypologismoy-aade",
     "revenue": "/shediasmos-apologismos/statistika/ektheseis-gia-tin-exelixi-kai-diakymansi-ton-forologikon-esodon",
-    "kpis": "/open-data/KPIs",
+    "kpis": "/open-data-kpis",
 }
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
@@ -100,6 +99,11 @@ def list_links(set_: str) -> list[tuple[str, str]]:
     out, seen = [], set()
     for href, text in LINK_RE.findall(page):
         url = urllib.parse.urljoin(BASE, html.unescape(href))
+        # A site-wide navigation link also appears on all three statistical pages.
+        if urllib.parse.urlparse(url).path.endswith("/2020-10/ATT01682.pdf"):
+            continue
+        if urllib.parse.urlparse(url).hostname not in {"www.aade.gr","aade.gr"}:
+            continue
         if url in seen:
             continue
         seen.add(url)
@@ -108,9 +112,15 @@ def list_links(set_: str) -> list[tuple[str, str]]:
     return out
 
 
+def normalize_text(text: str) -> str:
+    """Keep the original column layout without platform-dependent blank lines."""
+    text = text.replace("\r\n", "\n").replace("\r", "\n")
+    return "\n".join(line.rstrip(" \t") for line in text.split("\n")).strip("\n") + "\n"
+
+
 def pdf_text(path: Path) -> str:
     if shutil.which("pdftotext"):
-        r = subprocess.run(["pdftotext", "-layout", str(path), "-"], capture_output=True, timeout=300)
+        r = subprocess.run(["pdftotext", "-layout", "-enc", "UTF-8", str(path), "-"], capture_output=True, timeout=300)
         if r.returncode == 0:
             return r.stdout.decode("utf-8", "replace")
     from pypdf import PdfReader
@@ -162,7 +172,7 @@ def main() -> int:
                 if not txt.exists() or old.get(url, {}).get("sha256") != sha:
                     txt.parent.mkdir(parents=True, exist_ok=True)
                     try:
-                        txt.write_text(pdf_text(cached), encoding="utf-8")
+                        txt.write_text(normalize_text(pdf_text(cached)), encoding="utf-8", newline="")
                     except Exception as e:  # noqa: BLE001
                         print(f"    could not read text of {name}: {e}")
             elif len(data) <= MAX_XLSX:

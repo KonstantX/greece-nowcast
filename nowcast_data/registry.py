@@ -176,18 +176,18 @@ def other_rows() -> list[dict]:
         description="E-invoicing / e-books volumes and values", available="no", publishable="",
         notes="Only live counters on aade.gr/statistika-mydata; no time series. ELSTAT SBR07 is "
               "the published aggregate of the same records")
-    _aade_access = ("aade.gr (refuses cloud machines): scripts/update_aade.cmd (double-click on a PC) "
+    _aade_access = ("aade.gr (PC download): scripts/update_aade.cmd (double-click on a PC) "
                     "downloads and pushes; text in data/raw/aade/text, workbooks in data/raw/aade/xlsx")
     add(id="aade_budget_exec", source="AADE budget execution data (stoiheia ektelesis proypologismoy)",
-        block="fiscal", freq="M", description="Revenue collected by AADE by tax (VAT, excise, income tax), EUR mn",
+        block="fiscal", freq="M", description="AADE operating budget (appropriations, commitments and payments)",
         available="manual", publishable="yes", lag_days=20, release="monthly, no fixed calendar",
         access=_aade_access,
-        notes="PDF from 2017-01; November 2026 already out in December 2026. Parser pending")
+        notes="Agency spending from 2017-01. Use aade_revenue_reports for tax collections.")
     add(id="aade_revenue_reports", source="AADE monthly revenue reports (ektheseis esodon)",
         block="fiscal", freq="M", description="Tax revenue by tax, incl. VAT, vs targets",
         available="manual", publishable="yes", lag_days=90, release="monthly, no fixed calendar",
         access=_aade_access,
-        notes="PDF from 2015; latest May 2026 as of December 2026 (months late); the Ministry of "
+        notes="VAT by collection channel from 2019 in data/processed/aade_vat.csv. The Ministry of "
               "Finance bulletin (mof_budget) has VAT about 3 weeks after the month")
     add(id="aade_kpis", source="AADE open data: Monitoring of tax and customs administration",
         block="fiscal", freq="M", description="Monthly KPI workbook (revenue collection, arrears, audits)",
