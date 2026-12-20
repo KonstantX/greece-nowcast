@@ -20,3 +20,6 @@ outputs/
 _site/
 data/raw/golden_visa/files/
 data/raw/elstat_turnover/files/
+# AADE files as published (aade.gr refuses cloud machines): downloaded on a PC by
+# scripts/update_aade.cmd; their text and the small workbooks go in data/raw/aade/
+data/raw/aade/files/

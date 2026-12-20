@@ -176,15 +176,24 @@ def other_rows() -> list[dict]:
         description="E-invoicing / e-books volumes and values", available="no", publishable="",
         notes="Only live counters on aade.gr/statistika-mydata; no time series. ELSTAT SBR07 is "
               "the published aggregate of the same records")
+    _aade_access = ("aade.gr (refuses cloud machines): scripts/update_aade.cmd (double-click on a PC) "
+                    "downloads and pushes; text in data/raw/aade/text, workbooks in data/raw/aade/xlsx")
+    add(id="aade_budget_exec", source="AADE budget execution data (stoiheia ektelesis proypologismoy)",
+        block="fiscal", freq="M", description="Revenue collected by AADE by tax (VAT, excise, income tax), EUR mn",
+        available="manual", publishable="yes", lag_days=20, release="monthly, no fixed calendar",
+        access=_aade_access,
+        notes="PDF from 2017-01; November 2026 already out in December 2026. Parser pending")
     add(id="aade_revenue_reports", source="AADE monthly revenue reports (ektheseis esodon)",
         block="fiscal", freq="M", description="Tax revenue by tax, incl. VAT, vs targets",
-        available="manual", publishable="yes", lag_days=90,
-        notes="aade.gr blocks scripts and cloud machines (HTTP 403); PDFs 2-3 months late; "
-              "the Ministry of Finance bulletin (mof_budget) has VAT about 3 weeks after the month")
+        available="manual", publishable="yes", lag_days=90, release="monthly, no fixed calendar",
+        access=_aade_access,
+        notes="PDF from 2015; latest May 2026 as of December 2026 (months late); the Ministry of "
+              "Finance bulletin (mof_budget) has VAT about 3 weeks after the month")
     add(id="aade_kpis", source="AADE open data: Monitoring of tax and customs administration",
         block="fiscal", freq="M", description="Monthly KPI workbook (revenue collection, arrears, audits)",
-        available="manual", publishable="yes", lag_days=60,
-        notes="aade.gr blocks scripts (HTTP 403); latest file March 2026 as of December 2026")
+        available="manual", publishable="yes", lag_days=60, release="monthly, no fixed calendar",
+        access=_aade_access,
+        notes="xlsx from 2013 (annual files before 2019); latest March 2026 as of December 2026")
     add(id="dias_iris", source="DIAS interbank system / IRIS instant payments", block="payments",
         freq="A", description="Volume and value of interbank and IRIS payments", available="no",
         publishable="", notes="Annual press releases only")
