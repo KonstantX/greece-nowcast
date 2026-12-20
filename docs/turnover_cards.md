@@ -11,7 +11,7 @@ public substitutes are now in the pipeline:
 | ECB payment statistics PAY/PMC (`cards_*_q`) | Card payments by Greek-issued cards: total, domestic shops, online, abroad, and by merchant type (groceries, restaurants, fuel, hotels, clothing) | Quarterly from 2022Q1 | ~75 days | yes (ECB API) | yes |
 | ECB PCP (`cards_value_h`, already in) | Card payments, value | Half-yearly from 2022 | ~120 days | yes | yes |
 | Ministry of Finance bulletin (`budget_vat*`, already in) | VAT revenue, total, fuel, other | Monthly from 2019 | ~20 days | yes | yes |
-| AADE revenue reports | Tax revenue by tax, incl. VAT | Monthly PDFs | 2-3 months | manual (aade.gr blocks scripts) | yes |
+| AADE revenue reports | Tax revenue by tax, incl. VAT | Monthly PDFs | 2–7 months in the VAT sample | [PC archive](aade.md) | yes |
 | AADE KPI workbooks | Monthly administration KPIs | Monthly xlsx, 2013– | months; latest March 2026 | manual | yes |
 | AADE myDATA statistics page | Live counters only | none | — | no | — |
 | DIAS / IRIS | Interbank and instant payments | Annual press releases | — | no | — |

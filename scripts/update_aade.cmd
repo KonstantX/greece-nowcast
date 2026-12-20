@@ -1,5 +1,5 @@
 @echo off
-rem Double-click: download AADE tax statistics (AADE budget execution by tax incl. VAT, monthly
+rem Double-click: download AADE tax statistics (agency spending, monthly
 rem revenue reports, KPI workbooks) and, if anything is new, push what we read from them to
 rem GitHub (main) so the scheduled workflow rebuilds the data.
 rem It does not touch the branch or files you are working on: the commit is made in a
