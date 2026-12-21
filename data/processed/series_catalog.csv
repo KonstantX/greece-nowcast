@@ -53,14 +53,14 @@ nights,tour_occ_nim,M,"Nights spent in tourist accommodation, NSA",unit=NR;c_res
 nights_foreign,tour_occ_nim,M,"Nights spent by non-residents, NSA",unit=NR;c_resid=FOR;nace_r2=I551-I553,dlog_yoy,60,1994-01,2026-09,391,2026-12-18T0843
 arrivals,tour_occ_arm,M,"Arrivals at tourist accommodation, NSA",unit=NR;c_resid=TOTAL;nace_r2=I551-I553,dlog_yoy,60,1995-03,2026-09,375,2026-12-18T0843
 air_pass,avia_paoc,M,"Air passengers carried, NSA",unit=PAS;tra_meas=PAS_CRD;tra_cov=TOTAL;schedule=TOTAL,dlog_yoy,90,1998-01,2026-04,316,2026-12-18T0843
-elec_cons,ei_isen_m,M,"Electricity consumption, GWh, NSA",s_adj=NSA;indic=IS-CEL-GWH,dlog_yoy,45,2008-01,2026-10,226,2026-12-18T0843
-gas_cons,ei_isen_m,M,"Natural gas consumption, TJ, NSA",s_adj=NSA;indic=IS-CNG-TJ,dlog_yoy,45,2008-01,2026-10,226,2026-12-18T0843
+elec_cons,ei_isen_m,M,"Electricity consumption, GWh, NSA",s_adj=NSA;indic=IS-CEL-GWH,dlog_yoy,45,2008-01,2026-10,226,2026-12-21T2224
+gas_cons,ei_isen_m,M,"Natural gas consumption, TJ, NSA",s_adj=NSA;indic=IS-CNG-TJ,dlog_yoy,45,2008-01,2026-11,227,2026-12-21T2224
 oil_deliv,nrg_cb_oilm,M,"Oil products, gross inland deliveries, thousand t",nrg_bal=GID_OBS;unit=THS_T;siec=O4600,dlog_yoy,70,2013-01,2026-09,165,2026-12-18T1152
 gasoline_deliv,nrg_cb_oilm,M,"Motor gasoline (excl. bio) deliveries, thousand t",nrg_bal=GID_OBS;unit=THS_T;siec=O4652XR5210B,dlog_yoy,70,2013-01,2026-09,165,2026-12-18T1152
 diesel_deliv,nrg_cb_oilm,M,"Gas oil and diesel (excl. bio) deliveries, thousand t",nrg_bal=GID_OBS;unit=THS_T;siec=O4671XR5220B,dlog_yoy,70,2013-01,2026-09,165,2026-12-18T1152
-bop_serv_exp,bop_c6_m,M,"Services exports (BoP credit), EUR mn, NSA: mostly travel and shipping",currency=MIO_EUR;bop_item=S;stk_flow=CRE;partner=WRL_REST;sector10=S1;sectpart=S1,dlog_yoy,50,2002-01,2026-09,297,2026-12-18T1152
-bop_goods_exp,bop_c6_m,M,"Goods exports (BoP credit), EUR mn, NSA",currency=MIO_EUR;bop_item=G;stk_flow=CRE;partner=WRL_REST;sector10=S1;sectpart=S1,dlog_yoy,50,2002-01,2026-09,297,2026-12-18T1152
-bop_ca,bop_c6_m,M,"Current account balance, EUR mn, NSA",currency=MIO_EUR;bop_item=CA;stk_flow=BAL;partner=WRL_REST;sector10=S1;sectpart=S1,level,50,2002-01,2026-09,297,2026-12-18T1152
+bop_serv_exp,bop_c6_m,M,"Services exports (BoP credit), EUR mn, NSA: mostly travel and shipping",currency=MIO_EUR;bop_item=S;stk_flow=CRE;partner=WRL_REST;sector10=S1;sectpart=S1,dlog_yoy,50,2002-01,2026-10,298,2026-12-21T2224
+bop_goods_exp,bop_c6_m,M,"Goods exports (BoP credit), EUR mn, NSA",currency=MIO_EUR;bop_item=G;stk_flow=CRE;partner=WRL_REST;sector10=S1;sectpart=S1,dlog_yoy,50,2002-01,2026-10,298,2026-12-21T2224
+bop_ca,bop_c6_m,M,"Current account balance, EUR mn, NSA",currency=MIO_EUR;bop_item=CA;stk_flow=BAL;partner=WRL_REST;sector10=S1;sectpart=S1,level,50,2002-01,2026-10,298,2026-12-21T2224
 esi,ei_bssi_m_r2,M,Economic sentiment indicator,s_adj=SA;indic=BS-ESI-I,level,-2,1982-01,2026-11,539,2026-12-18T0843
 conf_ind,ei_bssi_m_r2,M,Industrial confidence,s_adj=SA;indic=BS-ICI-BAL,level,-2,1982-01,2026-11,539,2026-12-18T0843
 conf_serv,ei_bssi_m_r2,M,Services confidence,s_adj=SA;indic=BS-SCI-BAL,level,-2,1997-04,2026-11,356,2026-12-18T0843
