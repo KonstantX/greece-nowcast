@@ -26,7 +26,7 @@ ip,sts_inpr_m,M,"Industrial production, total B-D",unit=I21;s_adj=SCA;indic_bt=P
 ip_manuf,sts_inpr_m,M,"Industrial production, manufacturing",unit=I21;s_adj=SCA;indic_bt=PRD;nace_r2=C,dlog,40,2000-01,2026-10,322,2026-12-18T0843
 ip_energy,sts_inpr_m,M,"Industrial production, electricity and gas",unit=I21;s_adj=SCA;indic_bt=PRD;nace_r2=D,dlog,40,2000-01,2026-10,322,2026-12-18T0843
 ip_capital,sts_inpr_m,M,"Industrial production, capital goods",unit=I21;s_adj=SCA;indic_bt=PRD;nace_r2=MIG_CAG,dlog,40,2000-01,2026-10,322,2026-12-18T0843
-manuf_turn,sts_intv_m,M,Manufacturing turnover (nominal),unit=I21;s_adj=SCA;indic_bt=NETTUR;nace_r2=C,dlog,60,2000-01,2026-09,321,2026-12-18T0843
+manuf_turn,sts_intv_m,M,Manufacturing turnover (nominal),unit=I21;s_adj=SCA;indic_bt=NETTUR;nace_r2=C,dlog,60,2000-01,2026-10,322,2026-12-23T2005
 ppi,sts_inppd_m,M,"Producer prices, domestic market",unit=I21;s_adj=NSA;indic_bt=PRC_PRR_DOM;nace_r2=B-D,dlog,30,2000-01,2026-10,322,2026-12-18T0843
 retail,sts_trtu_m,M,Retail trade volume ex fuel,unit=I21;s_adj=SCA;indic_bt=VOL_SLS;nace_r2=G47_X_G473,dlog,58,2000-01,2026-09,321,2026-12-18T0843
 retail_food,sts_trtu_m,M,"Retail trade volume, food",unit=I21;s_adj=SCA;indic_bt=VOL_SLS;nace_r2=G47_FOOD,dlog,58,2000-01,2026-09,321,2026-12-18T0843
