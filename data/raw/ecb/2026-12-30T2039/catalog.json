@@ -1,0 +1,166 @@
+{
+ "series": {
+  "credit_nfc_stock": [
+   "BSI",
+   "M.GR.N.A.A20.A.1.U2.2240.Z01.E",
+   "Loans to non-financial corporations, stock, EUR mn",
+   "level"
+  ],
+  "credit_nfc_flow": [
+   "BSI",
+   "M.GR.N.A.A20.A.4.U2.2240.Z01.E",
+   "Loans to non-financial corporations, monthly transactions, EUR mn",
+   "level"
+  ],
+  "credit_nfc_yoy": [
+   "BSI",
+   "M.GR.N.A.A20.A.I.U2.2240.Z01.A",
+   "Loans to non-financial corporations, annual growth rate, %",
+   "level"
+  ],
+  "credit_hh_stock": [
+   "BSI",
+   "M.GR.N.A.A20.A.1.U2.2250.Z01.E",
+   "Loans to households, stock, EUR mn",
+   "level"
+  ],
+  "credit_hh_flow": [
+   "BSI",
+   "M.GR.N.A.A20.A.4.U2.2250.Z01.E",
+   "Loans to households, monthly transactions, EUR mn",
+   "level"
+  ],
+  "credit_hh_yoy": [
+   "BSI",
+   "M.GR.N.A.A20.A.I.U2.2250.Z01.A",
+   "Loans to households, annual growth rate, %",
+   "level"
+  ],
+  "credit_hh_cons_yoy": [
+   "BSI",
+   "M.GR.N.A.A21.A.I.U2.2250.Z01.A",
+   "Consumer credit to households, annual growth rate, %",
+   "level"
+  ],
+  "credit_hh_house_yoy": [
+   "BSI",
+   "M.GR.N.A.A22.A.I.U2.2250.Z01.A",
+   "Housing loans to households, annual growth rate, %",
+   "level"
+  ],
+  "newloans_nfc_small": [
+   "MIR",
+   "M.GR.B.A2A.A.B.0.2240.EUR.N",
+   "New loans to corporations up to EUR 1mn, EUR mn",
+   "dlog_yoy"
+  ],
+  "newloans_hh_cons": [
+   "MIR",
+   "M.GR.B.A2B.A.B.A.2250.EUR.N",
+   "New consumer loans to households, EUR mn",
+   "dlog_yoy"
+  ],
+  "newloans_hh_house": [
+   "MIR",
+   "M.GR.B.A2C.A.B.A.2250.EUR.N",
+   "New housing loans to households, EUR mn",
+   "dlog_yoy"
+  ],
+  "newloans_soleprop": [
+   "MIR",
+   "M.GR.B.A2D.A.B.A.2253.EUR.N",
+   "New loans to sole proprietors, EUR mn",
+   "dlog_yoy"
+  ],
+  "deposits_hh_stock": [
+   "BSI",
+   "M.GR.N.A.L20.A.1.U2.2250.Z01.E",
+   "Deposits of households, stock, EUR mn",
+   "dlog_yoy"
+  ],
+  "deposits_nfc_stock": [
+   "BSI",
+   "M.GR.N.A.L20.A.1.U2.2240.Z01.E",
+   "Deposits of non-financial corporations, stock, EUR mn",
+   "dlog_yoy"
+  ],
+  "yield_10y_gr": [
+   "IRS",
+   "M.GR.L.L40.CI.0000.EUR.N.Z",
+   "Greek 10-year government bond yield, monthly average, %",
+   "level"
+  ],
+  "yield_10y_de": [
+   "IRS",
+   "M.DE.L.L40.CI.0000.EUR.N.Z",
+   "German 10-year government bond yield, monthly average, %",
+   "level"
+  ],
+  "cards_value_h": [
+   "PCP",
+   "H.GR.W0.W0.CP0.1._T._T.PCS_ALL._Z._X._Z.N.EUR",
+   "Value of card payments by Greek-issued cards, EUR mn, half-yearly",
+   "dlog_yoy"
+  ],
+  "cards_value_q": [
+   "PAY",
+   "Q.GR.W0.CP0.1._Z.N.EUR",
+   "Card payments by Greek-issued cards, value, EUR mn, quarterly",
+   "dlog_yoy"
+  ],
+  "cards_number_q": [
+   "PAY",
+   "Q.GR.W0.CP0.1._Z.N.PN",
+   "Card payments by Greek-issued cards, number, quarterly",
+   "dlog_yoy"
+  ],
+  "cards_dom_shops_q": [
+   "PMC",
+   "Q.GR._Z.W2.NR.G000.N.EUR",
+   "Card payments at domestic shops (in person), value, EUR mn, quarterly",
+   "dlog_yoy"
+  ],
+  "cards_dom_online_q": [
+   "PMC",
+   "Q.GR._Z.W2.R.G000.N.EUR",
+   "Card payments to domestic merchants online, value, EUR mn, quarterly",
+   "dlog_yoy"
+  ],
+  "cards_abroad_q": [
+   "PMC",
+   "Q.GR._Z.W1.NR.G000.N.EUR",
+   "Card payments by Greek cards at shops abroad, value, EUR mn, quarterly",
+   "dlog_yoy"
+  ],
+  "cards_grocery_q": [
+   "PMC",
+   "Q.GR._Z.W2.NR.5411.N.EUR",
+   "Card payments at domestic groceries and supermarkets, EUR mn, quarterly",
+   "dlog_yoy"
+  ],
+  "cards_restaurants_q": [
+   "PMC",
+   "Q.GR._Z.W2.NR.5812.N.EUR",
+   "Card payments at domestic restaurants, EUR mn, quarterly",
+   "dlog_yoy"
+  ],
+  "cards_fuel_q": [
+   "PMC",
+   "Q.GR._Z.W2.NR.5541.N.EUR",
+   "Card payments at domestic service stations, EUR mn, quarterly",
+   "dlog_yoy"
+  ],
+  "cards_hotels_q": [
+   "PMC",
+   "Q.GR._Z.W2.NR.GHOT.N.EUR",
+   "Card payments at domestic hotels, EUR mn, quarterly",
+   "dlog_yoy"
+  ],
+  "cards_clothing_q": [
+   "PMC",
+   "Q.GR._Z.W2.NR.5651.N.EUR",
+   "Card payments at domestic family clothing shops, EUR mn, quarterly",
+   "dlog_yoy"
+  ]
+ }
+}
