@@ -757,3 +757,15 @@ date,time_athens,source,release,reference_period,datasets,rule
 2027-12-30,12:00,ELSTAT,Producer price index in industry,November 2027,sts_inppd_m,
 2027-12-31,12:00,ELSTAT,Road traffic accidents,October 2027,,
 2027-12-31,12:00,ELSTAT,Turnover index in retail trade,October 2027,sts_trtu_m,
+2028-01-28,12:00,EC DG ECFIN,Business and consumer surveys,January 2028,ei_bssi_m_r2 ei_bsee_m_r2 ei_bsco_m,second-to-last working day
+2028-02-28,12:00,EC DG ECFIN,Business and consumer surveys,February 2028,ei_bssi_m_r2 ei_bsee_m_r2 ei_bsco_m,second-to-last working day
+2028-03-30,12:00,EC DG ECFIN,Business and consumer surveys,March 2028,ei_bssi_m_r2 ei_bsee_m_r2 ei_bsco_m,second-to-last working day
+2028-04-27,12:00,EC DG ECFIN,Business and consumer surveys,April 2028,ei_bssi_m_r2 ei_bsee_m_r2 ei_bsco_m,second-to-last working day
+2028-05-30,12:00,EC DG ECFIN,Business and consumer surveys,May 2028,ei_bssi_m_r2 ei_bsee_m_r2 ei_bsco_m,second-to-last working day
+2028-06-29,12:00,EC DG ECFIN,Business and consumer surveys,June 2028,ei_bssi_m_r2 ei_bsee_m_r2 ei_bsco_m,second-to-last working day
+2028-07-28,12:00,EC DG ECFIN,Business and consumer surveys,July 2028,ei_bssi_m_r2 ei_bsee_m_r2 ei_bsco_m,second-to-last working day
+2028-08-30,12:00,EC DG ECFIN,Business and consumer surveys,August 2028,ei_bssi_m_r2 ei_bsee_m_r2 ei_bsco_m,second-to-last working day
+2028-09-28,12:00,EC DG ECFIN,Business and consumer surveys,September 2028,ei_bssi_m_r2 ei_bsee_m_r2 ei_bsco_m,second-to-last working day
+2028-10-30,12:00,EC DG ECFIN,Business and consumer surveys,October 2028,ei_bssi_m_r2 ei_bsee_m_r2 ei_bsco_m,second-to-last working day
+2028-11-29,12:00,EC DG ECFIN,Business and consumer surveys,November 2028,ei_bssi_m_r2 ei_bsee_m_r2 ei_bsco_m,second-to-last working day
+2028-12-28,12:00,EC DG ECFIN,Business and consumer surveys,December 2028,ei_bssi_m_r2 ei_bsee_m_r2 ei_bsco_m,second-to-last working day
